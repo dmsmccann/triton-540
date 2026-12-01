@@ -1,0 +1,14 @@
+* Parameter-selected single-pole, single-throw switch.
+*
+* Pins:
+*   1  contact A
+*   2  contact B
+*
+* CLOSED=1 joins the contacts through RON; CLOSED=0 leaves ROFF between
+* them.  CLOSED describes the contacts, not the front-panel function: check
+* the wiring to see whether closed means a feature is on or off.
+* RON and ROFF are stable simulation defaults, not measurements.
+
+.subckt SW_SPST_POSITION 1 2 params: CLOSED=0 RON=20m ROFF=1T
+RSW 1 2 R={(CLOSED==1) ? RON : ROFF}
+.ends SW_SPST_POSITION

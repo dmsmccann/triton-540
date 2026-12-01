@@ -702,6 +702,50 @@ study rather than in this model description.
 `../validation/SW_Rotary_1x5_validation.cir` instantiates the model in all
 five positions and checks that only the selected throw conducts.
 
+KiCad exports a multi-unit symbol as one subcircuit instance, and S4's
+`Sim.Pins` map only pins 1-6. The exported netlist therefore carries S4A
+alone; S4B-S4F (including the S4C/S4D 40 m network) are not simulated by
+this mapping. `SW_Rotary_6x5.sub` below covers all six decks if that is
+wanted, but switching S4 to it changes the 80166 study circuit.
+
+## MODE switch S1, six decks
+
+`SW_Rotary_6x5.sub` (`SW_ROTARY_6X5`) models all six decks of the root-sheet
+MODE switch S1 as one 36-pin subcircuit, mapped one-to-one to the
+`triton_iv:SW_Rotary_1x5_multiunit` pins: 1-5 deck A throws, 6 deck A common,
+and so on through 31-35 deck F throws, 36 deck F common. The same `POS`
+moves every deck. RON 20 milliohm and ROFF 1 teraohm are simulation
+defaults, not measurements.
+
+The instance passes `POS={S1_POS}`; the root-sheet default is
+`.param S1_POS=4`. The mode for each position was deduced from the S1 wiring
+and agrees with the S1E contact labels on the 10-78 main chassis drawing
+(PDF page 21, printed page 3-4) and the 80282 theory text (PDF page 38):
+
+| `S1_POS` | Mode | Wiring evidence |
+|---:|---|---|
+| 1 | SB-R | S1E grounds LSB and S1F grounds CW |
+| 2 | CW-1 | S1C grounds CWU; S1D sends T to SIDETONE |
+| 3 | CW-2 | as CW-1 |
+| 4 | SB-N | S1F puts CW at +12; S1A routes T/R to the PTT jack |
+| 5 | LOCK | S1C grounds CWU, no sidetone, S1E grounds T/R |
+
+## Panel SPST switches S3, S6, S8
+
+`SW_SPST_Position.sub` (`SW_SPST_POSITION`) is a two-pin switch with
+`CLOSED=1` joining the contacts through RON and `CLOSED=0` leaving ROFF.
+`CLOSED` describes the contacts, not the panel function.
+
+| Switch | Panel control | Parameter | Default |
+|---|---|---|---:|
+| S3 | CALIBRATE, pull-on, on the RF gain control | `S3_CLOSED` | 0 |
+| S6 | OFFSET, pull-off | `S6_CLOSED` | 0 |
+| S8 | BLANKER, pull-on, on the ALC control R15 | `S8_CLOSED` | 0 |
+
+The chassis drawing labels the blanker switch only "NB ON-OFF on R15", and
+the Model 249 sheet says it is "energized by pulling the ALC knob out".
+Neither gives it a designator; S8 is the next free switch number.
+
 ## Ganged S89-1 four-pole, five-position VFO bandswitch
 
 `SW_Rotary_4x5.sub` models the four mechanically linked wafers of S89-1 as

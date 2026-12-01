@@ -3925,6 +3925,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "triton_iv:Octal_Plug"
+			(pin_numbers
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3933,9 +3936,6 @@
 			(jumper_pin_groups
 				("2" "5")
 				("6" "7" "8")
-			)
-			(pin_numbers
-				(hide yes)
 			)
 			(property "Reference" "J"
 				(at 0 0 0)
@@ -4067,6 +4067,42 @@
 					)
 				)
 				(pin passive line
+					(at 0 -10.16 90)
+					(length 0.0254)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -6.35 0)
+					(length 0.0254)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
 					(at -10.16 0 0)
 					(length 0.0254)
 					(name "3"
@@ -4103,24 +4139,6 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -6.35 0)
-					(length 0.0254)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 0 10.16 90)
 					(length 0.0254)
 					(name "5"
@@ -4131,24 +4149,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 0.0254)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4175,24 +4175,6 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -6.35 180)
-					(length 0.0254)
-					(name "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 10.16 0 180)
 					(length 0.0254)
 					(name "7"
@@ -4203,6 +4185,24 @@
 						)
 					)
 					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -6.35 180)
+					(length 0.0254)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6007,7 +6007,7 @@
 		)
 		(uuid "af2ce44f-16c3-4a2f-8281-4bf25c174e1a")
 	)
-	(text ".param S4_POS=1\n.param S5_POS=1"
+	(text ".param S4_POS=1\n.param S5_POS=1\n.param R1_POS=0.5\n.param R3_POS=0.5\n.param R5_POS=0.5\n.param R11_POS=0.5\n.param R14_POS=0.5\n.param R15_POS=0.5\n.param S1_POS=4\n.param S3_CLOSED=0\n.param S6_CLOSED=0\n.param S8_CLOSED=0"
 		(exclude_from_sim no)
 		(at 422.402 230.124 0)
 		(effects
@@ -6213,12 +6213,6 @@
 		(uuid "19770c65-9e2b-4460-b161-e792498fa83b")
 	)
 	(junction
-		(at 416.56 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "20fb8764-aa57-4db6-b9e3-71e9df6c89c2")
-	)
-	(junction
 		(at 151.13 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6229,6 +6223,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "245959b5-3e47-40c7-ab59-d329f7ab7148")
+	)
+	(junction
+		(at 375.92 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29d3a03f-8697-48d4-b924-034589bb16c6")
 	)
 	(junction
 		(at 280.67 203.2)
@@ -6249,6 +6249,12 @@
 		(uuid "2e1a35f8-2eed-4573-a1a7-1c4b49c0b1d0")
 	)
 	(junction
+		(at 361.95 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "315f3d37-c597-4053-9447-2c47c52a7866")
+	)
+	(junction
 		(at 163.83 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6259,6 +6265,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3494a4b3-6104-47b9-ad3d-83b71f1e0b02")
+	)
+	(junction
+		(at 292.1 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36716014-cabe-421c-9c4f-44f5a4e6530b")
+	)
+	(junction
+		(at 416.56 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d05d9e1-e99e-4222-8646-edc4b00bdb20")
 	)
 	(junction
 		(at 172.72 83.82)
@@ -6289,12 +6307,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4239f025-020c-495c-8491-e9e1bdb7ad93")
-	)
-	(junction
-		(at 368.3 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "45a4cc33-db72-4fdb-b751-80d059dd8f63")
 	)
 	(junction
 		(at 361.95 130.81)
@@ -6369,10 +6381,10 @@
 		(uuid "6ce94983-374a-4e2c-aa78-109cb74c4575")
 	)
 	(junction
-		(at 72.39 212.09)
+		(at 361.95 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "70090a5b-06c6-4624-9881-ddb4025154f9")
+		(uuid "6e716a70-8a6b-4bd8-9adf-443b493c6b7c")
 	)
 	(junction
 		(at 176.53 80.01)
@@ -6429,6 +6441,12 @@
 		(uuid "8a105078-bc99-441d-8b9a-3ce2cb57f02a")
 	)
 	(junction
+		(at 368.3 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c850b14-64b4-4bd5-861b-487dee4747fb")
+	)
+	(junction
 		(at 191.77 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6441,28 +6459,16 @@
 		(uuid "9482d007-60f3-48e5-a4e0-404aefc1cee1")
 	)
 	(junction
-		(at 416.56 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "96c2f300-5bfc-4c69-9e46-f1b2cf5ee05b")
-	)
-	(junction
 		(at 422.91 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bf50400-edb7-4826-81a9-e4db00fe2f3d")
 	)
 	(junction
-		(at 416.56 200.66)
+		(at 72.39 212.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9e8f8a88-cc85-40cf-99bd-1fc81d43aa19")
-	)
-	(junction
-		(at 134.62 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a73517fb-1335-408b-a655-64461719d2d8")
+		(uuid "9f04f8ab-ab3b-4d06-8e09-a02cb396676a")
 	)
 	(junction
 		(at 148.59 156.21)
@@ -6525,12 +6531,6 @@
 		(uuid "b97a0f81-5972-40e8-802e-d50a4e55bf8b")
 	)
 	(junction
-		(at 292.1 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc4a154b-6348-454c-b308-96c91dd080c3")
-	)
-	(junction
 		(at 179.07 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6541,6 +6541,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4b00063-3207-4e75-af93-a4e89bb0bd9e")
+	)
+	(junction
+		(at 347.98 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4c88ca8-8f6d-43e6-ac37-d5e4e43ff69c")
 	)
 	(junction
 		(at 153.67 80.01)
@@ -6591,10 +6597,10 @@
 		(uuid "d723aece-5506-4a33-aa90-88d7b3792a63")
 	)
 	(junction
-		(at 408.94 200.66)
+		(at 88.9 191.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d7eeea43-e11a-4647-9fba-99d3918cf13f")
+		(uuid "d7aaa6a3-c639-4b50-be55-241b5502cb19")
 	)
 	(junction
 		(at 346.71 204.47)
@@ -6669,6 +6675,12 @@
 		(uuid "f3c10a3e-343c-4ad4-a331-7715ccba65b8")
 	)
 	(junction
+		(at 416.56 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f85e3b1d-9c57-4ff4-bfcc-1031e6f3cc37")
+	)
+	(junction
 		(at 450.85 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6728,10 +6740,6 @@
 		(at 316.23 209.55)
 		(uuid "dff641f8-4431-4bf3-b7c3-b05da452f006")
 	)
-	(no_connect
-		(at 441.96 82.55)
-		(uuid "ff58962f-3360-4d6b-a402-62512b4a3a7b")
-	)
 	(wire
 		(pts
 			(xy 311.15 224.79) (xy 311.15 234.95)
@@ -6741,6 +6749,16 @@
 			(type default)
 		)
 		(uuid "002c5951-1511-4b2d-a223-a679641e9c21")
+	)
+	(wire
+		(pts
+			(xy 281.94 157.48) (xy 341.63 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0061c793-d0ab-4794-b2cd-56a5f4344f98")
 	)
 	(wire
 		(pts
@@ -6844,7 +6862,7 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 154.94) (xy 332.74 157.48)
+			(xy 332.74 154.94) (xy 332.74 156.21)
 		)
 		(stroke
 			(width 0)
@@ -6891,16 +6909,6 @@
 			(type default)
 		)
 		(uuid "06e35a61-f619-4470-8f05-3f120330754b")
-	)
-	(wire
-		(pts
-			(xy 431.8 172.72) (xy 431.8 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "070bd8f2-73f8-4509-9ad4-7f00433fd1db")
 	)
 	(wire
 		(pts
@@ -6991,6 +6999,16 @@
 			(type default)
 		)
 		(uuid "0b04764b-857b-47c3-b0d2-36c81e726c14")
+	)
+	(wire
+		(pts
+			(xy 416.56 144.78) (xy 416.56 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b3ac279-518b-447a-b175-ebd0c6ce6144")
 	)
 	(wire
 		(pts
@@ -7194,7 +7212,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 33.02) (xy 361.95 110.49)
+			(xy 361.95 33.02) (xy 361.95 88.9)
 		)
 		(stroke
 			(width 0)
@@ -7614,16 +7632,6 @@
 	)
 	(wire
 		(pts
-			(xy 430.53 160.02) (xy 416.56 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "266f6c1c-8858-48c9-a989-b63575faed06")
-	)
-	(wire
-		(pts
 			(xy 444.5 35.56) (xy 440.69 35.56)
 		)
 		(stroke
@@ -7674,6 +7682,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 107.95) (xy 368.3 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28dd30a1-bb6c-4257-b7f6-dcb33c250564")
+	)
+	(wire
+		(pts
 			(xy 433.07 74.93) (xy 449.58 74.93)
 		)
 		(stroke
@@ -7681,6 +7699,16 @@
 			(type default)
 		)
 		(uuid "292c6b2d-d773-47fb-a593-2c22ef9d5b6b")
+	)
+	(wire
+		(pts
+			(xy 361.95 88.9) (xy 361.95 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2942c46b-0fab-459f-820c-884de572330d")
 	)
 	(wire
 		(pts
@@ -7854,6 +7882,16 @@
 	)
 	(wire
 		(pts
+			(xy 361.95 106.68) (xy 440.69 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f1d9916-9aa9-429b-967c-ca30b7013dd1")
+	)
+	(wire
+		(pts
 			(xy 240.03 182.88) (xy 251.46 182.88)
 		)
 		(stroke
@@ -7954,7 +7992,7 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 135.89) (xy 369.57 135.89)
+			(xy 331.47 135.89) (xy 347.98 135.89)
 		)
 		(stroke
 			(width 0)
@@ -8444,6 +8482,16 @@
 	)
 	(wire
 		(pts
+			(xy 379.73 110.49) (xy 379.73 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "410a8850-994a-4bd5-8853-d8f7712e7d9b")
+	)
+	(wire
+		(pts
 			(xy 39.37 102.87) (xy 39.37 118.11)
 		)
 		(stroke
@@ -8614,16 +8662,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 109.22) (xy 368.3 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45d494a5-ffb6-40a3-9edf-44eb66e815ee")
-	)
-	(wire
-		(pts
 			(xy 185.42 80.01) (xy 176.53 80.01)
 		)
 		(stroke
@@ -8694,7 +8732,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 212.09) (xy 77.47 212.09)
+			(xy 72.39 212.09) (xy 73.66 212.09)
 		)
 		(stroke
 			(width 0)
@@ -8934,16 +8972,6 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 109.22) (xy 368.3 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "520179a7-3380-440f-9b09-7ae51d786a57")
-	)
-	(wire
-		(pts
 			(xy 194.31 171.45) (xy 194.31 176.53)
 		)
 		(stroke
@@ -9011,6 +9039,16 @@
 			(type default)
 		)
 		(uuid "550084e9-27e4-46cd-bcd6-1b98d53db981")
+	)
+	(wire
+		(pts
+			(xy 375.92 107.95) (xy 368.3 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551734be-bc55-41a8-bdd1-b31da9b0d1e6")
 	)
 	(wire
 		(pts
@@ -9141,6 +9179,16 @@
 			(type default)
 		)
 		(uuid "58066f3e-0384-4e80-b518-93a93e3241e7")
+	)
+	(wire
+		(pts
+			(xy 118.11 231.14) (xy 118.11 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "581e78ac-31b8-4ac7-b860-5815a37921c3")
 	)
 	(wire
 		(pts
@@ -9554,6 +9602,16 @@
 	)
 	(wire
 		(pts
+			(xy 379.73 107.95) (xy 375.92 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f76d9b0-fd57-4941-aa99-0b81b2238a85")
+	)
+	(wire
+		(pts
 			(xy 149.86 86.36) (xy 149.86 83.82)
 		)
 		(stroke
@@ -9591,16 +9649,6 @@
 			(type default)
 		)
 		(uuid "70d9232e-08cc-4ae4-ac3f-927f8fc81c0c")
-	)
-	(wire
-		(pts
-			(xy 134.62 198.12) (xy 264.16 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "721a7424-52d9-48c1-b209-db0a1f27dc01")
 	)
 	(wire
 		(pts
@@ -9644,6 +9692,16 @@
 	)
 	(wire
 		(pts
+			(xy 436.88 110.49) (xy 379.73 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7427c2cf-0021-4a66-a096-0d172818a79d")
+	)
+	(wire
+		(pts
 			(xy 339.09 31.75) (xy 323.85 31.75)
 		)
 		(stroke
@@ -9681,6 +9739,16 @@
 			(type default)
 		)
 		(uuid "75c620bd-ce1f-49b6-b56b-a0bf84f8a8ba")
+	)
+	(wire
+		(pts
+			(xy 347.98 135.89) (xy 347.98 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75fae096-a388-4d70-b237-4ad54bfc0b36")
 	)
 	(wire
 		(pts
@@ -9761,16 +9829,6 @@
 			(type default)
 		)
 		(uuid "79437520-8ca1-4956-8ad1-a7e479c2ba2b")
-	)
-	(wire
-		(pts
-			(xy 416.56 168.91) (xy 416.56 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79728652-0e0f-4d92-8d74-4e82ead1d536")
 	)
 	(wire
 		(pts
@@ -9881,16 +9939,6 @@
 			(type default)
 		)
 		(uuid "7ea391e6-486d-4072-ab9f-8de23d4366ab")
-	)
-	(wire
-		(pts
-			(xy 118.11 198.12) (xy 134.62 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f50f048-beb2-460b-bcba-d8fe01462ccc")
 	)
 	(wire
 		(pts
@@ -10164,7 +10212,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 200.66) (xy 408.94 200.66)
+			(xy 266.7 200.66) (xy 416.56 200.66)
 		)
 		(stroke
 			(width 0)
@@ -10231,16 +10279,6 @@
 			(type default)
 		)
 		(uuid "905b714e-08ec-40dd-ae1e-02b9c9c0521d")
-	)
-	(wire
-		(pts
-			(xy 408.94 208.28) (xy 408.94 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "908eed5b-b1c9-41b6-b219-6acd4e89d66f")
 	)
 	(wire
 		(pts
@@ -10364,7 +10402,7 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 160.02) (xy 416.56 168.91)
+			(xy 416.56 144.78) (xy 416.56 168.91)
 		)
 		(stroke
 			(width 0)
@@ -10451,6 +10489,16 @@
 			(type default)
 		)
 		(uuid "9a2e8caa-f603-4686-b3b0-0d2d1d083595")
+	)
+	(wire
+		(pts
+			(xy 416.56 82.55) (xy 441.96 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a7de4f1-92b1-47ba-a151-34d838ece4e1")
 	)
 	(wire
 		(pts
@@ -10654,6 +10702,16 @@
 	)
 	(wire
 		(pts
+			(xy 440.69 114.3) (xy 440.69 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a378006d-b307-47f5-adbd-1f4e009105c9")
+	)
+	(wire
+		(pts
 			(xy 368.3 193.04) (xy 368.3 194.31)
 		)
 		(stroke
@@ -10694,6 +10752,16 @@
 	)
 	(wire
 		(pts
+			(xy 347.98 135.89) (xy 369.57 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a47a76c3-abd4-4e56-86b5-e6ad7272bb3a")
+	)
+	(wire
+		(pts
 			(xy 146.05 72.39) (xy 146.05 73.66)
 		)
 		(stroke
@@ -10731,6 +10799,16 @@
 			(type default)
 		)
 		(uuid "a6273024-36c3-4d9a-a09c-1b965ac14438")
+	)
+	(wire
+		(pts
+			(xy 416.56 168.91) (xy 416.56 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6557c2d-17b5-46ec-b10d-fa9ba9d83a4a")
 	)
 	(wire
 		(pts
@@ -10864,7 +10942,7 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 157.48) (xy 292.1 157.48)
+			(xy 332.74 156.21) (xy 292.1 156.21)
 		)
 		(stroke
 			(width 0)
@@ -10891,6 +10969,16 @@
 			(type default)
 		)
 		(uuid "ab128b64-fb68-4b20-b5b6-383d457a88b7")
+	)
+	(wire
+		(pts
+			(xy 361.95 106.68) (xy 361.95 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab2cee36-8209-4b26-beb2-8c09075e0187")
 	)
 	(wire
 		(pts
@@ -11004,6 +11092,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 191.77) (xy 88.9 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0534638-23b5-4da0-afda-fd5a29789af0")
+	)
+	(wire
+		(pts
 			(xy 77.47 59.69) (xy 77.47 85.09)
 		)
 		(stroke
@@ -11054,6 +11152,16 @@
 	)
 	(wire
 		(pts
+			(xy 408.94 201.93) (xy 408.94 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2b33105-fa79-4ec9-bdef-64002b14ffe5")
+	)
+	(wire
+		(pts
 			(xy 125.73 44.45) (xy 109.22 44.45)
 		)
 		(stroke
@@ -11061,6 +11169,16 @@
 			(type default)
 		)
 		(uuid "b2c569b6-02a0-48c1-9928-9f5199b35941")
+	)
+	(wire
+		(pts
+			(xy 431.8 201.93) (xy 408.94 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b303ba8b-ae72-4283-90de-511ad31b90fd")
 	)
 	(wire
 		(pts
@@ -11344,6 +11462,16 @@
 	)
 	(wire
 		(pts
+			(xy 361.95 88.9) (xy 439.42 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c07dd0bf-95f4-4853-918b-968a24a6d640")
+	)
+	(wire
+		(pts
 			(xy 168.91 80.01) (xy 176.53 80.01)
 		)
 		(stroke
@@ -11454,6 +11582,16 @@
 	)
 	(wire
 		(pts
+			(xy 281.94 157.48) (xy 281.94 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8003f05-9e9c-4b2d-8eac-669354948cfc")
+	)
+	(wire
+		(pts
 			(xy 259.08 213.36) (xy 273.05 213.36)
 		)
 		(stroke
@@ -11544,6 +11682,16 @@
 	)
 	(wire
 		(pts
+			(xy 431.8 172.72) (xy 431.8 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb32c6c0-e5f5-47d0-915f-caac4195eacc")
+	)
+	(wire
+		(pts
 			(xy 361.95 163.83) (xy 361.95 172.72)
 		)
 		(stroke
@@ -11604,7 +11752,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 157.48) (xy 292.1 162.56)
+			(xy 292.1 156.21) (xy 292.1 162.56)
 		)
 		(stroke
 			(width 0)
@@ -11854,16 +12002,6 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 144.78) (xy 416.56 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8e46a44-aea6-41cf-b3e6-62c793568eb7")
-	)
-	(wire
-		(pts
 			(xy 153.67 80.01) (xy 161.29 80.01)
 		)
 		(stroke
@@ -12024,7 +12162,7 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 160.02) (xy 297.18 160.02)
+			(xy 297.18 160.02) (xy 430.53 160.02)
 		)
 		(stroke
 			(width 0)
@@ -12224,16 +12362,6 @@
 	)
 	(wire
 		(pts
-			(xy 408.94 200.66) (xy 416.56 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9148879-52c0-4e11-86bd-858b2397d829")
-	)
-	(wire
-		(pts
 			(xy 271.78 31.75) (xy 271.78 63.5)
 		)
 		(stroke
@@ -12314,13 +12442,13 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 231.14) (xy 118.11 198.12)
+			(xy 118.11 194.31) (xy 281.94 194.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec1850a6-4394-4b5a-9907-42b6923ee6a9")
+		(uuid "eb916f68-aec0-4658-9be5-8124edf75ac4")
 	)
 	(wire
 		(pts
@@ -12344,6 +12472,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 198.12) (xy 264.16 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecee349b-a3b3-48fe-9ca0-b5692144b7dc")
+	)
+	(wire
+		(pts
 			(xy 165.1 83.82) (xy 172.72 83.82)
 		)
 		(stroke
@@ -12361,16 +12499,6 @@
 			(type default)
 		)
 		(uuid "eda42aa8-c66a-4539-9f3e-78c451f9254d")
-	)
-	(wire
-		(pts
-			(xy 440.69 109.22) (xy 440.69 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edade78c-cccc-4098-ba11-fd14db3135d1")
 	)
 	(wire
 		(pts
@@ -12541,16 +12669,6 @@
 			(type default)
 		)
 		(uuid "f33702b1-fc4e-43f4-a399-2c96405d62cd")
-	)
-	(wire
-		(pts
-			(xy 416.56 200.66) (xy 431.8 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3bdbbd1-f619-44a9-9ea3-a7972c61f0e3")
 	)
 	(wire
 		(pts
@@ -12813,7 +12931,7 @@
 		(uuid "fff9e115-8f3b-447d-961c-b41926a21db6")
 	)
 	(label "SWR_METER"
-		(at 77.47 212.09 0)
+		(at 73.66 212.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13344,7 +13462,7 @@
 				)
 			)
 		)
-		(property "Value" "L_Small"
+		(property "Value" "1.8uH (estimated)"
 			(at 168.91 157.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13377,6 +13495,39 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
+			(at 173.99 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "L"
+			(at 173.99 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "l=1.8u"
+			(at 173.99 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
 			(at 173.99 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -13886,7 +14037,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Rotary_1x5_multiunit"
+		(property "Value" "Mode Switch"
 			(at 290.83 215.8999 90)
 			(hide yes)
 			(show_name no)
@@ -13921,6 +14072,61 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+			(at 283.21 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/SW_Rotary_6x5.sub"
+			(at 283.21 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_ROTARY_6X5"
+			(at 283.21 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 283.21 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36"
+			(at 283.21 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS={S1_POS}"
 			(at 283.21 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -14905,7 +15111,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Rotary_1x5_multiunit"
+		(property "Value" "Mode Switch"
 			(at 356.87 218.4399 90)
 			(hide yes)
 			(show_name no)
@@ -14940,6 +15146,61 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+			(at 349.25 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/SW_Rotary_6x5.sub"
+			(at 349.25 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_ROTARY_6X5"
+			(at 349.25 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 349.25 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36"
+			(at 349.25 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS={S1_POS}"
 			(at 349.25 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -15398,7 +15659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2769bab6-55c9-40a8-b6b9-fd1e024347d6")
-		(property "Reference" "S1"
+		(property "Reference" "S7"
 			(at 453.39 195.5799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15409,7 +15670,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TR-R"
+		(property "Value" "PWR SW"
 			(at 453.39 196.8499 90)
 			(hide yes)
 			(show_name no)
@@ -15463,7 +15724,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "S1")
+					(reference "S7")
 					(unit 1)
 				)
 			)
@@ -16015,7 +16276,7 @@
 				)
 			)
 		)
-		(property "Sim.Device" "R"
+		(property "Sim.Library" "spice/models/Potentiometer_Position.sub"
 			(at 351.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -16026,7 +16287,7 @@
 				)
 			)
 		)
-		(property "Sim.Type" "POT"
+		(property "Sim.Name" "POT_POSITION"
 			(at 351.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -16037,7 +16298,29 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+		(property "Sim.Device" "SUBCKT"
+			(at 351.79 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 351.79 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "R=10k POS={R14_POS}"
 			(at 351.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -16401,7 +16684,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Rotary_1x5_multiunit"
+		(property "Value" "Mode Switch"
 			(at 330.2 176.5299 90)
 			(hide yes)
 			(show_name no)
@@ -16436,6 +16719,61 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+			(at 322.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/SW_Rotary_6x5.sub"
+			(at 322.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_ROTARY_6X5"
+			(at 322.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 322.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36"
+			(at 322.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS={S1_POS}"
 			(at 322.58 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16575,7 +16913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3967087d-7470-471c-95de-76d6e493dd05")
-		(property "Reference" "R9"
+		(property "Reference" "R3"
 			(at 435.864 177.038 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16630,7 +16968,7 @@
 				)
 			)
 		)
-		(property "Sim.Device" "R"
+		(property "Sim.Library" "spice/models/Potentiometer_Position.sub"
 			(at 430.53 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -16641,7 +16979,7 @@
 				)
 			)
 		)
-		(property "Sim.Type" "POT"
+		(property "Sim.Name" "POT_POSITION"
 			(at 430.53 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -16652,7 +16990,29 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+		(property "Sim.Device" "SUBCKT"
+			(at 430.53 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 430.53 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "R=10k POS={R3_POS}"
 			(at 430.53 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -16675,7 +17035,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "R9")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -17155,7 +17515,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Rotary_1x5_multiunit"
+		(property "Value" "Mode Switch"
 			(at 304.8 175.2599 90)
 			(hide yes)
 			(show_name no)
@@ -17190,6 +17550,61 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+			(at 297.18 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/SW_Rotary_6x5.sub"
+			(at 297.18 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_ROTARY_6X5"
+			(at 297.18 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 297.18 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36"
+			(at 297.18 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS={S1_POS}"
 			(at 297.18 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -17722,6 +18137,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 375.92 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56d0500a-f848-462b-bdcd-846e954d29c5")
+		(property "Reference" "#PWR0233"
+			(at 375.92 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 375.92 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 375.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 375.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95df3a15-0719-401e-8a36-5f43e8e0c430")
+		)
+		(instances
+			(project "triton_540"
+				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
+					(reference "#PWR0233")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "triton_iv:SW_Rotary_1x5_multiunit")
 		(at 243.84 147.32 270)
 		(unit 6)
@@ -18127,6 +18621,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 88.9 207.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ecd25a9-2d16-4b25-9e09-aa46f988e335")
+		(property "Reference" "#PWR0234"
+			(at 88.9 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c7b4958-f92e-4713-a200-462e07880a17")
+		)
+		(instances
+			(project "triton_540"
+				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
+					(reference "#PWR0234")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer_Trim_US")
 		(at 440.69 127 0)
 		(mirror y)
@@ -18193,7 +18765,7 @@
 				)
 			)
 		)
-		(property "Sim.Device" "R"
+		(property "Sim.Library" "spice/models/Potentiometer_Position.sub"
 			(at 440.69 127 0)
 			(hide yes)
 			(show_name no)
@@ -18204,7 +18776,7 @@
 				)
 			)
 		)
-		(property "Sim.Type" "POT"
+		(property "Sim.Name" "POT_POSITION"
 			(at 440.69 127 0)
 			(hide yes)
 			(show_name no)
@@ -18215,7 +18787,29 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+		(property "Sim.Device" "SUBCKT"
+			(at 440.69 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 440.69 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "R=25k POS={R5_POS}"
 			(at 440.69 127 0)
 			(hide yes)
 			(show_name no)
@@ -18339,7 +18933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "618eea01-319e-445f-859f-86a24c91f243")
-		(property "Reference" "R13"
+		(property "Reference" "R12"
 			(at 354.33 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18403,7 +18997,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "R13")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -18874,6 +19468,61 @@
 				)
 			)
 		)
+		(property "Sim.Library" "spice/models/SW_SPST_Position.sub"
+			(at 422.91 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_SPST_POSITION"
+			(at 422.91 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 422.91 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 422.91 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "CLOSED={S6_CLOSED}"
+			(at 422.91 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d5407f60-ad66-4ac5-b5a9-941fd5cd655e")
 		)
@@ -18901,7 +19550,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e2e2365-0719-4195-b540-0969596e4657")
-		(property "Reference" "R1"
+		(property "Reference" "R7"
 			(at 398.78 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18965,7 +19614,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "R1")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -19571,6 +20220,87 @@
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
 					(reference "S4")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 375.92 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "769cc07b-e5ff-4898-9f61-ec88f772df8b")
+		(property "Reference" "C2"
+			(at 370.84 110.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ".47u"
+			(at 369.824 112.776 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 375.92 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 375.92 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06453a0d-9b60-4bd6-b93a-0343cab8e6db")
+		)
+		(pin "2"
+			(uuid "6a35bf5a-a7f9-456d-a9bf-a0c9786b449a")
+		)
+		(instances
+			(project "triton_540"
+				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
+					(reference "C2")
+					(unit 1)
 				)
 			)
 		)
@@ -20218,7 +20948,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "909ef84e-7d0b-4fc9-a584-cfa68b5051c2")
-		(property "Reference" "R14"
+		(property "Reference" "R16"
 			(at 222.25 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20280,7 +21010,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "R14")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -20364,6 +21094,88 @@
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 88.9 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "925cdb11-87c9-43fe-9625-92a62a4e9155")
+		(property "Reference" "C7"
+			(at 91.44 202.7681 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "35u"
+			(at 91.44 205.3081 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor, small US symbol"
+			(at 88.9 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c956820c-2c2c-4db3-8453-e38fe3209bbe")
+		)
+		(pin "2"
+			(uuid "fede83ce-1094-45c1-88f1-1634420eeb10")
+		)
+		(instances
+			(project "triton_540"
+				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -21480,7 +22292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab4e6702-a0aa-476d-a8a1-ea9ec4603848")
-		(property "Reference" "C2"
+		(property "Reference" "C24"
 			(at 440.69 157.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21544,7 +22356,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "C2")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -21630,7 +22442,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim_US")
-		(at 440.69 114.3 0)
+		(at 440.69 110.49 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -21641,7 +22453,7 @@
 		(dnp no)
 		(uuid "b055be8e-eccf-4ffe-8da5-98a2ae2c41db")
 		(property "Reference" "R1"
-			(at 443.23 111.506 0)
+			(at 443.23 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21652,7 +22464,7 @@
 			)
 		)
 		(property "Value" "25k"
-			(at 443.23 113.538 0)
+			(at 443.23 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21663,7 +22475,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 440.69 114.3 0)
+			(at 440.69 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21674,7 +22486,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 440.69 114.3 0)
+			(at 440.69 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21685,7 +22497,7 @@
 			)
 		)
 		(property "Description" "Trim-potentiometer, US symbol"
-			(at 440.69 114.3 0)
+			(at 440.69 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21695,8 +22507,8 @@
 				)
 			)
 		)
-		(property "Sim.Device" "R"
-			(at 440.69 114.3 0)
+		(property "Sim.Library" "spice/models/Potentiometer_Position.sub"
+			(at 440.69 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21706,8 +22518,8 @@
 				)
 			)
 		)
-		(property "Sim.Type" "POT"
-			(at 440.69 114.3 0)
+		(property "Sim.Name" "POT_POSITION"
+			(at 440.69 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21717,8 +22529,30 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 440.69 114.3 0)
+		(property "Sim.Device" "SUBCKT"
+			(at 440.69 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 440.69 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "R=25k POS={R1_POS}"
+			(at 440.69 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22051,7 +22885,7 @@
 				)
 			)
 		)
-		(property "Sim.Device" "R"
+		(property "Sim.Library" "spice/models/Potentiometer_Position.sub"
 			(at 345.44 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -22062,7 +22896,7 @@
 				)
 			)
 		)
-		(property "Sim.Type" "POT"
+		(property "Sim.Name" "POT_POSITION"
 			(at 345.44 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -22073,7 +22907,29 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+		(property "Sim.Device" "SUBCKT"
+			(at 345.44 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 345.44 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "R=25k POS={R11_POS}"
 			(at 345.44 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -22205,7 +23061,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Rotary_1x5_multiunit"
+		(property "Value" "Mode Switch"
 			(at 318.77 218.4399 90)
 			(hide yes)
 			(show_name no)
@@ -22240,6 +23096,61 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+			(at 311.15 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/SW_Rotary_6x5.sub"
+			(at 311.15 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_ROTARY_6X5"
+			(at 311.15 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 311.15 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36"
+			(at 311.15 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS={S1_POS}"
 			(at 311.15 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -23128,7 +24039,7 @@
 				)
 			)
 		)
-		(property "Value" "L_Small"
+		(property "Value" "1.8uH (estimated)"
 			(at 153.67 157.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23161,6 +24072,39 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
+			(at 158.75 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "L"
+			(at 158.75 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "l=1.8u"
+			(at 158.75 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
 			(at 158.75 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -23441,7 +24385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d099c97c-0fa7-41ef-a714-38a10858ab5e")
-		(property "Reference" "Cxx"
+		(property "Reference" "C23"
 			(at 196.85 177.9269 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23505,7 +24449,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "Cxx")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -23616,7 +24560,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Rotary_1x5_multiunit"
+		(property "Value" "Mode Switch"
 			(at 350.52 176.5299 90)
 			(hide yes)
 			(show_name no)
@@ -23651,6 +24595,61 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+			(at 342.9 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/SW_Rotary_6x5.sub"
+			(at 342.9 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_ROTARY_6X5"
+			(at 342.9 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 342.9 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36"
+			(at 342.9 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "POS={S1_POS}"
 			(at 342.9 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -23834,6 +24833,61 @@
 			)
 		)
 		(property "Description" ""
+			(at 25.4 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/Potentiometer_Position.sub"
+			(at 25.4 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "POT_POSITION"
+			(at 25.4 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 25.4 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 25.4 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "R=25k POS={R15_POS}"
 			(at 25.4 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -24040,7 +25094,7 @@
 				)
 			)
 		)
-		(property "Value" "L_Small"
+		(property "Value" "10uH (estimated)"
 			(at 115.57 190.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24073,6 +25127,39 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
+			(at 115.57 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "L"
+			(at 115.57 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "l=10u"
+			(at 115.57 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
 			(at 115.57 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -24233,6 +25320,61 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 124.46 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/SW_SPST_Position.sub"
+			(at 124.46 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_SPST_POSITION"
+			(at 124.46 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 124.46 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 124.46 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "CLOSED={S3_CLOSED}"
 			(at 124.46 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -25307,7 +26449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f738847b-66b8-4bee-a2bf-2d4765491114")
-		(property "Reference" "SW1"
+		(property "Reference" "S8"
 			(at 346.71 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -25318,7 +26460,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "BLANKER (on R15 ALC)"
 			(at 346.71 127 0)
 			(hide yes)
 			(show_name no)
@@ -25362,6 +26504,61 @@
 				)
 			)
 		)
+		(property "Sim.Library" "spice/models/SW_SPST_Position.sub"
+			(at 346.71 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SW_SPST_POSITION"
+			(at 346.71 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 346.71 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 346.71 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "CLOSED={S8_CLOSED}"
+			(at 346.71 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field5" " NB On-Off on R15"
 			(at 346.964 133.35 0)
 			(show_name no)
@@ -25381,7 +26578,7 @@
 		(instances
 			(project "triton_540"
 				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "SW1")
+					(reference "S8")
 					(unit 1)
 				)
 			)
@@ -25410,7 +26607,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker"
+		(property "Value" "8 ohm (estimated)"
 			(at 452.12 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25444,6 +26641,39 @@
 			)
 		)
 		(property "Description" "Speaker"
+			(at 447.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 447.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "r=8"
+			(at 447.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
 			(at 447.04 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -26589,6 +27819,7 @@
 		(uuid "77fb667b-be2d-49b6-9adb-5ffa8452329e")
 		(property "Sheetname" "Accessory Noise Blanker Mod 249"
 			(at 283.21 118.6684 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26600,6 +27831,7 @@
 		)
 		(property "Sheetfile" "249_noise_blanker.kicad_sch"
 			(at 283.21 142.8246 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27274,6 +28506,7 @@
 		(uuid "a7867bf8-3980-4154-a2b2-907c27cdebac")
 		(property "Sheetname" "SSB Generator 80282"
 			(at 369.57 114.8584 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27285,6 +28518,7 @@
 		)
 		(property "Sheetfile" "80282_ssb_generator.kicad_sch"
 			(at 369.57 141.5546 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
