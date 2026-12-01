@@ -5,6 +5,21 @@ historical components used in the Ten-Tec Triton IV Model 540 reconstruction.
 KiCad symbols should point to these local files so the design does not depend
 on external links remaining available.
 
+## 80307 low-pass filters
+
+- File: [TenTec_80307_LPFilter_1978.pdf](TenTec_80307_LPFilter_1978.pdf)
+- Manufacturer: Ten-Tec
+- Document: *80307 LP Filter*, drawing dated January 1978
+- Original publication: *Model 540 Owner’s Manual*, service section
+- Extracted page: Local manual PDF page 46 / printed page 3-30, including the circuit description, schematic, and assembly photograph
+- Assembly: 80307, C1–C16, L1–L10, and S1A/S1B
+- Archive source: [Ten-Tec’s Model 540 documentation listing](https://www.tentec.com/obsolete-product-documentation-list/). This excerpt was extracted from the project’s [local manual scan](../literature/540%20Triton%20Owner%20Manual.pdf).
+- SHA-256: `d815707f3920c61039f59d66833db109224472a660b4ba5b0c2f76fed362ec12`
+
+This is the factory assembly reference. Ten-Tec specifies 1,000 V mica
+capacitors and the coil inductances, and gives the switch wiring. Individual
+capacitor, coil-core, and switch manufacturer part numbers are undocumented.
+
 ## 80308 crystal calibrator
 
 These Texas Instruments device sheets support IC-1 and IC-2 on manual PDF
@@ -98,7 +113,8 @@ lot or package revision fitted to this radio. No substitute parts are assigned.
 - Extracted pages: Device printed page 2-204; appended package/style page 8-2 (PDF page 837) from 1991 DL126 Rev. 3. Style 1 is 1=E, 2=B, 3=C; the later case 29-04 outline is supplementary, while the device page specifies case 29-02
 - Used by: assembly 80274, Q74-3; assembly 80282, Q1 through Q3;
   Model 249 noise blanker, Q49-1 through Q49-5; assembly 80280,
-  Q80-1, Q80-2, Q80-5, Q80-8, and Q80-9; assembly 80285, Q85-1 and Q85-2
+  Q80-1, Q80-2, Q80-5, Q80-8, and Q80-9; assembly 80285, Q85-1 and Q85-2;
+  assembly 80281, Q81-2 through Q81-4; assembly 80284, Q84-1 through Q84-3
 - Archive source: <https://datasheet4u.com/pdf/1115234/MPS6514.pdf>
 - Package supplement source: <https://www.bitsavers.org/components/motorola/_dataBooks/1991_DL126r3_Motorola_Small-Signal_Transistors_FETs_and_Diodes.pdf>
 - Archived file SHA-256: E9A2791869ED3FDE04CC2622717A615A8F2C78B47AEB910D0CD93B5A73E7CB82
@@ -126,14 +142,15 @@ lot or package revision fitted to this radio. No substitute parts are assigned.
 - Archive source: <https://datasheet.octopart.com/LM380N-National-Semiconductor-datasheet-7275687.pdf>
 - Archived file SHA-256: 2A93CBCC4B527A974060AC2FE1396408B5B9E5A819E0162A482459EF5F6C0398
 
-### 1N4154 (D74-1, D80-1, D80-2)
+### 1N4154
 
 - File: [Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf](Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf)
 - Manufacturer: Fairchild Semiconductor
 - Document: *1N4154 High Conductance Fast Diode, Discrete Power and Signal Technologies*
 - Original publication: Revision A, September 21, 1998 (copyright 1997)
 - Extracted pages: Source PDF page 1, including DO-35 dimensions and cathode band; trademark page omitted
-- Used by: assembly 80274, D74-1; assembly 80280, D80-1 and D80-2
+- Used by: assembly 80274, D74-1; assembly 80280, D80-1 and D80-2;
+  assembly 80281, D81-1 through D81-3; assembly 80284, D84-1 through D84-5
 - Archive source: <https://www.sm0vpo.com/_pdf/1N/1N4154.pdf>
 - Archived file SHA-256: 0F6607CE3231C1A442E40ED800AEFC8D2FCE1A501A83BF57C706B4C019EE583B
 
@@ -240,13 +257,66 @@ document the parts, but not the production lots installed by Ten-Tec.
 - Document: *Axial-Lead Glass Passivated Standard Recovery Rectifiers*, 1N4001/D, Rev. 18 (June 2024)
 - Original publication: onsemi 1N4001/D device datasheet
 - Extracted pages: PDF 1–6, including the 1N4002 ratings and case 59–10 outline
-- Used by: assembly 80285, D85-1 through D85-4
+- Used by: assembly 80285, D85-1 through D85-4, and assembly 80276, D76-1 and D76-2
 - Archive source: <https://www.onsemi.com/pdf/datasheet/1n4001-d.pdf>
 - Archived file SHA-256: 6C326837B8136FBB35062067174DFB1DF6781751F89DEEEF765D67A0C0983DA3
 
 ### PT3647
 
-- Used by: assembly 80285, Q85-5
-- Ten-Tec Model 540 Owner Manual PDF pages 42–43 (printed 3-26–3-27) identify the device, show its circuit terminals and provide service voltages.
+- Used by: assembly 80285, Q85-5, and assembly 80276, Q76-1 and Q76-2
+- Ten-Tec Model 540 Owner Manual PDF pages 42–43 (printed 3-26–3-27) identify the device, show its circuit terminals and provide service voltages. PDF pages 44–45 (printed 3-28–3-29) cover its use in the final amplifier.
 - Contemporary and later reports attribute the PT3647 to TRW. A manufacturer datasheet and package pin numbering remain unverified.
 - Contemporary reference: [CQ, March 1982, Argonaut 515 review](https://msr.zapto.org/radio/CQ-AR/1982/03%20March%201982.pdf)
+
+### PT9784
+
+- File: [Motorola_PT9784-PT9784A_RFDeviceData_undated.pdf](Motorola_PT9784-PT9784A_RFDeviceData_undated.pdf)
+- Manufacturer: Motorola
+- Document: *The RF Line — SSB Power Transistors*, PT9784 and PT9784A
+- Original publication: *Motorola RF Device Data*, undated scan
+- Extracted pages: PDF 1–2, printed 2-1136–2-1137, with the PT9784 Case 211-07 Style 1 package identification
+- Used by: assembly 80276, Q76-3 and Q76-4
+- Package pin assignment source: [Motorola Case 211-07 Style 1 outline, MRF455 data, p. 3](https://www.rigpix.com/components/mrf455.pdf)
+- Archive source: <https://radio-hobby.org/uploads/datasheet/38/pt97/pt9784.pdf>
+- Archived file SHA-256: FEE001358B395845E291D79D9D0607C22965EDFE42F83F194827DF27DA1275E7
+
+### 1N748
+
+- File: [Motorola_1N748_SemiconductorDataLibrary_1972.pdf](Motorola_1N748_SemiconductorDataLibrary_1972.pdf)
+- Manufacturer: Motorola Semiconductor Products
+- Document: *1N746 through 1N759 and 1N4370 through 1N4372 Zener Diodes*
+- Original publication: *The Semiconductor Data Library*, first edition, Volume 1 (1972)
+- Extracted pages: PDF 26–27, printed 1-9–1-10, including Case 51 (DO-7), cathode marking, and the 1N748 ratings
+- Used by: assembly 80284, D84-6
+- Archive source: <https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1972_Motorola_Semiconductor_Library_First_Edition_Vol1.pdf>
+- Archived file SHA-256: 7E3C3800F7B6A7CC35C2BF8B961847A34A1335B1AB9F22A78AA4A567C6D7993B
+
+### D3 ALC indicator
+
+The Model 540 chassis drawing (PDF page 21, printed 3-4) identifies D3 as the ALC indicator LED. Its manufacturer, part number, and package are unknown.
+
+### MJE520
+
+- File: [Motorola_MJE520_SemiconductorTechnicalData_undated.pdf](Motorola_MJE520_SemiconductorTechnicalData_undated.pdf)
+- Manufacturer: Motorola Semiconductor Products
+- Document: *MJE520 Plastic Medium Power NPN Silicon Transistor*
+- Original publication: Motorola Semiconductor Technical Data, undated device sheet
+- Extracted pages: NRAO report PDF page 177, reproducing Motorola printed pages 3-886 and 3-887, with Case 77 Style 1 (1=E, 2=C, 3=B)
+- Used by: assembly 80281, Q81-1
+- Archive source: <https://library.nrao.edu/public/memos/vlba/tech/VLBATR_08C.pdf>
+- Archived file SHA-256: 66B485520121A984E35EA2B0BD78295363E9937B15862BE4C8D922BE0BD72540
+
+### MC1723CL
+
+- File: [Motorola_MC1723CL_VoltageRegulator_undated.pdf](Motorola_MC1723CL_VoltageRegulator_undated.pdf)
+- Manufacturer: Motorola
+- Document: *MC1723 / MC1723C Voltage Regulator*
+- Original publication: Motorola SC (Telecom), undated scan beginning at printed page 358
+- Extracted pages: PDF 1–12 of the device document, including the ceramic DIP Case 632-08
+- Used by: assembly 80281, U81-1
+- Archive source: existing project archive [MC1723.PDF](../literature/MC1723.PDF), Motorola scan indexed by <https://www.alldatasheet.com/datasheet-pdf/pdf/167592/MOTOROLA/MC1723.html>
+- Archived file SHA-256: F190104EA524173D143F7A10A544010BE15121FC2B921FB1DC737437E20B7BE5
+
+### D4 offset tuning indicator
+
+The chassis drawing (Model 540 manual PDF page 21, printed 3-4) shows the OT indicator LED as D4. Its part number is unknown.

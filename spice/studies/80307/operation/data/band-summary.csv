@@ -1,0 +1,7 @@
+case,band_low_mhz,band_high_mhz,low_edge_db,high_edge_db,minimum_in_band_db,first_at_or_below_minus_3db_mhz,minimum_second_harmonic_rejection_db,minimum_third_harmonic_rejection_db,maximum_input_reflected_power_pct
+80m,3.5,4.0,-0.219,-0.053,-0.219,5.550,11.634,28.325,4.857
+40m,7.0,7.5,-0.235,-0.070,-0.235,8.500,26.680,43.429,5.185
+20m,14.0,14.5,-0.045,-0.011,-0.045,16.925,25.671,42.300,0.952
+15m,21.0,21.5,-0.016,-0.080,-0.080,25.275,24.526,41.308,1.750
+10m,28.0,30.0,-2.185,-5.096,-5.096,28.675,21.834,25.327,69.051
+10m-no-c16,28.0,30.0,-0.008,-0.305,-0.305,34.500,20.267,34.043,6.688

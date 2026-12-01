@@ -1,0 +1,1920 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator kicad_symbol_editor)
+	(generator_version "10.0")
+	(symbol "Relay_SPDT_SPST"
+		(pin_names
+			(hide yes)
+		)
+		(pin_numbers
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "K"
+			(at 0 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Relay_SPDT_SPST"
+			(at 0 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Relay_SPDT_SPST_0_1"
+			(rectangle
+				(start -3.81 1.905)
+				(end 7.62 -1.905)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 0)
+					(xy -3.81 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 0)
+					(xy 8.89 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 17.78 1.27)
+					(xy 17.78 -1.27)
+					(xy 21.59 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 36.83 1.27)
+					(xy 36.83 -1.27)
+					(xy 41.91 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 25.4 -6.35)
+					(xy 25.4 -1.27)
+					(xy 29.21 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 45.72 -7.62)
+					(xy 45.72 -1.27)
+					(xy 52.07 3.81)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 25.4 -1.27)
+				(radius 0.3937)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 45.72 -1.27)
+				(radius 0.3937)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 8.89 -2.54)
+					(xy 12.7 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.97 -2.54)
+					(xy 16.51 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 30.48 -2.54)
+					(xy 33.02 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 34.29 -2.54)
+					(xy 35.56 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Relay_SPDT_SPST_1_1"
+			(pin passive line
+				(at 10.16 0 180)
+				(length 1.27)
+				(name "Coil+"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 0 0)
+				(length 1.27)
+				(name "Coil-"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 36.83 2.54 270)
+				(length 1.27)
+				(name "NO1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 54.61 3.81 180)
+				(length 2.54)
+				(name "NC1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 45.72 -8.89 90)
+				(length 1.27)
+				(name "C1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 17.78 2.54 270)
+				(length 1.27)
+				(name "NO2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 25.4 -7.62 90)
+				(length 1.27)
+				(name "C2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Bias_Terminals"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Bias_Terminals"
+			(at 0 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Bias_Terminals_0_1"
+			(circle
+				(center 0 0)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -8.89)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -17.78)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -26.67)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -35.56)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -44.45)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -53.34)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Bias_Terminals_1_1"
+			(pin passive line
+				(at 0 0 180)
+				(length 0)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -8.89 180)
+				(length 0)
+				(name "DIODE"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -17.78 180)
+				(length 0)
+				(name "BIAS"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -26.67 180)
+				(length 0)
+				(name "tD"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -35.56 180)
+				(length 0)
+				(name "T"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -44.45 180)
+				(length 0)
+				(name "+12"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -53.34 180)
+				(length 0)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+		)
+		(pin_numbers
+			(hide yes)
+		)
+	)
+	(symbol "Relay_and_Offset_Terminals"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Relay_and_Offset_Terminals"
+			(at 0 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Relay_and_Offset_Terminals_0_1"
+			(circle
+				(center 0 0)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -8.89)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -17.78)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -26.67)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -35.56)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -44.45)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -53.34)
+				(radius 0.6604)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Relay_and_Offset_Terminals_1_1"
+			(pin passive line
+				(at 0 0 0)
+				(length 0)
+				(name "NO2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -8.89 0)
+				(length 0)
+				(name "NO1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -17.78 0)
+				(length 0)
+				(name "NC1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -26.67 0)
+				(length 0)
+				(name "C2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -35.56 0)
+				(length 0)
+				(name "C1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -44.45 0)
+				(length 0)
+				(name "OT ON-OFF"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -53.34 0)
+				(length 0)
+				(name "OT LITE"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+		)
+		(pin_numbers
+			(hide yes)
+		)
+	)
+	(symbol "MC1723CL_80281"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -21.59 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MC1723CL_80281"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MC1723CL_VoltageRegulator_undated.pdf"
+			(at -1.27 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Adjustable positive or negative linear voltage regulator, 2 V to 37 V output, 150 mA, ceramic 14-pin DIP"
+			(at -1.27 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "voltage regulator adjustable linear regulator controller current limit MC1723 LM723 uA723 ceramic DIP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MC1723CL_80281_0_0"
+			(pin no_connect line
+				(at 15.24 -8.89 90)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -8.89 90)
+				(length 2.54)
+				(name "CURR_LIMIT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 5.08 -8.89 90)
+				(length 2.54)
+				(name "CURR_SENSE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 0 -8.89 90)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 -8.89 90)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at -10.16 -8.89 90)
+				(length 2.54)
+				(name "VREF"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -15.24 -8.89 90)
+				(length 2.54)
+				(name "VEE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -15.24 8.89 270)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at -10.16 8.89 270)
+				(length 2.54)
+				(name "VZ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -5.08 8.89 270)
+				(length 2.54)
+				(name "VOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 8.89 270)
+				(length 2.54)
+				(name "VC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 8.89 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 8.89 270)
+				(length 2.54)
+				(name "COMP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 8.89 270)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 0.95 0.95)
+						)
+					)
+				)
+			)
+		)
+		(symbol "MC1723CL_80281_0_1"
+			(rectangle
+				(start -17.78 6.35)
+				(end 17.78 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "1"
+				(at 15.24 -4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "2"
+				(at 10.16 -4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "3"
+				(at 5.08 -4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "4"
+				(at 0 -4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "5"
+				(at -5.08 -4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "6"
+				(at -10.16 -4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "7"
+				(at -15.24 -4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "8"
+				(at -15.24 4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "9"
+				(at -10.16 4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "10"
+				(at -5.08 4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "11"
+				(at 0 4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "12"
+				(at 5.08 4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "13"
+				(at 10.16 4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+			(text "14"
+				(at 15.24 4.953 0)
+				(effects
+					(font
+						(size 0.95 0.95)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(pin_names
+			(hide yes)
+		)
+		(pin_numbers
+			(hide yes)
+		)
+	)
+	(symbol "GND_Factory"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_Factory_0_1"
+			(polyline
+				(pts
+					(xy 0 0)
+					(xy 0 -1.0795)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.0955 -1.0795)
+					(xy 1.651 -1.0795)
+					(xy 2.286 -2.0955)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -1.0795)
+					(xy -1.0795 -2.0955)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.0795)
+					(xy 0.6985 -2.0955)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_Factory_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Q_NPN_EBC_Factory"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN_EBC"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, emitter/base/collector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NPN_EBC_Factory_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0)
+					(xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905)
+					(xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NPN_EBC_Factory_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635)
+					(xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635)
+					(xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778)
+					(xy 1.778 -1.27)
+					(xy 2.286 -2.286)
+					(xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(pin_numbers
+			(hide yes)
+		)
+	)
+	(symbol "Q_NPN_ECB_Factory"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN_ECB"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, emitter/collector/base"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=C 3=B"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NPN_ECB_Factory_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0)
+					(xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905)
+					(xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NPN_ECB_Factory_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635)
+					(xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635)
+					(xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778)
+					(xy 1.778 -1.27)
+					(xy 2.286 -2.286)
+					(xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(pin_numbers
+			(hide yes)
+		)
+	)
+)

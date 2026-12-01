@@ -1,0 +1,43 @@
+case,analysis,fixture
+keying-gear,.tran 5n 2.2m 0 5n,"imposed 10 us edges, gear integration"
+keying-trap,.tran 5n 2.2m 0 5n,"imposed 10 us edges, trap integration"
+final-idle-off,.op,steady final bias with no RF
+final-idle-nominal,.op,steady final bias with no RF
+keying-fine,tran 1n 2.2m 0 1n,full imposed keying cycle at finer timestep
+trim-0.750,.op,R76-11 transmit-bias sweep
+trim-0.760,.op,R76-11 transmit-bias sweep
+trim-0.770,.op,R76-11 transmit-bias sweep
+trim-0.780,.op,R76-11 transmit-bias sweep
+trim-0.790,.op,R76-11 transmit-bias sweep
+trim-0.800,.op,R76-11 transmit-bias sweep
+trim-0.810,.op,R76-11 transmit-bias sweep
+trim-0.820,.op,R76-11 transmit-bias sweep
+trim-0.830,.op,R76-11 transmit-bias sweep
+trim-0.840,.op,R76-11 transmit-bias sweep
+trim-0.850,.op,R76-11 transmit-bias sweep
+trim-0.860,.op,R76-11 transmit-bias sweep
+trim-0.870,.op,R76-11 transmit-bias sweep
+trim-0.875,.op,R76-11 transmit-bias sweep
+trim-0.880,.op,R76-11 transmit-bias sweep
+trim-0.890,.op,R76-11 transmit-bias sweep
+trim-0.900,.op,R76-11 transmit-bias sweep
+trim-0.910,.op,R76-11 transmit-bias sweep
+trim-0.920,.op,R76-11 transmit-bias sweep
+trim-0.930,.op,R76-11 transmit-bias sweep
+trim-0.940,.op,R76-11 transmit-bias sweep
+trim-0.950,.op,R76-11 transmit-bias sweep
+trim-0.960,.op,R76-11 transmit-bias sweep
+trim-0.970,.op,R76-11 transmit-bias sweep
+final-bias,.dc Vbias 0 .75 .005,final bias voltage sweep
+signal-path,.tran 0.5n 12u 0 0.5n,14.2 MHz nominal transmit RF
+factory,.ac lin 266 3.5meg 30meg,Factory topology
+driver_feedback_rf_open,.ac lin 266 3.5meg 30meg,Driver RF feedback suppressed
+final_feedback_rf_open,.ac lin 266 3.5meg 30meg,Final RF feedback suppressed
+lower_ratio_coupling,.ac lin 266 3.5meg 30meg,"0.75× secondary ratios, K = 0.970"
+higher_ratio_coupling,.ac lin 266 3.5meg 30meg,"1.25× secondary ratios, K = 0.995"
+distortion-idle-low,.op,no-drive final idle at selected bias
+distortion-low,.tran 0.5n 12u 0 0.5n,14.2 MHz fixed-drive crossover comparison
+distortion-idle-intermediate,.op,no-drive final idle at selected bias
+distortion-intermediate,.tran 0.5n 12u 0 0.5n,14.2 MHz fixed-drive crossover comparison
+distortion-idle-factory_idle,.op,no-drive final idle at selected bias
+distortion-factory_idle,.tran 0.5n 12u 0 0.5n,14.2 MHz fixed-drive crossover comparison

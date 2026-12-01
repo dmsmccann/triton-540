@@ -40,7 +40,9 @@ VECTORS = {
     "mixer_positive_v": "v(net-_s89-1c-c-com_)",
     "mixer_negative_v": "v(net-_r89-13-pad2_)",
     "filter_output_v": "v(net-_q89-1-g_)",
-    "vfo_out_v": "v(/vfo-80289/out)",
+    # VFO OUT: octal plug J2 jumpers pins 6-7-8 join it to the 80287
+    # Rx/Tx VFO pins, and KiCad names the merged net after Rx VFO.
+    "vfo_out_v": "v(/tx_rx_mixer_80287/rx_vfo)",
 }
 
 

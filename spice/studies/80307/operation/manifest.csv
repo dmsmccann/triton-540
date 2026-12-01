@@ -1,0 +1,7 @@
+run_id,analysis,command,source_schematic,switch_position,c07_16_installed,start_hz,stop_hz,step_hz,points
+80m,linear AC,uv run --with matplotlib python spice/tools/run_80307_operation.py,80307_low_pass_filter.kicad_sch,1,yes,500000,100000000,25000,3981
+40m,linear AC,uv run --with matplotlib python spice/tools/run_80307_operation.py,80307_low_pass_filter.kicad_sch,2,yes,500000,100000000,25000,3981
+20m,linear AC,uv run --with matplotlib python spice/tools/run_80307_operation.py,80307_low_pass_filter.kicad_sch,3,yes,500000,100000000,25000,3981
+15m,linear AC,uv run --with matplotlib python spice/tools/run_80307_operation.py,80307_low_pass_filter.kicad_sch,4,yes,500000,100000000,25000,3981
+10m,linear AC,uv run --with matplotlib python spice/tools/run_80307_operation.py,80307_low_pass_filter.kicad_sch,5,yes,500000,100000000,25000,3981
+10m-no-c16,linear AC,uv run --with matplotlib python spice/tools/run_80307_operation.py,80307_low_pass_filter.kicad_sch,5,no,500000,100000000,25000,3981

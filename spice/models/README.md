@@ -1,5 +1,98 @@
 # SPICE model reference
 
+## 80307 low-pass filters
+
+C07-1 through C07-16 and L07-1 through L07-10 use native SPICE capacitors
+and inductors with the values on manual PDF page 46 / printed page 3-30.
+The ganged S07-1 switch uses [SW_ROTARY_2X5](80307_low_pass_filter_switch.lib).
+
+| `S4_POS` | Band (MHz) | S1A throw | S1B throw |
+|--:|--:|--:|--:|
+| 1 | 3.5 | 1 | 7 |
+| 2 | 7 | 2 | 8 |
+| 3 | 14 | 3 | 9 |
+| 4 | 21 | 4 | 10 |
+| 5 | 28 | 5 | 11 |
+
+Pins 6 and 12 are the input and output wipers. The main schematic defines
+`S4_POS` alongside the other BAND-switch models. For an isolated export,
+define `.param S4_POS=1` (or 2–5) in the test deck and add the RF source and
+load at INPUT and OUTPUT. The 20 mΩ on-resistance and 1 TΩ off-resistance are
+model assumptions. Contact and board capacitance, component losses,
+core saturation, and changes during switching are uncharacterized.
+
+## 80284 SWR/ALC and antenna changeover
+
+| Placed parts | SPICE model or setting | Basis |
+|---|---|---|
+| Q84-1 through Q84-3 | [MPS6514](MPS6514.lib), symbol pins 1/2/3 = E/B/C | Existing project transistor model |
+| D84-1 through D84-5 | [1N4154](1N4154.lib), symbol pins 1/2 = K/A | Existing project switching-diode model |
+| D84-6 | `D1N748_80284` in [80284 models](80284_swr_alc_models.lib), pins 1/2 = K/A | Motorola 1972, printed p. 1-9, 3.9 V nominal and 23 Ω maximum differential impedance at 20 mA |
+| T84-1 | `SWR84_CURRENT_TRANSFORMER`, pins 1–5 = IN, OUT, FWD, CT, REV | Series primary and continuous tapped secondary from the factory drawing. Winding parameters are estimates. |
+| K84-1 | `SWR84_REED_SPDT`, pins 1–5 = coil+, coil−, common, NC, NO | Coil-operated antenna changeover from the factory drawing. Coil and contact parameters are estimates. |
+| C84-1 | Native capacitor, initial setting 15 pF | Documented range 5–60 pF. Starting value for bridge experiments. |
+| R84-8 and R84-11 | [POT_POSITION](Potentiometer_Position.sub), 10 kΩ, `POS=0.5` | Documented resistance. Electrical midpoint is an initial setting. With R84-11's strapped wiper, `POS` raises its series resistance from the detector. |
+
+The 1N748 estimate gives 3.900 V and about 22 Ω of local slope at 20 mA
+in ngspice. The lower-current knee and capacitance are uncharacterized.
+The archived [Motorola device data](../../datasheets/Motorola_1N748_SemiconductorDataLibrary_1972.pdf)
+give 3.9 V at the rated test current and ±10% voltage tolerance for the
+non-A device.
+
+The transformer starts with a 200 nH primary, a 5:1 turns ratio per
+half-secondary, and a coupling coefficient of 0.995. For a matched 50 Ω
+load and the documented 68 Ω secondary burden, the ideal current sample
+across half the secondary is roughly `68 / (4 × 5 × 50) = 6.8%` of line
+voltage. The 15 pF initial trim gives a comparable voltage sample against
+the 200 pF tap capacitor. Both assumptions are starting points for a null
+sweep. The factory winding details, losses, and parasitic capacitance
+remain unverified.
+
+The relay starts with a 500 Ω, 100 mH coil and thresholds equivalent to
+6 V pickup and 2 V drop-out across the coil resistance. The model switches
+the common to NC with T low and to NO with T high. It represents coil
+current and electrical hysteresis. Mechanical timing, bounce, and RF
+isolation remain uncharacterized. The factory schematic and service
+description are on [manual PDF pp. 47–48, printed pp. 3-31–3-32](../../literature/540%20Triton%20Owner%20Manual.pdf#page=47).
+
+The board's terminal symbols are excluded from SPICE. An isolated deck
+supplies the chassis ALC control and LED, driver and meter loads, T and
++12 feeds, and RF source and termination at the named board terminals.
+
+## 80276 final amplifier
+
+| References | Model | Basis |
+|:--|:--|:--|
+| Q76-1 and Q76-2 | [PT3647_BIAS_EST](80285_driver_semiconductors.lib) | Existing PT3647 bias approximation, with unverified RF behavior |
+| D76-1 and D76-2 | [T540_1N4002_EST](80285_driver_semiconductors.lib) | Forward-voltage and capacitance approximation from onsemi 1N4001/D |
+| Q76-3 and Q76-4 | [PA80276_PT9784](80276_final_amp_models.lib) | Motorola gain and collector-base capacitance data, with the low-current turn-on fitted to the Ten-Tec idle-current setting |
+| L76-1 through L76-6 | [PA80276_CHOKE](80276_final_amp_models.lib) | Estimated inductance, DC resistance, and winding capacitance |
+| T76-1 through T76-3 | [PA80276_T1, T2, and T3](80276_final_amp_models.lib) | Factory winding connections with estimated turns ratios, polarity, coupling, and losses |
+| R76-11 | [POT_POSITION](Potentiometer_Position.sub) | 100 Ω trimmer with the starting wiper position fitted to the factory driver idle-current range |
+
+The [Model 540 manual](../../literature/540%20Triton%20Owner%20Manual.pdf)
+shows the wiring and the driver's 4–8 mA combined idle-current setting on
+PDF pages 44–45 / printed pages 3-28–3-29. The OT-TR procedure calls for a
+0.5 A increase in supply current when setting the finals on PDF page 49 /
+printed page 3-33.
+
+The [Motorola PT9784 data](../../datasheets/Motorola_PT9784-PT9784A_RFDeviceData_undated.pdf)
+gives DC gain at 1 A and the collector-base capacitance curve on printed
+pages 2-1136–2-1137. The model follows Case 211-07 Style 1 and includes both
+emitter leads. Its remaining transistor parameters are estimates. Actual
+transformer ratios, relative polarity, inductance, losses, and parasitics
+require hardware measurements. These models support initial bias and
+small-signal work. Output power, distortion, core saturation, and thermal
+behavior require further model and hardware validation.
+
+In an isolated fixture, tie chassis ground to SPICE node 0, supply 13.8 V
+at both +12 terminals, and drive T, BIAS, and BIAS DIODE independently.
+The service table lists 10.4 V, 0.7 V, and 0.6 V in transmit and 0.2 V,
+0 V, and 0 V in receive. Drive IN through a source resistance and terminate
+OUT. A 50 Ω source and load are fixture assumptions. For R76-11, increasing
+`POS` moves the wiper toward the grounded end. The default
+`POS=0.87` is a simulation setting.
+
 ## 80285 low-level driver
 
 | References | Model | Basis |

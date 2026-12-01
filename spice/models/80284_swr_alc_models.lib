@@ -1,0 +1,42 @@
+* Ten-Tec 80284 SWR/ALC simulation models.
+* Board topology: owner manual PDF pp. 47-48 / printed pp. 3-31 to 3-32.
+
+* Motorola 1972 data, printed p. 1-9: 3.9 V nominal at 20 mA, 23 ohm
+* maximum differential impedance at 20 mA. The internal breakdown voltage
+* plus the 20 ohm series drop gives the terminal voltage at that test point.
+* Forward behavior and the low-current knee are estimates.
+.model D1N748_80284 D(IS=300p N=1.5 RS=20 BV=3.5 IBV=20m)
+
+* Pin order: IN OUT FWD CT REV. The secondary is continuous and series
+* aiding from FWD through CT to REV. With primary current entering IN,
+* FWD is positive relative to CT and REV negative relative to CT.
+* LP is the primary inductance. NHALF is the turns ratio of each half
+* to the primary. Inductance, coupling and winding resistance are estimates.
+.subckt SWR84_CURRENT_TRANSFORMER IN OUT FWD CT REV params: LP=200n NHALF=5 KC=0.995 RP=20m RS=150m
+Rprimary IN p_dot {RP}
+Lprimary p_dot OUT {LP}
+Rforward FWD f_dot {RS}
+Lforward f_dot CT {LP*NHALF*NHALF}
+Lreverse CT r_end {LP*NHALF*NHALF}
+Rreverse r_end REV {RS}
+Kforward Lprimary Lforward {KC}
+Kreverse Lprimary Lreverse {KC}
+Ksecondary Lforward Lreverse {KC}
+.ends SWR84_CURRENT_TRANSFORMER
+
+* Pin order: coil+ coil- COM NC NO. Coil R/L, pickup/drop-out and contact
+* resistance are assumptions. Contacts are driven by coil current, with
+* no mechanical travel, bounce, or RF off-contact capacitance.
+* VPICK and VDROP represent the steady-state voltage across RCOIL at
+* the corresponding current. The board supplies its own flyback diode.
+.subckt SWR84_REED_SPDT CP CM COM NC NO params: RCOIL=500 LCOIL=100m VPICK=6 VDROP=2 RON=100m ROFF=1G
+Vsense CP sensed 0
+Rcoil sensed winding {RCOIL}
+Lcoil winding CM {LCOIL}
+Bcoil coil 0 V={I(Vsense)*RCOIL}
+Binvert inverse 0 V={-V(coil)}
+Snormally_closed COM NC inverse 0 contact_nc
+Snormally_open COM NO coil 0 contact_no
+.model contact_nc SW(Ron={RON} Roff={ROFF} Vt={-(VPICK+VDROP)/2} Vh={(VPICK-VDROP)/2})
+.model contact_no SW(Ron={RON} Roff={ROFF} Vt={(VPICK+VDROP)/2} Vh={(VPICK-VDROP)/2})
+.ends SWR84_REED_SPDT

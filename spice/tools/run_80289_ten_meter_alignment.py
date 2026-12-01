@@ -30,7 +30,9 @@ BASE_NETLIST = GENERATED_DIR / "80289-ten-meter-alignment-base.cir"
 KICAD_CLI = Path(r"C:\Program Files\KiCad\10.0\bin\kicad-cli.exe")
 NGSPICE = Path(r"C:\Tools\ngspice-46\Spice64\bin\ngspice_con.exe")
 SCHEMATIC = ROOT / "triton_540.kicad_sch"
-OUT_VECTOR = "v(/vfo-80289/out)"
+# VFO OUT: octal plug J2 jumpers pins 6-7-8 join it to the 80287
+# Rx/Tx VFO pins, and KiCad names the merged net after Rx VFO.
+OUT_VECTOR = "v(/tx_rx_mixer_80287/rx_vfo)"
 
 
 @dataclass(frozen=True)

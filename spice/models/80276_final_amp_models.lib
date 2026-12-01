@@ -1,0 +1,103 @@
+* Ten-Tec 80276 final-amplifier starting models
+* Winding connections: 540 Owner Manual PDF p. 45 / printed p. 3-29.
+* Winding values, relative polarity, parasitics, and losses are estimates.
+* Inductors are linear. Core saturation and self-heating are omitted.
+*
+* PT9784, Case 211-07 Style 1: 1 emitter, 2 base, 3 emitter, 4 collector.
+* The two emitter leads connect to the same die through estimated lead resistance.
+* Motorola RF Device Data pp. 2-1136 to 2-1137 gives hFE 25-150 at 1 A
+* and the output-capacitance curve. CJC/VJC/MJC approximate Fig. 1:
+* about 500 pF at 2 V, 285 pF at 12 V and 230 pF at 22 V.
+* IS is set near the factory 0.5 A pair idle-current target at 0.7 V
+* bias (540 manual PDF pp. 44 and 49 / printed 3-28 and 3-33).
+* Other compact-model parameters are starting estimates. This card
+* does not model breakdown, self-heating, power or distortion limits.
+.subckt PA80276_PT9784 1 2 3 4
+Re1 1 die_e 20m
+Re3 3 die_e 20m
+Qdie 4 2 die_e PA80276_PT9784_DIE
+.ends PA80276_PT9784
+.model PA80276_PT9784_DIE NPN(
++ IS=.5p BF=75 IKF=2.5 VAF=50 BR=3
++ RB=.3 RC=.025 RE=.015 CJE=400p VJE=.75 MJE=.33
++ CJC=810p VJC=.75 MJC=.37 TF=.65n TR=80n
++)
+*
+* 1 and 2 follow the schematic top and bottom terminals.
+* L76-1 and L76-6 use the supply-choke parameters set on their symbols.
+* L76-4 and L76-5 feed the driver collectors. L76-2 and L76-3 feed
+* the final bases through chokes that start at 2.2 uH (about 48 ohms
+* of reactance at 3.5 MHz). Capacitance CP is end to end.
+.subckt PA80276_CHOKE 1 2 params: LW=4.7u RW=.15 CP=2p
+Rseries 1 winding {RW}
+Lseries winding 2 {LW}
+Cwinding 1 2 {CP}
+.ends PA80276_CHOKE
+*
+* Input transformer T76-1. Estimated primary:feedback:signal turns 1:1:1.
+* Terminals: P1 P2 F1 F2 S1 S2 SCT FCT. Top ends share dot polarity.
+.subckt PA80276_T1 1 2 3 4 5 6 7 8 params: LP=4u LF=4u LS=4u KK=.985
+Rp 1 p_d .1
+Lp p_d 2 {LP}
+Rf1 3 f_d .05
+Lf1 f_d 8 {LF/4}
+Lf2 8 f_b {LF/4}
+Rf2 f_b 4 .05
+Rs1 5 s_d .05
+Ls1 s_d 7 {LS/4}
+Ls2 7 s_b {LS/4}
+Rs2 s_b 6 .05
+Kpf1 Lp Lf1 {KK}
+Kpf2 Lp Lf2 {KK}
+Kps1 Lp Ls1 {KK}
+Kps2 Lp Ls2 {KK}
+Kf Lf1 Lf2 {KK}
+Ks Ls1 Ls2 {KK}
+Kf1s1 Lf1 Ls1 {KK}
+Kf1s2 Lf1 Ls2 {KK}
+Kf2s1 Lf2 Ls1 {KK}
+Kf2s2 Lf2 Ls2 {KK}
+Cp 1 2 4p
+Cf 3 4 4p
+Cs 5 6 4p
+.ends PA80276_T1
+*
+* Interstage transformer T76-2. Estimated turns 2:1:1 for voltage step-down.
+* Terminals: P1 P2 F1 F2 S1 S2 SCT. The signal tap is left open by the board.
+.subckt PA80276_T2 1 2 3 4 5 6 7 params: LP=4u LF=1u LS=1u KK=.985
+Rp 1 p_d .12
+Lp p_d 2 {LP}
+Rf 3 f_d .07
+Lf f_d 4 {LF}
+Rs1 5 s_d .035
+Ls1 s_d 7 {LS/4}
+Ls2 7 s_b {LS/4}
+Rs2 s_b 6 .035
+Kpf Lp Lf {KK}
+Kps1 Lp Ls1 {KK}
+Kps2 Lp Ls2 {KK}
+Kfs1 Lf Ls1 {KK}
+Kfs2 Lf Ls2 {KK}
+Ks Ls1 Ls2 {KK}
+Cp 1 2 4p
+Cf 3 4 4p
+Cs 5 6 4p
+.ends PA80276_T2
+*
+* T76-3 terminals: primary P1 P2, secondary S1 S2, primary center tap PCT.
+* A 1:3.5 full-primary to secondary turns ratio reflects 50 ohms as
+* roughly 4.1 ohms across the collectors, near the ideal 13.8 V,
+* 100 W push-pull load of (2*13.8)^2/(2*100) = 3.8 ohms.
+.subckt PA80276_T3 1 2 3 4 5 params: LP=1u LS=12.25u KK=.985
+Rp1 1 p_d .02
+Lp1 p_d 5 {LP/4}
+Lp2 5 p_b {LP/4}
+Rp2 p_b 2 .02
+Rs 3 s_d .08
+Ls s_d 4 {LS}
+Kpp Lp1 Lp2 {KK}
+Kps1 Lp1 Ls {KK}
+Kps2 Lp2 Ls {KK}
+Cp 1 2 6p
+Cs 3 4 6p
+.ends PA80276_T3

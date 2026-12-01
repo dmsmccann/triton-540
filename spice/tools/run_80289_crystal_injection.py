@@ -47,7 +47,9 @@ VECTORS = {
     "q89_3_drain": "v(net-_q89-3-d_)",
     "pin6": "v(net-_s89-1c-c-com_)",
     "pin12": "v(net-_r89-13-pad2_)",
-    "out": "v(/vfo-80289/out)",
+    # VFO OUT: octal plug J2 jumpers pins 6-7-8 join it to the 80287
+    # Rx/Tx VFO pins, and KiCad names the merged net after Rx VFO.
+    "out": "v(/tx_rx_mixer_80287/rx_vfo)",
 }
 
 

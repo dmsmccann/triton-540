@@ -1,0 +1,17 @@
+* Ten-Tec 80307 LP filter bandswitch, owner manual PDF p46 / printed 3-30.
+* Pins 1-5 are S1A throws, 6 is INPUT. Pins 7-11 are S1B throws, 12 is OUTPUT.
+* POS 1/2/3/4/5 selects 3.5/7/14/21/28 MHz on both wafers simultaneously.
+* Contact resistances are simulation assumptions. RF parasitics and switching
+* transients are omitted. L and C values are modeled by KiCad's native elements.
+.subckt SW_ROTARY_2X5 1 2 3 4 5 6 7 8 9 10 11 12 params: POS=1 RON=20m ROFF=1T
+RA1 6 1 R={(POS==1) ? RON : ROFF}
+RA2 6 2 R={(POS==2) ? RON : ROFF}
+RA3 6 3 R={(POS==3) ? RON : ROFF}
+RA4 6 4 R={(POS==4) ? RON : ROFF}
+RA5 6 5 R={(POS==5) ? RON : ROFF}
+RB1 12 7 R={(POS==1) ? RON : ROFF}
+RB2 12 8 R={(POS==2) ? RON : ROFF}
+RB3 12 9 R={(POS==3) ? RON : ROFF}
+RB4 12 10 R={(POS==4) ? RON : ROFF}
+RB5 12 11 R={(POS==5) ? RON : ROFF}
+.ends SW_ROTARY_2X5

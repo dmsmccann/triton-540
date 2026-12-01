@@ -4790,6 +4790,13 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
+		(jumper_pin_groups
+			("2" "5")
+			("6" "7" "8")
+		)
+		(pin_numbers
+			(hide yes)
+		)
 		(property "Reference" "J"
 			(at 0 0 0)
 			(show_name no)
@@ -4929,7 +4936,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4947,7 +4954,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4965,7 +4972,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4983,7 +4990,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4992,7 +4999,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -10.1854 90)
+				(at 0 -10.16 90)
 				(length 0.0254)
 				(name "1"
 					(effects
@@ -5001,7 +5008,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5019,7 +5026,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5037,7 +5044,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5055,7 +5062,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7877,5 +7884,408 @@
 			)
 		)
 		(embedded_fonts no)
+	)
+
+	(symbol "PT9784"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PT9784"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_PT9784-PT9784A_RFDeviceData_undated.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PT9784 NPN RF transistor; Case 211-07 Style 1; pins 1 and 3 are emitters"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=E 2=B 4=C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PT9784_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905)
+						(xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PT9784_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635)
+						(xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635)
+						(xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778)
+						(xy 1.778 -1.27)
+						(xy 2.286 -2.286)
+						(xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+
+	(symbol "T_80276_Input"
+	  (pin_numbers (hide yes))
+	  (pin_names (offset 0) (hide yes))
+	  (exclude_from_sim no)
+	  (in_bom yes)
+	  (on_board yes)
+	  (in_pos_files yes)
+	  (property "Reference" "T" (at 0 -10.16 0) (effects (font (size 1.12 1.12)) ))
+	  (property "Value" "RF transformer" (at 0 -12.7 0) (effects (font (size 1.12 1.12)) ))
+	  (property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (property "Description" "80276 input three-winding RF transformer. Terminal names indicate schematic positions." (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (symbol "T_80276_Input_0_1"
+	(arc (start -10.16 5.08) (mid -9.04 3.81) (end -10.16 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -10.16 2.54) (mid -9.04 1.27) (end -10.16 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -10.16 0) (mid -9.04 -1.27) (end -10.16 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -10.16 -2.54) (mid -9.04 -3.81) (end -10.16 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 5.08) (mid -1.12 3.81) (end 0 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 2.54) (mid -1.12 1.27) (end 0 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 0) (mid -1.12 -1.27) (end 0 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 -2.54) (mid -1.12 -3.81) (end 0 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 5.08) (mid 6.5 3.81) (end 7.62 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 2.54) (mid 6.5 1.27) (end 7.62 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 0) (mid 6.5 -1.27) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 -2.54) (mid 6.5 -3.81) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy -7.62 5.08) (xy -7.62 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy -6.35 5.08) (xy -6.35 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 2.54 5.08) (xy 2.54 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 3.81 5.08) (xy 3.81 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 7.62 0) (xy 8.89 0)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 0 0) (xy 1.27 0) (xy 1.27 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	  )
+	  (symbol "T_80276_Input_1_1"
+	(pin passive line (at -10.16 7.62 270) (length 2.54) (name "P top" (effects (font (size 1.27 1.27)))) (number "P1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at -10.16 -7.62 90) (length 2.54) (name "P bottom" (effects (font (size 1.27 1.27)))) (number "P2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 0 7.62 270) (length 2.54) (name "F top" (effects (font (size 1.27 1.27)))) (number "F1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 0 -7.62 90) (length 2.54) (name "F bottom" (effects (font (size 1.27 1.27)))) (number "F2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 7.62 7.62 270) (length 2.54) (name "S top" (effects (font (size 1.27 1.27)))) (number "S1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 7.62 -7.62 90) (length 2.54) (name "S bottom" (effects (font (size 1.27 1.27)))) (number "S2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 11.43 0 180) (length 2.54) (name "Signal center tap" (effects (font (size 1.27 1.27)))) (number "SCT" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 1.27 -7.62 90) (length 2.54) (name "Feedback center tap" (effects (font (size 1.27 1.27)))) (number "FCT" (effects (font (size 1.27 1.27)))))
+	  )
+	)
+
+	(symbol "T_80276_Interstage"
+	  (pin_numbers (hide yes))
+	  (pin_names (offset 0) (hide yes))
+	  (exclude_from_sim no)
+	  (in_bom yes)
+	  (on_board yes)
+	  (in_pos_files yes)
+	  (property "Reference" "T" (at 0 -10.16 0) (effects (font (size 1.12 1.12)) ))
+	  (property "Value" "RF transformer" (at 0 -12.7 0) (effects (font (size 1.12 1.12)) ))
+	  (property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (property "Description" "80276 interstage three-winding RF transformer. Terminal names indicate schematic positions." (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (symbol "T_80276_Interstage_0_1"
+	(arc (start -10.16 5.08) (mid -9.04 3.81) (end -10.16 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -10.16 2.54) (mid -9.04 1.27) (end -10.16 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -10.16 0) (mid -9.04 -1.27) (end -10.16 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -10.16 -2.54) (mid -9.04 -3.81) (end -10.16 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 5.08) (mid -1.12 3.81) (end 0 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 2.54) (mid -1.12 1.27) (end 0 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 0) (mid -1.12 -1.27) (end 0 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 0 -2.54) (mid -1.12 -3.81) (end 0 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 5.08) (mid 6.5 3.81) (end 7.62 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 2.54) (mid 6.5 1.27) (end 7.62 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 0) (mid 6.5 -1.27) (end 7.62 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 7.62 -2.54) (mid 6.5 -3.81) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy -7.62 5.08) (xy -7.62 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy -6.35 5.08) (xy -6.35 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 2.54 5.08) (xy 2.54 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 3.81 5.08) (xy 3.81 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 7.62 0) (xy 8.89 0)) (stroke (width 0.254) (type default)) (fill (type none)))
+
+	  )
+	  (symbol "T_80276_Interstage_1_1"
+	(pin passive line (at -10.16 7.62 270) (length 2.54) (name "P top" (effects (font (size 1.27 1.27)))) (number "P1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at -10.16 -7.62 90) (length 2.54) (name "P bottom" (effects (font (size 1.27 1.27)))) (number "P2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 0 7.62 270) (length 2.54) (name "F top" (effects (font (size 1.27 1.27)))) (number "F1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 0 -7.62 90) (length 2.54) (name "F bottom" (effects (font (size 1.27 1.27)))) (number "F2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 7.62 7.62 270) (length 2.54) (name "S top" (effects (font (size 1.27 1.27)))) (number "S1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 7.62 -7.62 90) (length 2.54) (name "S bottom" (effects (font (size 1.27 1.27)))) (number "S2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 11.43 0 180) (length 2.54) (name "Signal center tap" (effects (font (size 1.27 1.27)))) (number "SCT" (effects (font (size 1.27 1.27)))))
+
+	  )
+	)
+
+	(symbol "T_80276_Output"
+	  (pin_numbers (hide yes))
+	  (pin_names (offset 0) (hide yes))
+	  (exclude_from_sim no)
+	  (in_bom yes)
+	  (on_board yes)
+	  (in_pos_files yes)
+	  (property "Reference" "T" (at 0 -10.16 0) (effects (font (size 1.12 1.12)) ))
+	  (property "Value" "RF transformer" (at 0 -12.7 0) (effects (font (size 1.12 1.12)) ))
+	  (property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (property "Description" "80276 output RF transformer, center-tapped primary and isolated secondary. Terminal names indicate schematic positions." (at 0 0 0) (hide yes) (effects (font (size 1.12 1.12)) ))
+	  (symbol "T_80276_Output_0_1"
+	(arc (start -3.81 5.08) (mid -2.69 3.81) (end -3.81 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -3.81 2.54) (mid -2.69 1.27) (end -3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -3.81 0) (mid -2.69 -1.27) (end -3.81 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start -3.81 -2.54) (mid -2.69 -3.81) (end -3.81 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 3.81 5.08) (mid 2.69 3.81) (end 3.81 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 3.81 2.54) (mid 2.69 1.27) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 3.81 0) (mid 2.69 -1.27) (end 3.81 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+	(arc (start 3.81 -2.54) (mid 2.69 -3.81) (end 3.81 -5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy -0.635 5.08) (xy -0.635 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy 0.635 5.08) (xy 0.635 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+	(polyline (pts (xy -3.81 0) (xy -5.08 0)) (stroke (width 0.254) (type default)) (fill (type none)))
+	  )
+	  (symbol "T_80276_Output_1_1"
+	(pin passive line (at -3.81 7.62 270) (length 2.54) (name "P top" (effects (font (size 1.27 1.27)))) (number "P1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at -3.81 -7.62 90) (length 2.54) (name "P bottom" (effects (font (size 1.27 1.27)))) (number "P2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 3.81 7.62 270) (length 2.54) (name "S top" (effects (font (size 1.27 1.27)))) (number "S1" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at 3.81 -7.62 90) (length 2.54) (name "S bottom" (effects (font (size 1.27 1.27)))) (number "S2" (effects (font (size 1.27 1.27)))))
+	(pin passive line (at -7.62 0 0) (length 2.54) (name "Primary center tap" (effects (font (size 1.27 1.27)))) (number "PCT" (effects (font (size 1.27 1.27)))))
+	  )
+	)
+	(symbol "S_MTR_SWR"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "MES" (at 0 7.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "S-MTR SWR" (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Front-panel S-meter and SWR meter, Model 540 chassis drawing" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(symbol "S_MTR_SWR_0_1"
+			(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.27 1.27) (xy 0.635 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "S_MTR_SWR_1_1"
+			(pin passive line (at 3.81 5.08 270) (length 2.54)
+				(name "-" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -3.81 5.08 270) (length 2.54)
+				(name "+" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
 	)
 )

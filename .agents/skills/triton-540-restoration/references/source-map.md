@@ -27,6 +27,7 @@
 - `245_cw_filt.kicad_sch` — Model 245 optional 750 Hz audio CW-filter reconstruction
 - `spice/studies/249/how-it-works/` — normal transfer and PIN-diode gate study
 - `80291_bandpass.kicad_sch` — 80291 transmit band-filter reconstruction; T91-1..T91-4 use the two-unit `T_Trim_dual_tap` symbol
+- `80307_low_pass_filter.kicad_sch` — five switched transmitter-output filters, including the C16 branch across L9 on 28 MHz
 - `spice/studies/80291/operation/` — 80291 passband, mixer-product, termination, detune and pin-resistance study (`spice/tools/run_80291_operation.py`)
 - `spice/studies/245/operation/` — Model 245 DC, CW-1/CW-2, stage-by-stage and R45-9 study (`spice/tools/run_245_operation.py`)
 - `triton_540-backups/` — user backups; inspect but do not restore over current work without approval
@@ -60,6 +61,11 @@ PDF page numbers below are one-based.
 - PDF page 41 / printed page 3-25 — 80291 switched filters following the transmit mixer
 - PDF page 42 / printed page 3-26 — 80285 low-level driver theory, terminal voltages, and transistor voltages
 - PDF page 43 / printed page 3-27 — 80285 low-level driver schematic dated 1976-01-21 and board photograph
+- PDF page 46 / printed page 3-30 — 80307 LP-filter circuit, all five band selections, component values, and board photograph
+- PDF page 47 / printed page 3-31 — 80284 theory, C1/R11/R8 alignment, and board and transistor voltage tables
+- PDF page 48 / printed page 3-32 — 80284 schematic dated 1977-02-03, terminal order, board photograph, and the unnumbered 10 kΩ branch on the annotated scan
+- PDF page 49 / printed page 3-33 — 80281 theory, final bias and relay delay adjustments, and terminal and transistor voltages
+- PDF page 50 / printed page 3-34 — 80281 schematic dated 1977-02-03, IC1 service voltages, semiconductor top views, and board photograph
 - PDF page 21 / printed page 3-4 — the chassis drawing dated 10-78 labels this board position LL DRIVER 80286. The KiCad reconstruction follows the detailed 80285 assembly drawing.
 
 ## Established 80166 evidence

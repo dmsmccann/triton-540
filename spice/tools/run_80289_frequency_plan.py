@@ -37,7 +37,9 @@ FFT_10M_PNG = FIGURE_DIR / "80289-vfo-band-center-fft-10m.png"
 KICAD_CLI = Path(r"C:\Program Files\KiCad\10.0\bin\kicad-cli.exe")
 NGSPICE = Path(r"C:\Tools\ngspice-46\Spice64\bin\ngspice_con.exe")
 SCHEMATIC = ROOT / "triton_540.kicad_sch"
-OUT_VECTOR = "v(/vfo-80289/out)"
+# VFO OUT: octal plug J2 jumpers pins 6-7-8 join it to the 80287
+# Rx/Tx VFO pins, and KiCad names the merged net after Rx VFO.
+OUT_VECTOR = "v(/tx_rx_mixer_80287/rx_vfo)"
 VECTORS = {
     "mixer_positive_v": "v(net-_s89-1c-c-com_)",
     "mixer_negative_v": "v(net-_r89-13-pad2_)",

@@ -38,7 +38,9 @@ VECTORS = {
     "rx_vfo": "v(/tx_rx_mixer_80287/rx_vfo)",
     "rx_if": "v(/tx_rx_mixer_80287/rx_9mhz)",
     "tx_if": "v(/tx_rx_mixer_80287/tx_9mhz)",
-    "tx_vfo": "v(/tx_rx_mixer_80287/tx_vfo)",
+    # Octal plug J2 jumpers pins 6-7-8, so Tx VFO, Rx VFO and the 80289 VFO
+    # OUT are one net; KiCad names it after Rx VFO.
+    "tx_vfo": "v(/tx_rx_mixer_80287/rx_vfo)",
     "tx_out": "v(/tx_rx_mixer_80287/out)",
     "tx_signal_pin1": "v(net-_c87-14-pad2_)",
     "tx_signal_pin4": "v(net-_c87-12-pad1_)",
@@ -93,7 +95,7 @@ def export_netlist() -> str:
         "V87-3 /RCV3 GND DC 0 SIN( 0 10u 3.499Meg",
         "V87-4 /TX_RX_Mixer_80287/Rx_VFO GND DC 0 SIN( 0 100m 12.5Meg",
         "V87-5 /TX_RX_Mixer_80287/Tx_9MHz GND DC 0 SIN( 0 100m 9.001Meg",
-        "V87-6 /TX_RX_Mixer_80287/Tx_VFO GND DC 0 SIN( 0 100m 12.5Meg",
+        "V87-6 /TX_RX_Mixer_80287/Rx_VFO GND DC 0 SIN( 0 100m 12.5Meg",
         "XL87-2 ",
         "R87-90 /TX_RX_Mixer_80287/Rx_9MHz GND 10k",
         "R87-91 /TX_RX_Mixer_80287/OUT GND 50",
@@ -101,6 +103,11 @@ def export_netlist() -> str:
     missing = [item for item in required if item not in text]
     if missing:
         raise ValueError(f"Fresh KiCad export is missing fixtures: {missing}")
+    # J2's pin 6-7-8 jumper puts V87-6 on the same node as V87-4. Two ideal
+    # sources in parallel are unsolvable, and V87-4 is identical, so drop V87-6.
+    text, count = re.subn(r"(?m)^V87-6 .*\r?\n", "", text)
+    if count != 1:
+        raise ValueError(f"Expected one V87-6 fixture line; found {count}")
     return text
 
 
