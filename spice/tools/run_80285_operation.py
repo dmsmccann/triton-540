@@ -69,7 +69,7 @@ def export_circuit():
     if len(elements) != 36 or len(includes) != 3:
         raise ValueError("Expected all 36 driver elements and three model libraries in the export")
     transistor_terms = ("c", "b", "e")
-    aliases = {"GND": "0", "/+12": "vcc", "/T": "t", "/tD": "td", "/ALC": "alc", "/IN": "rfin", "/OUT": "rfout"}
+    aliases = {"GND": "0", "/+12": "vcc", "/T": "t", "/tD": "td", "/ALC": "alc", "/IN-85": "rfin", "/OUT-85": "rfout"}
     for number in range(1, 6):
         collector, base, emitter, _ = elements[f"Q85-{number}"]
         for terminal, node in zip(transistor_terms, (collector, base, emitter)):

@@ -41,7 +41,7 @@ VECTORS = {
     # Octal plug J2 jumpers pins 6-7-8, so Tx VFO, Rx VFO and the 80289 VFO
     # OUT are one net; KiCad names it after Rx VFO.
     "tx_vfo": "v(/tx_rx_mixer_80287/rx_vfo)",
-    "tx_out": "v(/tx_rx_mixer_80287/out)",
+    "tx_out": "v(/tx_rx_mixer_80287/out-87)",
     "tx_signal_pin1": "v(net-_c87-14-pad2_)",
     "tx_signal_pin4": "v(net-_c87-12-pad1_)",
     "tx_carrier_pin8": "v(net-_u87-2-input_carrier_)",
@@ -98,7 +98,7 @@ def export_netlist() -> str:
         "V87-6 /TX_RX_Mixer_80287/Rx_VFO GND DC 0 SIN( 0 100m 12.5Meg",
         "XL87-2 ",
         "R87-90 /TX_RX_Mixer_80287/Rx_9MHz GND 10k",
-        "R87-91 /TX_RX_Mixer_80287/OUT GND 50",
+        "R87-91 /TX_RX_Mixer_80287/OUT-87 GND 50",
     )
     missing = [item for item in required if item not in text]
     if missing:

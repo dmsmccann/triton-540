@@ -7,4 +7,5 @@
 	(lib (name "Low_Pass_Filter_80307") (type "KiCad") (uri "${KIPRJMOD}/low_pass_filter_80307.kicad_sym") (options "") (descr "80307 ganged input/output bandswitch"))
 	(lib (name "SWR_ALC_80284") (type "KiCad") (uri "${KIPRJMOD}/swr_alc_80284.kicad_sym") (options "") (descr "80284 SWR bridge and reed relay"))
 	(lib (name "OT_TR_80281") (type "KiCad") (uri "${KIPRJMOD}/ot_tr_80281.kicad_sym") (options "") (descr "80281 relay, terminals and board-specific MC1723CL"))
+	(lib (name "Model 249") (type "KiCad") (uri "${KIPRJMOD}/model_249.kicad_sym") (options "") (descr "Original Ten-Tec Model 249 noise blanker symbols"))
 )

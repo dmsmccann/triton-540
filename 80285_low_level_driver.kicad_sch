@@ -413,6 +413,28 @@
 					)
 				)
 			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "diode"
 				(at 0 0 0)
 				(show_name no)
@@ -2523,16 +2545,6 @@
 	)
 	(wire
 		(pts
-			(xy 0.0762 20.3962) (xy 36.9062 20.3962)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "530fad25-91a5-40a6-94d9-88d7b98bbd0a")
-	)
-	(wire
-		(pts
 			(xy 275.59 73.66) (xy 269.24 73.66)
 		)
 		(stroke
@@ -2860,16 +2872,6 @@
 			(type default)
 		)
 		(uuid "a3150355-d47e-4e48-bfae-0c5ef71ce8f2")
-	)
-	(wire
-		(pts
-			(xy 0.0762 0.0762) (xy 0.0762 20.3962)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7006972-50ad-41f0-8220-3080abe758ce")
 	)
 	(wire
 		(pts
@@ -3301,7 +3303,7 @@
 		)
 		(uuid "faf7dc0c-1351-425d-862c-a56869d3b0a8")
 	)
-	(hierarchical_label "IN"
+	(hierarchical_label "IN-85"
 		(shape input)
 		(at 275.59 73.66 0)
 		(effects
@@ -3334,7 +3336,7 @@
 		)
 		(uuid "5febde2b-f1e8-4344-8c09-0be9388d6a4b")
 	)
-	(hierarchical_label "OUT"
+	(hierarchical_label "OUT-85"
 		(shape output)
 		(at 24.13 107.95 180)
 		(effects

@@ -503,8 +503,12 @@
 		)
 		(symbol "power:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -565,7 +569,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -594,8 +598,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -681,7 +684,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "flag power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -696,7 +699,7 @@
 				(pin power_out line
 					(at 0 0 90)
 					(length 0)
-					(name "pwr"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2482,7 +2485,7 @@
 		)
 		(uuid "22c41aef-af8a-4586-a983-c6989b565d32")
 	)
-	(hierarchical_label "OUT 2"
+	(hierarchical_label "OUT 2-45"
 		(shape output)
 		(at 25.4 60.96 180)
 		(effects
@@ -2515,7 +2518,7 @@
 		)
 		(uuid "a1fd936e-44b7-424f-ae5f-fcd91c79fd06")
 	)
-	(hierarchical_label "IN"
+	(hierarchical_label "IN-45"
 		(shape input)
 		(at 25.4 101.6 180)
 		(effects
@@ -2526,7 +2529,7 @@
 		)
 		(uuid "af2579aa-456c-4e3a-8492-c18c5f7d355a")
 	)
-	(hierarchical_label "OUT 3"
+	(hierarchical_label "OUT 3-45"
 		(shape output)
 		(at 25.4 55.88 180)
 		(effects
@@ -2592,7 +2595,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -2919,7 +2922,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 30.48 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -2995,7 +2998,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 111.76 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -3271,7 +3274,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 162.56 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3455,7 +3458,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3784,7 +3787,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 86.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4021,7 +4024,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 223.52 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -4203,7 +4206,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 55.88 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -4387,7 +4390,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 254 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4463,7 +4466,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 167.64 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -4555,7 +4558,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 50.8 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5195,7 +5198,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 76.2 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5777,7 +5780,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 243.84 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5961,7 +5964,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 218.44 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6154,7 +6157,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 76.2 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6703,7 +6706,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 45.72 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6781,7 +6784,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 106.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6871,7 +6874,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 33.02 101.6 90)
 			(hide yes)
 			(show_name no)

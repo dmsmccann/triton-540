@@ -5176,7 +5176,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 190.5 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5338,7 +5338,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 181.61 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5418,7 +5418,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 134.62 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5579,7 +5579,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 233.68 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -5659,7 +5659,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5897,7 +5897,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 67.31 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6230,7 +6230,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 180.34 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7154,7 +7154,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 165.1 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7313,7 +7313,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 77.47 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7555,7 +7555,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 29.21 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8070,7 +8070,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 259.08 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -8559,7 +8559,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 29.21 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8718,7 +8718,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 38.1 102.87 0)
 			(hide yes)
 			(show_name no)

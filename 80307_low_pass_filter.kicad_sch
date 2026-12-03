@@ -1933,7 +1933,7 @@
 		)
 		(uuid "fd0cc321-40a9-41bb-8865-896cc0db05e5")
 	)
-	(hierarchical_label "INPUT"
+	(hierarchical_label "INPUT-07"
 		(shape input)
 		(at 39.37 88.9 180)
 		(effects
@@ -1944,7 +1944,7 @@
 		)
 		(uuid "b404e29a-da08-45d9-ba99-ce01b56efb23")
 	)
-	(hierarchical_label "OUTPUT"
+	(hierarchical_label "OUTPUT-07"
 		(shape output)
 		(at 255.27 88.9 0)
 		(effects
@@ -2012,7 +2012,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 146.05 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -2098,7 +2098,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 101.6 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2184,7 +2184,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 146.05 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2268,7 +2268,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 190.5 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2377,7 +2377,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 146.05 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -2488,7 +2488,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 146.05 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2574,7 +2574,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 146.05 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2658,7 +2658,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 146.05 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2863,7 +2863,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 101.6 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -2974,7 +2974,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 101.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3156,7 +3156,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 190.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3338,7 +3338,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 190.5 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3422,7 +3422,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 190.5 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3531,7 +3531,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 101.6 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3736,7 +3736,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 146.05 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3845,7 +3845,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 146.05 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -3954,7 +3954,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 101.6 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4065,7 +4065,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4319,7 +4319,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 190.5 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4526,7 +4526,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 101.6 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4610,7 +4610,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 101.6 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4719,7 +4719,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 190.5 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5022,7 +5022,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 190.5 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -5106,7 +5106,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 101.6 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -5217,7 +5217,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 101.6 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -5303,7 +5303,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 101.6 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5485,7 +5485,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 146.05 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5571,7 +5571,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 190.5 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5823,7 +5823,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 124.46 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5932,7 +5932,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 190.5 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6233,7 +6233,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)

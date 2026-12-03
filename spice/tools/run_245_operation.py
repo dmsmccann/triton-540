@@ -40,9 +40,9 @@ SWEEP = "ac dec 2000 100 10k"   # 2000 points per decade: about 0.86 Hz apart at
 
 # Board pins, in the Model 245 sheet's numbering, with the KiCad net names.
 PINS = [
-    ("1", "INPUT", "/in"), ("3", "+12V", "/+reg"),
-    ("4", "OUT 1", "/cw2"), ("5", "OUT 2", "/out_2"),
-    ("6", "OUT 3", "/out_3"), ("7", "OUT 4", "/cw1"),
+    ("1", "INPUT", "/in-45"), ("3", "+12V", "/+reg"),
+    ("4", "OUT 1", "/cw2"), ("5", "OUT 2", "/out_2-45"),
+    ("6", "OUT 3", "/out_3-45"), ("7", "OUT 4", "/cw1"),
 ]
 # Model 245 manual, PDF p.2 / printed p.3-41, receive mode.
 MANUAL_PIN_V = {"INPUT": 0, "+12V": 13, "OUT 1": 0, "OUT 2": 6.5, "OUT 3": 6.5, "OUT 4": 0}
@@ -55,7 +55,7 @@ SPEC = {
 }
 
 REQUIRED_EXPORT = (
-    "C45-1 /IN Net-_C45-1-Pad2_ 0.01u",
+    "C45-1 /IN-45 Net-_C45-1-Pad2_ 0.01u",
     "R45-1 Net-_C45-1-Pad2_ Net-_C45-2-Pad2_ 220k",
     "R45-9 Net-_IC45-1A-__ Net-_C45-5-Pad2_ 220k",
     "C45-4 /CW2 Net-_IC45-1A-__ 0.1u",
@@ -114,7 +114,7 @@ def make_deck(export: str, name: str, analysis: str, vectors: list[str], *,
     body += [
         "* ---- study drive (added by run_245_operation.py) ----",
         f"VREG /+REG 0 DC {supply}",
-        "VIN /IN 0 DC 0 AC 1",
+        "VIN /IN-45 0 DC 0 AC 1",
         ".control",
         "set filetype=ascii",
         analysis,
@@ -182,7 +182,7 @@ def main() -> None:
     ics = ic_nodes(export)
 
     # ---------------------------------------------------------------- DC
-    dc_vectors = sorted({f"v({net})" for _, _, net in PINS if net != "/in"}
+    dc_vectors = sorted({f"v({net})" for _, _, net in PINS if net != "/in-45"}
                         | {f"v({ics[r][p - 1]})" for r in ics for p in MANUAL_IC_V if ics[r][p - 1] != "gnd"}
                         | {"i(vreg)"})
     dc = {}
@@ -193,7 +193,7 @@ def main() -> None:
     dc_rows = []
     for pin, name, net in PINS:
         vec = f"v({net})"
-        model = [0.0 if net == "/in" else dc[k][vec] for k in ("manual", "540")]
+        model = [0.0 if net == "/in-45" else dc[k][vec] for k in ("manual", "540")]
         dc_rows.append((f"pin {pin} {name}", MANUAL_PIN_V[name], f"{model[0]:.3f}", f"{model[1]:.3f}"))
     for ref in ("IC45-1", "IC45-2"):
         for p, manual in MANUAL_IC_V.items():
@@ -205,12 +205,12 @@ def main() -> None:
     write_csv("dc", ("point", "manual_V_at_13V", "model_V_at_13V", "model_V_at_8V"), dc_rows)
 
     # ---------------------------------------------------------------- AC
-    ac_vectors = ["v(/in)", "v(/cw2)", "v(/out_2)", "v(/out_3)", "v(/cw1)"]
+    ac_vectors = ["v(/in-45)", "v(/cw2)", "v(/out_2-45)", "v(/out_3-45)", "v(/cw1)"]
 
     def sweep(name, **kw):
         names, rows = simulate(export, name, SWEEP, ac_vectors, **kw)
         f = [v.real for v in column(names, rows, "frequency")]
-        vin = column(names, rows, "v(/in)")
+        vin = column(names, rows, "v(/in-45)")
         out = {v: column(names, rows, v) for v in ac_vectors[1:]}
         db = {v: [ngspice_raw.db_ratio(a, b) for a, b in zip(out[v], vin)] for v in out}
         return f, out, db
@@ -223,8 +223,8 @@ def main() -> None:
                            "pin6_out3_db", "pin7_out4_cw1_db"),
               ((f"{x:.4f}", *(f"{db[v][i]:.4f}" for v in ac_vectors[1:])) for i, x in enumerate(f)))
 
-    stage2 = [ngspice_raw.db_ratio(a, b) for a, b in zip(out["v(/out_2)"], out["v(/cw2)"])]
-    stage2_120 = [ngspice_raw.db_ratio(a, b) for a, b in zip(out120["v(/out_2)"], out120["v(/cw2)"])]
+    stage2 = [ngspice_raw.db_ratio(a, b) for a, b in zip(out["v(/out_2-45)"], out["v(/cw2)"])]
+    stage2_120 = [ngspice_raw.db_ratio(a, b) for a, b in zip(out120["v(/out_2-45)"], out120["v(/cw2)"])]
     write_csv("r9", ("frequency_hz", "out2_over_out1_db_r9_220k", "out2_over_out1_db_r9_120k",
                      "pin7_cw1_db_r9_220k", "pin7_cw1_db_r9_120k"),
               ((f"{x:.4f}", f"{stage2[i]:.4f}", f"{stage2_120[i]:.4f}",
@@ -249,8 +249,8 @@ def main() -> None:
 
     cw1 = describe("CW-1 (pin 7)", db["v(/cw1)"], (3, 6, 20, 60))
     cw2 = describe("CW-2 (pin 4)", db["v(/cw2)"], (3, 6, 20, 60))
-    describe("OUT 2 (pin 5)", db["v(/out_2)"], (3,))
-    describe("OUT 3 (pin 6)", db["v(/out_3)"], (3,))
+    describe("OUT 2 (pin 5)", db["v(/out_2-45)"], (3,))
+    describe("OUT 3 (pin 6)", db["v(/out_3-45)"], (3,))
     shape = cw1[2][60] / cw1[2][6]
     metrics.append(("CW-1 shape factor 60 dB / 6 dB", f"{shape:.2f}", "ratio of the two widths"))
     diff13 = max(abs(a - b) for v in ac_vectors[1:] for a, b in zip(db[v], db13[v]))
@@ -289,8 +289,8 @@ def main() -> None:
 
     pin_style = {
         "v(/cw2)": ("pin 4  OUT 1 = CW-2 (1 stage)", "#4c78a8"),
-        "v(/out_2)": ("pin 5  OUT 2 (2 stages)", "#72b7b2"),
-        "v(/out_3)": ("pin 6  OUT 3 (3 stages)", "#f58518"),
+        "v(/out_2-45)": ("pin 5  OUT 2 (2 stages)", "#72b7b2"),
+        "v(/out_3-45)": ("pin 6  OUT 3 (3 stages)", "#f58518"),
         "v(/cw1)": ("pin 7  OUT 4 = CW-1 (4 stages)", "#e45756"),
     }
 

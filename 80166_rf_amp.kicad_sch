@@ -1251,7 +1251,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${KIPRJMOD}/datasheets/RCA_40823_SC-15_1971.pdf"
 				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1507,7 +1507,7 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -5.08 90)
+					(at -5.08 -2.54 0)
 					(length 2.54)
 					(name "G2"
 						(effects
@@ -1543,7 +1543,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name "S"
 						(effects
@@ -2637,7 +2637,7 @@
 		)
 		(uuid "4ce80aa4-2ea6-4b00-995a-31deee630c93")
 	)
-	(label "OUT"
+	(label "OUT-66"
 		(at 100.33 168.91 0)
 		(effects
 			(font
@@ -2677,7 +2677,7 @@
 		)
 		(uuid "d1cfb652-5085-4699-b344-06d8a558f583")
 	)
-	(hierarchical_label "OUT"
+	(hierarchical_label "OUT-66"
 		(shape input)
 		(at 210.82 78.74 0)
 		(effects

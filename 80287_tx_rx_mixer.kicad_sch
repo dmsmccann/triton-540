@@ -4475,7 +4475,7 @@
 		)
 		(uuid "996b72d1-9ced-491b-af59-a831c000208c")
 	)
-	(label "OUT"
+	(label "OUT-87"
 		(at 254 243.84 0)
 		(effects
 			(font
@@ -4593,7 +4593,7 @@
 		)
 		(uuid "67f8a43c-e506-444c-b9b9-4cadd4ff373c")
 	)
-	(hierarchical_label "OUT"
+	(hierarchical_label "OUT-87"
 		(shape output)
 		(at 86.36 151.13 180)
 		(effects

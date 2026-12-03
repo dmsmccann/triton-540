@@ -2219,6 +2219,61 @@
 					)
 				)
 			)
+			(property "Sim.Library" "spice\\models\\SW_Rotary_4x5.sub"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "SW_ROTARY_4X5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "SUBCKT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Params" "POS={S4_POS}"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "SW_Rotary_4x5_0_1"
 				(polyline
 					(pts
@@ -5000,6 +5055,10 @@
 		(at 54.61 195.58)
 		(uuid "649ac267-1049-4e0a-8bb7-4d40dd280cd3")
 	)
+	(no_connect
+		(at 83.82 86.36)
+		(uuid "8fdef287-ab22-4a7d-881b-bfb7ba4e3022")
+	)
 	(wire
 		(pts
 			(xy 373.38 27.94) (xy 393.7 27.94)
@@ -6622,16 +6681,6 @@
 	)
 	(wire
 		(pts
-			(xy 307.4162 269.3162) (xy 303.6062 269.3162)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72f1c209-2ebb-4fa0-9fc5-d2c5ea6da942")
-	)
-	(wire
-		(pts
 			(xy 54.61 200.66) (xy 52.07 200.66)
 		)
 		(stroke
@@ -6959,16 +7008,6 @@
 			(type default)
 		)
 		(uuid "89951ac8-fbb7-4000-bfea-6c158d45350d")
-	)
-	(wire
-		(pts
-			(xy 232.4862 232.4862) (xy 303.6062 232.4862)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bd34804-4ed4-41d7-a5b4-cfea916385cd")
 	)
 	(wire
 		(pts
@@ -7902,16 +7941,6 @@
 	)
 	(wire
 		(pts
-			(xy 303.6062 269.3162) (xy 303.6062 232.4862)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7e15829-dfb6-4c88-a113-29bbcd3688fb")
-	)
-	(wire
-		(pts
 			(xy 102.87 97.79) (xy 119.38 97.79)
 		)
 		(stroke
@@ -8430,7 +8459,7 @@
 		)
 		(uuid "8c80309b-9bfa-4b17-a27d-2c68bda89f56")
 	)
-	(label "OUT"
+	(label "OUT-89"
 		(at 198.12 248.92 0)
 		(effects
 			(font
@@ -8484,7 +8513,7 @@
 		)
 		(uuid "ce91a4d6-d2ca-4411-be9b-c192408bb359")
 	)
-	(hierarchical_label "OUT"
+	(hierarchical_label "OUT-89"
 		(shape output)
 		(at 393.7 127 0)
 		(effects
@@ -14237,7 +14266,7 @@
 				)
 			)
 		)
-		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+		(property "Description" "Four-wafer, five-position rotary switch; unique pins per wafer"
 			(at 62.23 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -16790,7 +16819,7 @@
 				)
 			)
 		)
-		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+		(property "Description" "Four-wafer, five-position rotary switch; unique pins per wafer"
 			(at 73.66 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -20012,7 +20041,7 @@
 				)
 			)
 		)
-		(property "Description" "Rotary switch 1x5, SP5T with mount point"
+		(property "Description" "Four-wafer, five-position rotary switch; unique pins per wafer"
 			(at 187.96 91.44 0)
 			(hide yes)
 			(show_name no)

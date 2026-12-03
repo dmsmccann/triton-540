@@ -44,8 +44,8 @@ MC1350_AGC_MODEL_SHUNT_OHM = 5.1e3
 C18_MODEL_PF = 40.0
 
 TRACES = (
-    ("input", "/in"),
-    ("output", "/out"),
+    ("input", "/in-49"),
+    ("output", "/out-49"),
     ("q3_base", "net-_q49-3-b_"),
     ("gate_ct", "/vct"),
     ("gate_cathode_a", "net-_d49-1-k_"),
@@ -135,9 +135,9 @@ def fixture_netlist(base: str, supply_v: float, enabled: bool, stem: str) -> Pat
             f"V249MAIN /+12 GND PWL(0 0 5u 0 10u {supply_v:.9g})",
             f"V249SW /+12_SW GND PWL(0 0 5u 0 10u {switched_v:.9g})",
             f"B249SOURCE 249_SOURCE GND V={{{waveform}}}",
-            f"R249SOURCE 249_SOURCE /In {SOURCE_OHM:g}",
-            f"R249LOAD /Out GND {LOAD_OHM:g}",
-            f"C249SCOPE /Out GND {LOAD_PF:g}p",
+            f"R249SOURCE 249_SOURCE /In-49 {SOURCE_OHM:g}",
+            f"R249LOAD /Out-49 GND {LOAD_OHM:g}",
+            f"C249SCOPE /Out-49 GND {LOAD_PF:g}p",
             # The archived transistor macro-model sources too much quiescent
             # current from pin 5 for the board's 4.7 k + 10 k return.  This
             # model-only shunt restores the datasheet's roughly 5 V,

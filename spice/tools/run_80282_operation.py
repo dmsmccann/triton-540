@@ -61,7 +61,7 @@ def export_and_check() -> None:
         "C82-29 Net-_C82-29-Pad1_ Net-_C82-29-Pad2_ 68pF N220",
         "XL2 Net-_C82-29-Pad2_ Net-_C82-29-Pad1_ GND SSB80282_FILTER_L_CT",
         "XL3 /RX_IF Net-_C82-27-Pad1_ GND SSB80282_FILTER_L_CT",
-        "R82-26 /Out GND 220",
+        "R82-26 /Out-82 GND 220",
     )
     missing = [line for line in required if line not in text]
     if missing:

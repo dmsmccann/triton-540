@@ -71,7 +71,7 @@ ENV_OUTPUT_STEP_S = 50e-6
 ENV_MAX_STEP_S = 10e-6
 
 RF_TRACES = (
-    ("board_in", "/in"),
+    ("board_in", "/in-79"),
     ("q79_3_g1", "net-_q79-3-g1_"),
     ("filt_loop", "/filt_in"),
     ("audio", "/audio"),
@@ -116,7 +116,7 @@ def export_netlist() -> str:
     )
     text = BASE_NETLIST.read_text(encoding="utf-8")
     required = (
-        "V79-SIM5 /IN GND DC 0",
+        "V79-SIM5 /IN-79 GND DC 0",
         "V79-SIM6 /BFO GND DC 6.5",
         "D79-5 Net-_D79-5-A_ /PIN_BIAS 1N4154",
         "D79-6 Net-_D79-6-A_ Net-_D79-6-K_ 1N4154",
@@ -181,7 +181,7 @@ def run_full_rf(base: str) -> np.ndarray:
         f"if(time<{RF_STRONG_END_S:g},{RF_STRONG_IF_V_PEAK:g},{WEAK_IF_V_PEAK:g}))"
     )
     source = (
-        "B79SIM5 /IN GND V = "
+        "B79SIM5 /IN-79 GND V = "
         f"({amplitude})*sin({2 * math.pi * IF_HZ:.15g}*time)"
     )
     text = replace_line(base, "V79-SIM5", source)
@@ -216,7 +216,7 @@ def run_precharged_rf(base: str) -> np.ndarray:
     text = replace_line(
         base,
         "V79-SIM5",
-        "V79-SIM5 /IN GND DC 0 "
+        "V79-SIM5 /IN-79 GND DC 0 "
         f"SIN( 0 {STRONG_IF_V_PEAK:g} {IF_HZ:g} 0 0 0 ) AC 0",
     )
     text = replace_line(

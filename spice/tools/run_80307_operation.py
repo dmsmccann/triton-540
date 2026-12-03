@@ -55,7 +55,7 @@ def verify_export(lines):
     """Check the switch pin order and every passive branch against the drawing."""
     parts = {line.split()[0]: line.split()[1:] for line in lines}
     switch = parts["XS07-1"]
-    if switch[5] != "/INPUT" or switch[11:] != ["/OUTPUT", "SW_ROTARY_2X5", "POS={S4_POS}"]:
+    if switch[5] != "/INPUT-07" or switch[11:] != ["/OUTPUT-07", "SW_ROTARY_2X5", "POS={S4_POS}"]:
         raise ValueError(f"Unexpected S07-1 model or wiper connections: {switch}")
     if len(set(switch[:12])) != 12:
         raise ValueError("S07-1 has shorted throws or wipers.")
@@ -93,8 +93,8 @@ def export_circuit(kicad):
         raise ValueError("The KiCad export does not include the 80307 switch model.")
     lines = [line for line in deck.splitlines() if line and not line.startswith((".", "*"))]
     verify_export(lines)
-    return [re.sub(r"(?<=\s)(GND|/INPUT|/OUTPUT)(?=\s)",
-                   lambda match: {"GND": "0", "/INPUT": "dut_in", "/OUTPUT": "dut_out"}[match[0]],
+    return [re.sub(r"(?<=\s)(GND|/INPUT-07|/OUTPUT-07)(?=\s)",
+                   lambda match: {"GND": "0", "/INPUT-07": "dut_in", "/OUTPUT-07": "dut_out"}[match[0]],
                    line)
             for line in lines]
 

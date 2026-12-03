@@ -35,7 +35,7 @@ POINTS = 4001
 TARGET_HZ = 9.0e6
 
 TRACES = (
-    ("input", "/in", "80279 IN"),
+    ("input", "/in-79", "80279 IN"),
     ("q79_1_collector", "net-_q79-1-c_", "Q79-1 collector"),
     ("q79_2_base", "net-_q79-2-b_", "T79-1 secondary / Q79-2 base"),
     ("q79_2_collector", "net-_q79-2-c_", "Q79-2 collector"),

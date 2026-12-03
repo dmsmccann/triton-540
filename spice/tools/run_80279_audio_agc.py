@@ -124,7 +124,7 @@ def export_netlist() -> str:
         "C79-22 Net-_D79-6-K_ GND 4.7u",
         "R79-24 Net-_D79-6-K_ GND 680k",
         "R79-SIM1 /AUDIO GND 25k",
-        "V79-SIM5 /IN GND DC 0",
+        "V79-SIM5 /IN-79 GND DC 0",
         "V79-SIM6 /BFO GND DC 6.5",
         ".options rshunt=1e12",
     )

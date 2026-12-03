@@ -71,7 +71,7 @@ AUDIO_STOP_S = 5.1e-3
 AUDIO_SAMPLE_S = 0.2e-6
 
 RF_TRACES = (
-    ("board_in", "/in", "Board IN (9.001 MHz)"),
+    ("board_in", "/in-79", "Board IN (9.001 MHz)"),
     ("t79_2_secondary", "net-_c79-11-pad1_", "T79-2 secondary"),
     ("q79_3_g1", "net-_q79-3-g1_", "Q79-3 gate 1 (IF)"),
     ("q79_3_g2", "net-_q79-3-g2_", "Q79-3 gate 2 (BFO)"),

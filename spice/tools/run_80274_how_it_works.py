@@ -43,8 +43,8 @@ TX_END_S = 0.175
 TIME_STEP_S = 2e-6
 
 TRACES = (
-    ("input", "/input"),
-    ("output", "/output"),
+    ("input", "/input-74"),
+    ("output", "/output-74"),
     ("t", "/t"),
     ("sidetone", "/sidetone"),
     ("mute_node", "net-_q74-1-c_"),
@@ -94,7 +94,7 @@ def export_netlist() -> str:
         "R74-5 __R74-5",
         "R74-7 __R74-7",
         "D74-1 /T Net-_D74-1-K_ 1N4154",
-        "C74-6 Net-_C74-6-Pad1_ /OUTPUT 220u",
+        "C74-6 Net-_C74-6-Pad1_ /OUTPUT-74 220u",
         "XU74-1 ",
         "LM380_FITTED",
         "XQ74-2 ",
@@ -167,8 +167,8 @@ def fixture_netlist(
             f"V80274SUPPLY /+12 GND DC {supply_v:.9g}",
             f"V80274T /T GND {t_source}",
             f"V80274SIDETONE /SIDETONE GND {sidetone_source}",
-            f"V80274INPUT /INPUT GND SIN(0 {INPUT_V_PEAK:.9g} {INPUT_HZ:.9g})",
-            f"R80274SPEAKER /OUTPUT GND {SPEAKER_OHM:g}",
+            f"V80274INPUT /INPUT-74 GND SIN(0 {INPUT_V_PEAK:.9g} {INPUT_HZ:.9g})",
+            f"R80274SPEAKER /OUTPUT-74 GND {SPEAKER_OHM:g}",
             f".ic v(Net-_U74-1-BYPASS_)={supply_v / 2:.9g} "
             f"v(Net-_C74-6-Pad1_)={supply_v / 2:.9g}",
         )
