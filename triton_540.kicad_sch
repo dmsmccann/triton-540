@@ -10548,16 +10548,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 142.24) (xy 59.69 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b966ef2-ea7b-4ed2-911c-93ecea8d7350")
-	)
-	(wire
-		(pts
 			(xy 396.24 208.28) (xy 408.94 208.28)
 		)
 		(stroke
@@ -23849,84 +23839,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c5b04474-a56e-40c9-8976-29452b342e40")
-		(property "Reference" "#PWR0236"
-			(at 59.69 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 59.69 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "09175364-1a4b-4208-bdce-e54e9c1fd7db")
-		)
-		(instances
-			(project "triton_540"
-				(path "/2d45daab-5f60-4e97-8c02-32b0054eab28"
-					(reference "#PWR0236")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 396.24 226.06 0)
 		(unit 1)
 		(body_style 1)
@@ -27749,16 +27661,6 @@
 		(pin "NC 2" passive
 			(at 54.61 142.24 270)
 			(uuid "813a7837-6541-455f-af6e-a2f17a4effa8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "GND 2" passive
-			(at 59.69 142.24 270)
-			(uuid "f019a66c-ae21-4a1d-9cce-6539c954d71c")
 			(effects
 				(font
 					(size 1.27 1.27)

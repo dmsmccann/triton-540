@@ -4148,17 +4148,6 @@
 		)
 		(uuid "3d6e63c1-dcdc-4912-9437-bead4d688d49")
 	)
-	(hierarchical_label "GND 2"
-		(shape passive)
-		(at 45.72 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "439163ce-2752-4a2b-8456-b114adc55cc4")
-	)
 	(hierarchical_label "REV"
 		(shape output)
 		(at 264.16 100.33 180)

@@ -1289,7 +1289,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "model-249:TO92"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1945,7 +1945,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "model-249:DIL08"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4637,7 +4637,7 @@
 				)
 			)
 		)
-		(property "Footprint" "model-249:TO-92 Diode"
+		(property "Footprint" ""
 			(at 175.26 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -5143,7 +5143,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:CT Inductor"
+		(property "Footprint" ""
 			(at 140.97 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5823,7 +5823,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:TO92"
+		(property "Footprint" ""
 			(at 104.14 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5940,7 +5940,7 @@
 				)
 			)
 		)
-		(property "Footprint" "model-249:TO-92 Diode"
+		(property "Footprint" ""
 			(at 175.26 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -6848,7 +6848,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:TO92"
+		(property "Footprint" ""
 			(at 193.04 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6963,7 +6963,7 @@
 				)
 			)
 		)
-		(property "Footprint" "model-249:DIL08"
+		(property "Footprint" ""
 			(at 83.82 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7097,7 +7097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:TO92"
+		(property "Footprint" ""
 			(at 132.08 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7292,7 +7292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:QXK2E104KTPTZH"
+		(property "Footprint" ""
 			(at 222.25 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7604,7 +7604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "model-249:CT Transformer"
+		(property "Footprint" ""
 			(at 157.48 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7851,7 +7851,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "model-249:CT Inductor"
+		(property "Footprint" ""
 			(at 204.47 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8441,7 +8441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:TO92"
+		(property "Footprint" ""
 			(at 207.01 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8722,7 +8722,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:QXK2E104KTPTZH"
+		(property "Footprint" ""
 			(at 213.36 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8886,7 +8886,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:QXK2E104KTPTZH"
+		(property "Footprint" ""
 			(at 130.81 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -9048,7 +9048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:BFC280832659"
+		(property "Footprint" ""
 			(at 107.95 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9245,7 +9245,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:TO92"
+		(property "Footprint" ""
 			(at 177.8 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9363,7 +9363,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:TO92"
+		(property "Footprint" ""
 			(at 171.45 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -9966,7 +9966,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "model-249:QXK2E104KTPTZH"
+		(property "Footprint" ""
 			(at 198.12 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11076,7 +11076,7 @@
 				)
 			)
 		)
-		(property "Footprint" "model-249:QXK2E104KTPTZH"
+		(property "Footprint" ""
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
