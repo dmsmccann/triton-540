@@ -61,6 +61,24 @@ read as a ratio.
    AC-coupled. Record the ratio. If practical, also read R45-9's colour
    bands: red-red-yellow is 220k, brown-red-yellow is 120k.
 
+## Installed-mode comparison
+
+Proposed. Record the comparison in the [board document](../../245.md#simulations-still-to-be-done).
+
+| Item | Setup |
+|:--|:--|
+| RF signal generator | Feed a weak, unmodulated carrier into ANT. Adjust its offset to sweep the recovered audio through the filter band. Keep the signal low enough to avoid AGC compression. |
+| Two-channel oscilloscope | Measure AC at 245 socket pin 1 (80279 FILT IN) and at the 80279 FILT OUT terminal, referenced to chassis ground. Use ×10 probes and secure the ground connections with power off. |
+| Radio controls | Leave the 245 installed. Keep BAND, RF GAIN and AF GAIN fixed. Use SB-R, SB-N, CW-2 and CW-1. |
+
+Begin near a 750 Hz recovered tone. Verify the tone frequency at pin 1
+after each MODE change, adjusting the generator frequency if needed. In
+SB-R and SB-N, record the FILT OUT / FILT IN ratio. In CW-2 and CW-1,
+sweep through the peak and record the frequency and both −3 dB edges
+using that ratio. Keep the probes and generator level fixed. These
+ratios show how the 80279 input loads the filter. Use the schematic to
+check the open LOCK contact. LOCK keys the transmitter.
+
 ## Results
 
 ### DC
