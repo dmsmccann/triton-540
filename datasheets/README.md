@@ -313,10 +313,32 @@ The Model 540 chassis drawing (PDF page 21, printed 3-4) identifies D3 as the AL
 - Document: *MC1723 / MC1723C Voltage Regulator*
 - Original publication: Motorola SC (Telecom), undated scan beginning at printed page 358
 - Extracted pages: PDF 1–12 of the device document, including the ceramic DIP Case 632-08
-- Used by: assembly 80281, U81-1
-- Archive source: existing project archive [MC1723.PDF](../literature/MC1723.PDF), Motorola scan indexed by <https://www.alldatasheet.com/datasheet-pdf/pdf/167592/MOTOROLA/MC1723.html>
+- Used by: assemblies 80280 (U1) and 80281 (U81-1)
+- Archive source: local project scan, also indexed by <https://www.alldatasheet.com/datasheet-pdf/pdf/167592/MOTOROLA/MC1723.html>
 - Archived file SHA-256: F190104EA524173D143F7A10A544010BE15121FC2B921FB1DC737437E20B7BE5
 
 ### D4 offset tuning indicator
 
 The chassis drawing (Model 540 manual PDF page 21, printed 3-4) shows the OT indicator LED as D4. Its part number is unknown.
+
+## onsemi MC1496 / MC1496B
+
+- File: [onsemi_MC1496_MC1496-D_Rev11_2025.pdf](onsemi_MC1496_MC1496-D_Rev11_2025.pdf)
+- Manufacturer: onsemi
+- Document: *Balanced Modulators/Demodulators*
+- Original publication: MC1496/D, September 2025, revision 11
+- Pages archived: PDF pages 1–18, including the P-suffix PDIP pinout and package information
+- Used by: assemblies 80287 and 80289
+- Archive source: local project copy of the [onsemi datasheet](https://www.onsemi.com/download/data-sheet/pdf/mc1496-d.pdf)
+- Archived file SHA-256: BEC0FE2FB464D1AC7491BFA913AC5E451B917E6D327BC2CA857CCDFD44DEDF1C
+
+## Central Semiconductor 2N3508
+
+- File: [Central_2N3508_SmallSignalTransistors_undated.pdf](Central_2N3508_SmallSignalTransistors_undated.pdf)
+- Manufacturer: Central Semiconductor
+- Document: *Small Signal Transistors*, TO-46 Case
+- Original publication: Central Semiconductor catalog, printed page 68, undated
+- Pages archived: one catalog page covering the 2N3508
+- Used by: retained reference without an assigned assembly
+- Archive source: local project copy of [Central Semiconductor catalog page 68](https://my.centralsemi.com/datasheets/LSSGP068.PDF#page=1)
+- Archived file SHA-256: 728E16AFE64DEDC645C849A1C582B73263990222F825F59337846E8DC6ADF783

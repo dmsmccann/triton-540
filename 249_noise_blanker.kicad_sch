@@ -8,6 +8,7 @@
 		(title "Model 249 Noise Blanker")
 		(date "1976-06-02")
 		(company "Andy McCann KA3KAF & Doug McCann KA3KAG")
+		(comment 3 "Independent KiCad reconstruction for amateur-radio education and restoration")
 		(comment 4 "Original Design: Ten-Tec")
 		(comment 5 "Triton IV (Model 540)")
 	)

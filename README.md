@@ -5,6 +5,19 @@ assembly at a time. It preserves the factory circuit topology and reference
 designators and identifies estimated values and open questions in the assembly
 documentation.
 
+This independent, noncommercial project helps radio amateurs understand, maintain,
+and repair the Ten-Tec Triton IV Model 540. Ten-Tec designed and manufactured the
+original radio. The KiCad schematics, circuit explanations, and simulations are
+maintained by the project contributors. The project is unaffiliated with Ten-Tec.
+
+The KiCad drawings follow the factory layouts where practical so readers can
+compare them with the manual and trace the same circuits. Check any marked
+estimates or open questions against your radio before servicing it. Thanks to
+Ten-Tec for making the factory manual available.
+[Ten-Tec Model 540 Owner’s Manual](https://www.tentec.com/wp-content/uploads/2016/05/Model_540_Owner_Manual8b22.pdf)
+
+Keep local copies of reference manuals in `literature/`.
+
 Open [`triton_540.kicad_pro`](triton_540.kicad_pro) in KiCad and start with
 the [main schematic](triton_540.kicad_sch).
 

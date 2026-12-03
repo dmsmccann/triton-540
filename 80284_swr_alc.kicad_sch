@@ -8,6 +8,7 @@
 		(title "Ten-Tec 80284 SWR-ALC")
 		(company "Andy McCann KA3KAF & Doug McCann KA3KAG")
 		(comment 1 "Factory drawing dated 2-3-77, Model 540 manual PDF page 48 / printed 3-32")
+		(comment 3 "Independent KiCad reconstruction for amateur-radio education and restoration")
 		(comment 4 "Original Design: Ten-Tec")
 		(comment 5 "Triton IV (Model 540)")
 	)

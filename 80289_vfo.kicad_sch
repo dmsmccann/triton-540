@@ -9,6 +9,7 @@
 		(date "2026-07-26")
 		(rev "0.2")
 		(company "Andy McCann KA3KAF & Doug McCann KA3KAG")
+		(comment 3 "Independent KiCad reconstruction for amateur-radio education and restoration")
 		(comment 4 "Original Design: Ten-Tec")
 		(comment 5 "Triton IV (Model 540)")
 	)
@@ -3004,7 +3005,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mc1496-d.pdf"
+			(property "Datasheet" "${KIPRJMOD}/datasheets/onsemi_MC1496_MC1496-D_Rev11_2025.pdf"
 				(at -2.794 -18.542 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -19790,7 +19791,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mc1496-d.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/onsemi_MC1496_MC1496-D_Rev11_2025.pdf"
 			(at 108.712 68.326 0)
 			(hide yes)
 			(show_name no)

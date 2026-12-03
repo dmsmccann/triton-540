@@ -3736,7 +3736,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mc1496-d.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/onsemi_MC1496_MC1496-D_Rev11_2025.pdf"
 			(at -2.794 -18.542 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4110,7 +4110,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/literature/MC1723.PDF"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MC1723CL_VoltageRegulator_undated.pdf"
 			(at -1.27 0 0)
 			(show_name no)
 			(do_not_autoplace no)

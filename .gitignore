@@ -15,6 +15,5 @@ bench/**/__pycache__/
 ~*.lck
 *-backups/
 
-
-
-
+# Local reference literature
+/literature/

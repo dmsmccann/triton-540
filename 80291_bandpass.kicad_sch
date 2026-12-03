@@ -8,6 +8,7 @@
 		(title "80291 BandPass Filters")
 		(date "1/22/1976")
 		(company "Andy McCann KA3KAF & Doug McCann KA3KAG")
+		(comment 3 "Independent KiCad reconstruction for amateur-radio education and restoration")
 		(comment 4 "Original Design: Ten-Tec")
 		(comment 5 "Triton IV (Model 540)")
 	)
