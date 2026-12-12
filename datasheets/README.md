@@ -67,13 +67,11 @@ symbol pin numbers; the symbol graphics deliberately follow Ten-Tec's compact
 
 ## MC1747 / MC1747C
 
-- Used by: `80279` AGC and audio preamplifier; assembly `80282`, IC-2
-  two-stage microphone amplifier; Model `245` CW filter, IC45-1 and IC45-2
-  (symbol `triton_iv:uA747C`)
-- Note for Model 245: Ten-Tec specifies the µA747/C. This Motorola sheet
-  states the MC1747CL is "functionally, electrically, and pin-for-pin
-  equivalent to the µA747C" (printed page 3-83), so it serves as the
-  archived document for that part until a Fairchild µA747 sheet is archived.
+- Used by: `80279` AGC and audio preamplifier and the `80282` IC-2
+  two-stage microphone amplifier.
+- Simulation reference for Model `245`: Motorola identifies the MC1747CL
+  as a pin-for-pin and electrical equivalent of the µA747C on printed
+  page 3-83. The schematic links to the Fairchild datasheet below.
 - File: `MC1747_MC1747C_Motorola_1976.pdf`
 - Manufacturer: Motorola Semiconductor Products Inc.
 - Document: MC1747 / MC1747C dual operational amplifier, document DS 9254
@@ -84,6 +82,23 @@ symbol pin numbers; the symbol graphics deliberately follow Ten-Tec's compact
   <https://www.bitsavers.org/components/motorola/_dataBooks/1976_Motorola_Semiconductor_Data_Library_Volume_6_Series_B_Linear_Integrated_Circuits.pdf>
 - Archived file SHA-256:
   `D2F00DBC59EEE32FA07F4A339DD53DEB0EA124C4779C71F2E761D8EE11318594`
+
+## Fairchild µA747C
+
+- File: [Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf](Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf)
+- Manufacturer: Fairchild Semiconductor
+- Document: µA747 Dual Frequency Compensated Operational Amplifier
+- Original publication: Fairchild `The Linear Integrated Circuits Data Catalog`
+  (1973)
+- Extracted pages: source PDF pages 73–79 (printed 3-65 through 3-71), the
+  complete µA747/µA747C device sheet, and source PDF page 514 (printed 9-5),
+  which includes outline 7A for the 14-lead DIP. The 747C DIP order code
+  is 747DC.
+- Used by: Model `245` CW filter, IC45-1 and IC45-2.
+- Archive source:
+  <https://bitsavers.trailing-edge.com/components/fairchild/_dataBooks/1973_Fairchild_Linear_Integrated_Circuits_Data_Catalog.pdf>
+- Archived file SHA-256:
+  `6B37566CD87FA3E575479BA91235ACEACCE9F1EA430729472F4840AA93E3E8C0`
 
 ## 80279 IF-AGC
 

@@ -6678,7 +6678,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

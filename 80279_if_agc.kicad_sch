@@ -6182,7 +6182,7 @@
 		(uuid "1920c400-dff3-435c-8993-f06395cca87f")
 	)
 	(hierarchical_label "FILT IN"
-		(shape output)
+		(shape input)
 		(at 300.99 107.95 0)
 		(effects
 			(font

@@ -769,7 +769,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+			(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1142,7 +1142,104 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "MODEL 245 CW FILTER  -  four-stage 750 Hz active audio bandpass\nSource: literature/Model 245.pdf, PDF p.3 / printed p.3-42 (schematic); PDF p.2 / printed p.3-41 (voltages)."
+	(circle
+		(center 25.4 129.54)
+		(radius 0.76)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "17b678dd-cf77-4ab2-bb5a-fe275db0b6f2")
+	)
+	(circle
+		(center 25.4 124.46)
+		(radius 0.76)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "56ae5e6b-651a-4673-95ca-2bfdbfc1ee5a")
+	)
+	(polyline
+		(pts
+			(xy 25.4 96.52) (xy 25.4 45.72) (xy 259.08 45.72) (xy 259.08 156.21) (xy 25.4 156.21) (xy 25.4 132.08)
+		)
+		(stroke
+			(width 0.28)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6f3de8d2-c1b1-458f-9658-2b782b0b4b96")
+	)
+	(circle
+		(center 25.4 114.3)
+		(radius 0.76)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "751ada07-ca43-4911-aa3e-9bceb0e7f0c0")
+	)
+	(circle
+		(center 25.4 99.06)
+		(radius 0.76)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ad7b65c2-0506-4a30-b653-9904c099a5ca")
+	)
+	(circle
+		(center 25.4 109.22)
+		(radius 0.76)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b0a6a5d2-e43c-4675-b552-d3906f37f24a")
+	)
+	(circle
+		(center 25.4 119.38)
+		(radius 0.76)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e76faf6e-8e4c-4a71-b1d0-259d7907120e")
+	)
+	(circle
+		(center 25.4 104.14)
+		(radius 0.76)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f5c8f68a-6186-45ec-a134-8c921fba1983")
+	)
+	(text "MODEL 245 CW FILTER  -  four-stage 750 Hz active audio bandpass\nSource: literature/Model 245.pdf, PDF p.3 / printed p.3-42 (schematic);\nPDF p.2 / printed p.3-41 (voltages)."
 		(exclude_from_sim no)
 		(at 20.32 22.86 0)
 		(effects
@@ -1182,10 +1279,28 @@
 		(uuid "050f3c73-682f-4066-aac2-bbde740d053c")
 	)
 	(junction
-		(at 73.66 152.4)
+		(at 81.28 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "28e5cbf6-6eb9-43e5-8d2e-a3d07377b2cd")
+		(uuid "0c222251-5ec8-4e5d-bc9f-78e72a18e453")
+	)
+	(junction
+		(at 172.72 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e0182af-e9df-4cc0-bbe5-41c962280f99")
+	)
+	(junction
+		(at 93.98 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26d7a952-2eaf-4c42-be5b-cd4892a92765")
+	)
+	(junction
+		(at 78.74 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2beb7849-867e-403d-8ff9-b5505c419718")
 	)
 	(junction
 		(at 132.08 83.82)
@@ -1198,6 +1313,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4019532d-153b-493e-a322-2c6ddb64e2b3")
+	)
+	(junction
+		(at 81.28 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40b0fa18-7fd8-4754-b93d-8794de5efd9f")
 	)
 	(junction
 		(at 162.56 101.6)
@@ -1218,12 +1339,6 @@
 		(uuid "4cea3899-8e87-4a13-85ae-b691b27cacef")
 	)
 	(junction
-		(at 45.72 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4db57d62-7140-48ca-9e77-d874447dae21")
-	)
-	(junction
 		(at 187.96 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1242,34 +1357,16 @@
 		(uuid "5b469ad1-a285-4d03-8f13-14c4e1925cd7")
 	)
 	(junction
-		(at 172.72 132.08)
+		(at 40.64 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "633526b7-76aa-4b4b-9e46-248c285bf955")
+		(uuid "62df4795-98dd-42f6-88bd-d0ec6246d1fd")
 	)
 	(junction
-		(at 106.68 132.08)
+		(at 116.84 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6d4ea6b3-f203-4188-ab00-ac555197e9dc")
-	)
-	(junction
-		(at 35.56 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7eb75821-976e-4670-a3d6-fdb6a8bb7441")
-	)
-	(junction
-		(at 30.48 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f9700ad-7e8c-40b7-a6fa-d7f551632292")
-	)
-	(junction
-		(at 116.84 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "914b8dbd-7a44-4d6b-bb30-9ddce2adb1ae")
+		(uuid "81c5cbc0-89e1-4db6-89e4-75fcdcbb0939")
 	)
 	(junction
 		(at 228.6 101.6)
@@ -1284,22 +1381,28 @@
 		(uuid "97d0fed7-9036-441b-a403-f4297f161739")
 	)
 	(junction
+		(at 162.56 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a16f472c-356b-4d1a-b81e-828b470803c7")
+	)
+	(junction
 		(at 172.72 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a34fad62-3111-432b-8410-de07e7e89c09")
 	)
 	(junction
-		(at 50.8 132.08)
+		(at 93.98 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a78bf463-87f3-42a7-a9a7-2f9eee0d6897")
+		(uuid "b11b3613-ad9f-4657-bb7e-5109a8a1466a")
 	)
 	(junction
-		(at 78.74 152.4)
+		(at 106.68 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "af51fb3f-0bd1-4b10-bc21-7b9c43e3862e")
+		(uuid "b16aa51d-4710-48e6-ad65-42ad7a28e277")
 	)
 	(junction
 		(at 187.96 83.82)
@@ -1308,22 +1411,10 @@
 		(uuid "b53e7280-7a78-48f8-a38e-724b0b8b5ecf")
 	)
 	(junction
-		(at 218.44 132.08)
+		(at 73.66 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bca2740b-3a62-4df5-bee9-e2de888a4661")
-	)
-	(junction
-		(at 116.84 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bcbdb7b6-3f1d-4456-b1b6-ce5cacc7769d")
-	)
-	(junction
-		(at 60.96 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd87d432-0a1d-4741-8601-20f39bc2eb26")
+		(uuid "d0594303-9f6d-473b-bac5-a99285c1f101")
 	)
 	(junction
 		(at 228.6 83.82)
@@ -1338,6 +1429,12 @@
 		(uuid "d68ac1e0-338c-458d-9b9f-dad17623a35c")
 	)
 	(junction
+		(at 116.84 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dbf081bf-e023-4cea-be3a-b167c12c17a2")
+	)
+	(junction
 		(at 172.72 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1350,22 +1447,16 @@
 		(uuid "dcdb32fa-2b95-42eb-8b8a-41bcf623a9dd")
 	)
 	(junction
-		(at 162.56 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6c8ad91-4242-492f-a5de-eee7250517b2")
-	)
-	(junction
 		(at 116.84 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e981aa81-aee9-4b31-a5ad-db5ad12da66b")
 	)
 	(junction
-		(at 63.5 132.08)
+		(at 207.01 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "eb52fa6d-283e-4f86-8d83-591f55b065f3")
+		(uuid "ece014d2-f561-4f8e-8709-3a18859f234f")
 	)
 	(junction
 		(at 106.68 101.6)
@@ -1374,16 +1465,22 @@
 		(uuid "ed8a471b-751a-43e8-ae3e-84ddbbb9cf60")
 	)
 	(junction
-		(at 243.84 50.8)
+		(at 78.74 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "efe098cb-88c9-4ad2-9722-33548ad174c5")
+		(uuid "efc2ca2e-e3cc-4a43-83b1-4cd7610c6597")
 	)
 	(junction
 		(at 76.2 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f45b1b1f-b839-4ea7-b901-4f98ab40fa88")
+	)
+	(junction
+		(at 40.64 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fab20f4d-9229-4840-8044-24770a7f0b21")
 	)
 	(no_connect
 		(at 106.68 167.64)
@@ -1437,16 +1534,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 132.08) (xy 218.44 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05609e20-eb9c-4bd9-a873-f6cd230930ff")
-	)
-	(wire
-		(pts
 			(xy 162.56 88.9) (xy 162.56 83.82)
 		)
 		(stroke
@@ -1454,6 +1541,36 @@
 			(type default)
 		)
 		(uuid "0b070102-5649-4677-94d6-a2b668595d52")
+	)
+	(wire
+		(pts
+			(xy 93.98 144.78) (xy 93.98 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b337409-9b0d-4512-a450-53708e3d53d3")
+	)
+	(wire
+		(pts
+			(xy 116.84 158.75) (xy 121.92 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0be99461-6c75-4a84-85b1-56f6ba0964a0")
+	)
+	(wire
+		(pts
+			(xy 121.92 158.75) (xy 121.92 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cbcdb5b-62bc-47fe-9eb6-f900a1f9b96e")
 	)
 	(wire
 		(pts
@@ -1497,13 +1614,23 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 101.6) (xy 30.48 101.6)
+			(xy 93.98 116.84) (xy 116.84 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1c0ee4a9-c824-4aeb-b0d1-074fc6d4ccac")
+		(uuid "1e7211d6-70e1-48e2-985c-46bc26859706")
+	)
+	(wire
+		(pts
+			(xy 228.6 106.68) (xy 228.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1efdf3e4-95ee-48e5-9d55-f6ec0c2e6953")
 	)
 	(wire
 		(pts
@@ -1517,16 +1644,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 106.68) (xy 172.72 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22fd825a-ed08-4541-9f7c-29181a56b95a")
-	)
-	(wire
-		(pts
 			(xy 218.44 101.6) (xy 218.44 106.68)
 		)
 		(stroke
@@ -1537,23 +1654,93 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 162.56) (xy 73.66 152.4)
+			(xy 40.64 149.86) (xy 48.26 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "251a6e4a-7b6d-44c7-8dc8-0154a5d69a73")
+		(uuid "24ed6cab-ed20-4b5b-8e36-776b3fcf9bcb")
 	)
 	(wire
 		(pts
-			(xy 35.56 152.4) (xy 73.66 152.4)
+			(xy 40.64 132.08) (xy 40.64 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "270023de-c0cf-4b26-a504-d5f3217120e7")
+		(uuid "25c1981f-4298-44a5-8cea-dbe34cdd2f33")
+	)
+	(wire
+		(pts
+			(xy 172.72 116.84) (xy 228.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25e51980-9f9a-459f-a516-fb3bcc0003fa")
+	)
+	(wire
+		(pts
+			(xy 60.96 132.08) (xy 78.74 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27363245-8aa4-4497-8128-a3830402cf07")
+	)
+	(wire
+		(pts
+			(xy 40.64 119.38) (xy 40.64 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d759692-6a25-4aa6-b124-b4f5ea5540f8")
+	)
+	(wire
+		(pts
+			(xy 48.26 101.6) (xy 50.8 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2de7bf32-1f93-4cad-89ab-1105c23a82ac")
+	)
+	(wire
+		(pts
+			(xy 27.94 99.06) (xy 27.94 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e2657c3-72ec-4f92-8785-7a5d3fa119bb")
+	)
+	(wire
+		(pts
+			(xy 106.68 124.46) (xy 106.68 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f69a6ac-471d-4a5d-9f75-fdd0fc375eac")
+	)
+	(wire
+		(pts
+			(xy 60.96 106.68) (xy 60.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "300ad446-4adb-41f0-8521-46bea82abc64")
 	)
 	(wire
 		(pts
@@ -1567,16 +1754,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 132.08) (xy 50.8 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30ceb41f-4d27-418e-a1a5-d1c9cc883d60")
-	)
-	(wire
-		(pts
 			(xy 106.68 88.9) (xy 106.68 83.82)
 		)
 		(stroke
@@ -1587,33 +1764,43 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 124.46) (xy 162.56 132.08)
+			(xy 48.26 111.76) (xy 48.26 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "374af43d-76d1-48af-bf3e-634d5bd7b300")
+		(uuid "3443140b-0aad-42c6-bfc3-3264eb14c8dc")
 	)
 	(wire
 		(pts
-			(xy 78.74 152.4) (xy 116.84 152.4)
+			(xy 35.56 114.3) (xy 35.56 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "37a270d2-8dbd-4c6b-87bc-96db7f45eea4")
+		(uuid "3957d173-8640-4165-8712-ba4ade11aff3")
 	)
 	(wire
 		(pts
-			(xy 121.92 162.56) (xy 121.92 152.4)
+			(xy 30.48 55.88) (xy 187.96 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3adbf656-dda9-447b-b0ef-6f723a44681f")
+		(uuid "3a53d12c-a16a-4925-a584-0a0796232f59")
+	)
+	(wire
+		(pts
+			(xy 81.28 132.08) (xy 81.28 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b10f8ac-8d31-446d-a218-8e70a84a1894")
 	)
 	(wire
 		(pts
@@ -1627,6 +1814,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 121.92) (xy 78.74 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3db8b72d-2954-47b6-a56c-9ed34314b1d3")
+	)
+	(wire
+		(pts
 			(xy 228.6 88.9) (xy 228.6 83.82)
 		)
 		(stroke
@@ -1637,13 +1834,23 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 152.4) (xy 30.48 152.4)
+			(xy 81.28 144.78) (xy 81.28 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3ff93dda-b6cb-4470-8718-4965cfdf448e")
+		(uuid "41253f0c-1143-40a5-97ba-3c18778aeae5")
+	)
+	(wire
+		(pts
+			(xy 60.96 116.84) (xy 93.98 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42075216-29eb-4212-9527-efcc6cd3e9b7")
 	)
 	(wire
 		(pts
@@ -1657,13 +1864,13 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 124.46) (xy 218.44 132.08)
+			(xy 116.84 116.84) (xy 172.72 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "44b856d3-d4d7-4986-88c1-19f70b71f423")
+		(uuid "444d7fbf-2a0e-4d99-aa2d-2da755a5518b")
 	)
 	(wire
 		(pts
@@ -1687,13 +1894,43 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 60.96) (xy 132.08 60.96)
+			(xy 27.94 50.8) (xy 207.01 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "484818ed-987a-443b-b345-45c716ebfb89")
+		(uuid "48a4ac65-e162-4efd-9f70-1358436611fc")
+	)
+	(wire
+		(pts
+			(xy 33.02 109.22) (xy 33.02 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8af55c-cd86-47f3-86d2-42618ccc517f")
+	)
+	(wire
+		(pts
+			(xy 24.13 119.38) (xy 40.64 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dd072c9-1121-4677-b068-664988875220")
+	)
+	(wire
+		(pts
+			(xy 40.64 158.75) (xy 73.66 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "507ee085-addb-4a89-b7bc-da2934465075")
 	)
 	(wire
 		(pts
@@ -1717,16 +1954,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 132.08) (xy 45.72 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52bbbcb2-e91c-477e-ac3c-f444986e7b50")
-	)
-	(wire
-		(pts
 			(xy 243.84 73.66) (xy 243.84 50.8)
 		)
 		(stroke
@@ -1747,13 +1974,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 106.68) (xy 60.96 132.08)
+			(xy 78.74 132.08) (xy 81.28 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "55276463-4340-48ac-ae55-55727c107829")
+		(uuid "546d37f8-7b32-4aba-8049-32003693eb52")
 	)
 	(wire
 		(pts
@@ -1777,13 +2004,13 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 152.4) (xy 121.92 152.4)
+			(xy 93.98 132.08) (xy 93.98 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5884e3aa-2d5e-4e29-99c6-f5b7270b20c5")
+		(uuid "5a71d385-1927-4afc-94b3-28c65c1e8c9f")
 	)
 	(wire
 		(pts
@@ -1847,13 +2074,23 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 106.68) (xy 116.84 132.08)
+			(xy 162.56 132.08) (xy 218.44 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "66b31dbd-8325-4085-a24f-9e9750e168e8")
+		(uuid "662e3374-1fae-4f49-921d-ac1cd45c3f78")
+	)
+	(wire
+		(pts
+			(xy 116.84 106.68) (xy 116.84 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "698cf24c-a4fb-47f2-b1a7-c9749e282845")
 	)
 	(wire
 		(pts
@@ -1877,13 +2114,23 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 132.08) (xy 60.96 132.08)
+			(xy 207.01 50.8) (xy 243.84 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7265765b-d02c-49a9-a300-41c39734dddf")
+		(uuid "6eefe996-70fc-4ea9-93ad-cac11d6a1269")
+	)
+	(wire
+		(pts
+			(xy 50.8 111.76) (xy 50.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73ca93a2-4932-4728-9b90-a857bd7e4726")
 	)
 	(wire
 		(pts
@@ -1907,6 +2154,26 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 50.8) (xy 207.01 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7928f5ec-1262-44d9-9e4a-a4e67edf7fa9")
+	)
+	(wire
+		(pts
+			(xy 106.68 132.08) (xy 162.56 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79a94747-8aa3-40eb-89d8-afd3467db275")
+	)
+	(wire
+		(pts
 			(xy 162.56 83.82) (xy 172.72 83.82)
 		)
 		(stroke
@@ -1917,13 +2184,13 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 152.4) (xy 35.56 152.4)
+			(xy 66.04 121.92) (xy 78.74 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7ff50ccc-ffa3-4e1c-adde-1b628fd54435")
+		(uuid "7b972ae2-1b74-45a8-8b3b-2bf94ad30742")
 	)
 	(wire
 		(pts
@@ -1957,13 +2224,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 132.08) (xy 63.5 132.08)
+			(xy 40.64 149.86) (xy 40.64 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8a5d8919-5d4e-48db-9062-e707b44a3ef7")
+		(uuid "892b2022-c08f-4b72-b3f1-c11100745641")
 	)
 	(wire
 		(pts
@@ -1977,13 +2244,13 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 55.88) (xy 187.96 55.88)
+			(xy 48.26 129.54) (xy 48.26 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8c6db526-002f-4e41-bb3d-99c223bad861")
+		(uuid "8c9fa82e-3b7b-4d22-aa18-2364edb9e4ae")
 	)
 	(wire
 		(pts
@@ -1997,23 +2264,33 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 101.6) (xy 40.64 101.6)
+			(xy 81.28 132.08) (xy 93.98 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9267f9f1-8f90-4511-8eff-5b2d7c4b1b46")
+		(uuid "925a2d32-34e0-4d71-ad08-c4a1188c57e9")
 	)
 	(wire
 		(pts
-			(xy 35.56 132.08) (xy 45.72 132.08)
+			(xy 73.66 158.75) (xy 73.66 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "963a61ec-d650-4267-8a1c-0ef0caadcc87")
+		(uuid "925a361c-fca7-474c-866e-91b18da17ede")
+	)
+	(wire
+		(pts
+			(xy 40.64 132.08) (xy 55.88 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "942dbb9d-9ba5-4092-b4d0-663ccaa285e9")
 	)
 	(wire
 		(pts
@@ -2027,33 +2304,23 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 66.04) (xy 76.2 66.04)
+			(xy 78.74 158.75) (xy 116.84 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98ff850a-7761-47f1-8278-99d753793904")
+		(uuid "97575d98-3440-4266-90b6-a49a0caf66bc")
 	)
 	(wire
 		(pts
-			(xy 45.72 101.6) (xy 50.8 101.6)
+			(xy 38.1 124.46) (xy 38.1 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9c01ec34-d2e0-4950-81a2-b752bce20adf")
-	)
-	(wire
-		(pts
-			(xy 106.68 132.08) (xy 116.84 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cbf4b0a-1609-4e01-b5dd-5721768e0648")
+		(uuid "9ff2d653-89cf-4e1e-af89-c67e9b76f103")
 	)
 	(wire
 		(pts
@@ -2067,16 +2334,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 162.56) (xy 78.74 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0d4642b-3079-4ea3-9b63-e4a49440cfa0")
-	)
-	(wire
-		(pts
 			(xy 60.96 88.9) (xy 60.96 83.82)
 		)
 		(stroke
@@ -2084,6 +2341,16 @@
 			(type default)
 		)
 		(uuid "a2a54148-215c-4297-abdf-899b9507c61f")
+	)
+	(wire
+		(pts
+			(xy 93.98 116.84) (xy 93.98 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2f4e597-65e5-4d19-82df-c9906596df08")
 	)
 	(wire
 		(pts
@@ -2107,6 +2374,16 @@
 	)
 	(wire
 		(pts
+			(xy 24.13 104.14) (xy 30.48 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5b91fb6-c569-4324-9eeb-40d89ff639b6")
+	)
+	(wire
+		(pts
 			(xy 60.96 101.6) (xy 60.96 93.98)
 		)
 		(stroke
@@ -2117,6 +2394,46 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 124.46) (xy 162.56 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6d45e64-02bd-4055-9a8d-d5ccd9d7c3c2")
+	)
+	(wire
+		(pts
+			(xy 116.84 158.75) (xy 116.84 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a845d0ea-3977-46fe-89cd-a2c1aa82b06a")
+	)
+	(wire
+		(pts
+			(xy 24.13 109.22) (xy 33.02 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a91dcf9a-bf9a-49f2-b73f-fcc6d61d410c")
+	)
+	(wire
+		(pts
+			(xy 30.48 104.14) (xy 30.48 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad9c2e6e-652b-45b8-959e-691e101434f8")
+	)
+	(wire
+		(pts
 			(xy 132.08 104.14) (xy 137.16 104.14)
 		)
 		(stroke
@@ -2124,6 +2441,16 @@
 			(type default)
 		)
 		(uuid "ae67ee66-cea3-4f9b-b016-733c78e6972a")
+	)
+	(wire
+		(pts
+			(xy 218.44 124.46) (xy 218.44 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5218d2c-6105-4565-a462-f911f37ff333")
 	)
 	(wire
 		(pts
@@ -2157,16 +2484,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 50.8) (xy 254 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9b153cf-a022-4e92-bc09-811ee9f39b37")
-	)
-	(wire
-		(pts
 			(xy 86.36 66.04) (xy 86.36 68.58)
 		)
 		(stroke
@@ -2184,16 +2501,6 @@
 			(type default)
 		)
 		(uuid "bd321d43-32f3-4970-b5e9-0b4a90313213")
-	)
-	(wire
-		(pts
-			(xy 228.6 106.68) (xy 228.6 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf03ed8a-eff1-4705-ab4d-685b49818470")
 	)
 	(wire
 		(pts
@@ -2217,83 +2524,63 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 132.08) (xy 228.6 132.08)
+			(xy 25.4 124.46) (xy 38.1 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7f66829-f89d-48ae-b789-33a99d7a27bd")
+		(uuid "c2d6e41b-5601-42aa-9859-b942a0ac70b7")
 	)
 	(wire
 		(pts
-			(xy 162.56 132.08) (xy 172.72 132.08)
+			(xy 46.99 129.54) (xy 48.26 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca8e5435-0c3e-4e4b-bc92-9941796504d3")
+		(uuid "c5584466-2845-4b28-86c1-06e9c5258bf8")
 	)
 	(wire
 		(pts
-			(xy 35.56 144.78) (xy 35.56 152.4)
+			(xy 81.28 151.13) (xy 93.98 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "caf10f52-1965-41b9-ad7f-9facea78577f")
+		(uuid "c7d29241-f446-4868-a003-bdc549751f5e")
 	)
 	(wire
 		(pts
-			(xy 116.84 162.56) (xy 116.84 152.4)
+			(xy 50.8 121.92) (xy 60.96 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb22f337-4b21-4dd1-a739-24e91367a69d")
+		(uuid "cc52ff13-f0a0-429f-bd3f-3fae825e193a")
 	)
 	(wire
 		(pts
-			(xy 35.56 132.08) (xy 35.56 139.7)
+			(xy 172.72 106.68) (xy 172.72 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cc01b56b-ea96-4548-b03c-c248bcadd2c2")
+		(uuid "cf926ee3-6ef6-422a-a56d-770013ef8ae7")
 	)
 	(wire
 		(pts
-			(xy 73.66 152.4) (xy 78.74 152.4)
+			(xy 24.13 114.3) (xy 35.56 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ccfd0d29-c4f2-4a2e-95c3-616e3ae080e9")
-	)
-	(wire
-		(pts
-			(xy 116.84 132.08) (xy 162.56 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d017e3d0-b53d-4d3a-97af-39e6d9c2c544")
-	)
-	(wire
-		(pts
-			(xy 50.8 111.76) (xy 50.8 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbce60c0-534a-41a0-895e-1d842870d081")
+		(uuid "daba36c6-4ac0-4d9a-8130-b36077515827")
 	)
 	(wire
 		(pts
@@ -2327,13 +2614,13 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 132.08) (xy 106.68 132.08)
+			(xy 24.13 129.54) (xy 41.91 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df78c58a-04fc-4161-8329-6a54fb5459a5")
+		(uuid "df81aef0-46d1-4847-98d9-a89b2a152cfb")
 	)
 	(wire
 		(pts
@@ -2347,13 +2634,13 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 50.8) (xy 243.84 50.8)
+			(xy 73.66 158.75) (xy 78.74 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e0f609e6-367f-4e33-af4e-615e261919a5")
+		(uuid "e673045c-83e0-4ab7-9270-4b21ebfb6622")
 	)
 	(wire
 		(pts
@@ -2367,6 +2654,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 158.75) (xy 78.74 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9676126-03f3-4d19-ac3b-4389f26d609a")
+	)
+	(wire
+		(pts
 			(xy 157.48 101.6) (xy 162.56 101.6)
 		)
 		(stroke
@@ -2377,13 +2674,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 124.46) (xy 106.68 132.08)
+			(xy 33.02 60.96) (xy 132.08 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ede2c959-4459-459e-8595-6176bf8339ca")
+		(uuid "ecf2ba3e-31cf-4d6d-bc8a-7ed7b69b3f76")
 	)
 	(wire
 		(pts
@@ -2407,6 +2704,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 66.04) (xy 76.2 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efca27cc-26b3-43b9-bc19-69519256ecae")
+	)
+	(wire
+		(pts
 			(xy 218.44 83.82) (xy 228.6 83.82)
 		)
 		(stroke
@@ -2417,23 +2724,13 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 50.8) (xy 254 50.8)
+			(xy 24.13 99.06) (xy 27.94 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f4c17186-1c0e-41e8-97b1-74198ec2149a")
-	)
-	(wire
-		(pts
-			(xy 50.8 124.46) (xy 50.8 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f67b706f-26bb-4031-8df0-8c4ef470374f")
+		(uuid "f0d82626-db70-4673-a109-86647c9ea29e")
 	)
 	(wire
 		(pts
@@ -2444,16 +2741,6 @@
 			(type default)
 		)
 		(uuid "f7259055-acd3-4488-b3b7-fdd489be8b4a")
-	)
-	(wire
-		(pts
-			(xy 63.5 132.08) (xy 63.5 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa9289f9-4602-48da-8ede-ae70e950d5f5")
 	)
 	(wire
 		(pts
@@ -2475,9 +2762,29 @@
 		)
 		(uuid "ff0085aa-0f97-4a7d-9127-51c34658fb69")
 	)
+	(wire
+		(pts
+			(xy 93.98 132.08) (xy 106.68 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe1623f-0255-48dd-a7cd-79d9337a1371")
+	)
+	(label "GND"
+		(at 25.4 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "62b2c7bc-10f7-40d8-8526-98fb3687a8f3")
+	)
 	(hierarchical_label "CW2"
 		(shape output)
-		(at 25.4 66.04 180)
+		(at 24.13 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2488,7 +2795,7 @@
 	)
 	(hierarchical_label "OUT 2-45"
 		(shape output)
-		(at 25.4 60.96 180)
+		(at 24.13 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2499,7 +2806,7 @@
 	)
 	(hierarchical_label "CW1"
 		(shape output)
-		(at 25.4 50.8 180)
+		(at 24.13 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2510,7 +2817,7 @@
 	)
 	(hierarchical_label "+REG"
 		(shape input)
-		(at 25.4 152.4 180)
+		(at 24.13 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2521,7 +2828,7 @@
 	)
 	(hierarchical_label "IN-45"
 		(shape input)
-		(at 25.4 101.6 180)
+		(at 24.13 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2532,7 +2839,7 @@
 	)
 	(hierarchical_label "OUT 3-45"
 		(shape output)
-		(at 25.4 55.88 180)
+		(at 24.13 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2751,7 +3058,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 			(at 124.46 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2762,7 +3069,7 @@
 				)
 			)
 		)
-		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C). Datasheet is the Motorola MC1747C, stated pin-for-pin equivalent to the uA747C."
+		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C), Fairchild 14-pin DIP (747DC, outline 7A). Simulation uses the Motorola MC1747 macromodel."
 			(at 124.46 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2870,7 +3177,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 30.48 152.4 0)
+		(at 48.26 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2880,7 +3187,7 @@
 		(dnp no)
 		(uuid "12b4110e-c865-4258-b029-402e1c9ef78c")
 		(property "Reference" "#FLG04501"
-			(at 30.48 150.495 0)
+			(at 48.26 147.955 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +3198,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 30.48 148.59 0)
+			(at 48.26 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2902,7 +3209,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 152.4 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2913,7 +3220,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 152.4 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2924,7 +3231,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 30.48 152.4 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3130,7 +3437,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 35.56 142.24 0)
+		(at 58.42 132.08 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3140,29 +3447,27 @@
 		(dnp no)
 		(uuid "3681a4f1-bc23-4d63-aee9-7abd47bc946d")
 		(property "Reference" "R45-4"
-			(at 37.465 140.97 0)
+			(at 58.42 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "15k"
-			(at 37.465 143.51 0)
+			(at 58.42 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 142.24 0)
+			(at 58.42 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3173,7 +3478,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 142.24 0)
+			(at 58.42 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3184,7 +3489,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 35.56 142.24 0)
+			(at 58.42 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3195,7 +3500,7 @@
 			)
 		)
 		(property "Tolerance" "not +/-5% (marked * on manual drawing)"
-			(at 35.56 142.24 0)
+			(at 58.42 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3406,7 +3711,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 142.24 0)
+		(at 81.28 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3416,7 +3721,7 @@
 		(dnp no)
 		(uuid "437ca2e0-147d-44ea-810a-45770ec98762")
 		(property "Reference" "#PWR0213"
-			(at 63.5 146.05 0)
+			(at 81.28 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3427,7 +3732,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 146.05 0)
+			(at 81.28 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3438,7 +3743,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 142.24 0)
+			(at 81.28 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3449,7 +3754,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 142.24 0)
+			(at 81.28 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3460,7 +3765,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 142.24 0)
+			(at 81.28 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3524,7 +3829,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 			(at 180.34 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3535,7 +3840,7 @@
 				)
 			)
 		)
-		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C). Datasheet is the Motorola MC1747C, stated pin-for-pin equivalent to the uA747C."
+		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C), Fairchild 14-pin DIP (747DC, outline 7A). Simulation uses the Motorola MC1747 macromodel."
 			(at 180.34 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3643,7 +3948,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 50.8 121.92 0)
+		(at 63.5 121.92 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3653,29 +3958,27 @@
 		(dnp no)
 		(uuid "5258e2b5-0246-48fb-922d-a5828ee6028a")
 		(property "Reference" "R45-5"
-			(at 52.705 120.65 0)
+			(at 63.5 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "6.8k"
-			(at 52.705 123.19 0)
+			(at 63.5 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 121.92 0)
+			(at 63.5 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3686,7 +3989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 121.92 0)
+			(at 63.5 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3697,7 +4000,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 121.92 0)
+			(at 63.5 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3708,7 +4011,7 @@
 			)
 		)
 		(property "Tolerance" "+/-5%"
-			(at 50.8 121.92 0)
+			(at 63.5 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3855,7 +4158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 			(at 119.38 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -3866,7 +4169,7 @@
 				)
 			)
 		)
-		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C). Datasheet is the Motorola MC1747C, stated pin-for-pin equivalent to the uA747C."
+		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C), Fairchild 14-pin DIP (747DC, outline 7A). Simulation uses the Motorola MC1747 macromodel."
 			(at 119.38 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -4338,7 +4641,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254 58.42 0)
+		(at 207.01 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4348,7 +4651,7 @@
 		(dnp no)
 		(uuid "6578a17a-fafc-45cf-b98b-9585419d36ec")
 		(property "Reference" "#PWR0211"
-			(at 254 62.23 0)
+			(at 207.01 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4359,7 +4662,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 254 62.23 0)
+			(at 207.01 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4370,7 +4673,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 58.42 0)
+			(at 207.01 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4381,7 +4684,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 58.42 0)
+			(at 207.01 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4392,7 +4695,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 254 58.42 0)
+			(at 207.01 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4690,7 +4993,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 45.72 139.7 0)
+		(at 81.28 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4700,7 +5003,7 @@
 		(dnp no)
 		(uuid "7872b1f6-1dc6-4133-bbbb-0eb610fe1f60")
 		(property "Reference" "R45-6"
-			(at 47.625 138.43 0)
+			(at 83.185 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4711,7 +5014,7 @@
 			)
 		)
 		(property "Value" "15k"
-			(at 47.625 140.97 0)
+			(at 83.185 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4722,7 +5025,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 139.7 0)
+			(at 81.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4733,7 +5036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 139.7 0)
+			(at 81.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4744,7 +5047,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 139.7 0)
+			(at 81.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4755,7 +5058,7 @@
 			)
 		)
 		(property "Tolerance" "not +/-5% (marked * on manual drawing)"
-			(at 45.72 139.7 0)
+			(at 81.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5056,7 +5359,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 43.18 101.6 90)
+		(at 48.26 114.3 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5066,27 +5369,29 @@
 		(dnp no)
 		(uuid "88daa64e-4202-438d-957d-62c7beaa6eec")
 		(property "Reference" "R45-1"
-			(at 43.18 99.06 90)
+			(at 46.355 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "220k"
-			(at 43.18 104.14 90)
+			(at 46.355 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 101.6 90)
+			(at 48.26 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,7 +5402,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 101.6 90)
+			(at 48.26 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5108,7 +5413,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 43.18 101.6 90)
+			(at 48.26 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5119,7 +5424,7 @@
 			)
 		)
 		(property "Tolerance" "+/-5%"
-			(at 43.18 101.6 90)
+			(at 48.26 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5448,7 +5753,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 			(at 68.58 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5459,7 +5764,7 @@
 				)
 			)
 		)
-		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C). Datasheet is the Motorola MC1747C, stated pin-for-pin equivalent to the uA747C."
+		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C), Fairchild 14-pin DIP (747DC, outline 7A). Simulation uses the Motorola MC1747 macromodel."
 			(at 68.58 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5609,7 +5914,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 			(at 76.2 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5620,7 +5925,7 @@
 				)
 			)
 		)
-		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C). Datasheet is the Motorola MC1747C, stated pin-for-pin equivalent to the uA747C."
+		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C), Fairchild 14-pin DIP (747DC, outline 7A). Simulation uses the Motorola MC1747 macromodel."
 			(at 76.2 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -6381,7 +6686,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 63.5 139.7 0)
+		(at 93.98 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6391,7 +6696,7 @@
 		(dnp no)
 		(uuid "f077f3c6-10b4-49d1-8c6d-97c9b29eebe6")
 		(property "Reference" "C45-7"
-			(at 65.405 138.43 0)
+			(at 95.885 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6402,7 +6707,7 @@
 			)
 		)
 		(property "Value" "32u 10V"
-			(at 65.405 140.97 0)
+			(at 95.885 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6413,7 +6718,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 139.7 0)
+			(at 93.98 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6424,7 +6729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 139.7 0)
+			(at 93.98 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6435,7 +6740,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 139.7 0)
+			(at 93.98 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6446,7 +6751,7 @@
 			)
 		)
 		(property "Tolerance" "not +/-5% (marked * on manual drawing)"
-			(at 63.5 139.7 0)
+			(at 93.98 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6457,7 +6762,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 63.5 139.7 0)
+			(at 93.98 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6468,7 +6773,7 @@
 			)
 		)
 		(property "Sim.Params" "c=32u"
-			(at 63.5 139.7 0)
+			(at 93.98 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6535,7 +6840,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/MC1747_MC1747C_Motorola_1976.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_uA747C_LinearIntegratedCircuitsDataCatalog_1973.pdf"
 			(at 236.22 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6546,7 +6851,7 @@
 				)
 			)
 		)
-		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C). Datasheet is the Motorola MC1747C, stated pin-for-pin equivalent to the uA747C."
+		(property "Description" "uA747C dual op-amp (manual: IC1, IC2 uA747/C), Fairchild 14-pin DIP (747DC, outline 7A). Simulation uses the Motorola MC1747 macromodel."
 			(at 236.22 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6654,7 +6959,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 142.24 0)
+		(at 38.1 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6664,7 +6969,7 @@
 		(dnp no)
 		(uuid "f3ade918-a8f2-4dbc-9d5a-c937a4f94a0b")
 		(property "Reference" "#PWR0212"
-			(at 45.72 146.05 0)
+			(at 38.1 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6675,7 +6980,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 146.05 0)
+			(at 38.1 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6686,7 +6991,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 142.24 0)
+			(at 38.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6697,7 +7002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 142.24 0)
+			(at 38.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6708,7 +7013,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 142.24 0)
+			(at 38.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6824,7 +7129,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 33.02 101.6 90)
+		(at 44.45 129.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6834,7 +7139,7 @@
 		(dnp no)
 		(uuid "fd094efd-5d48-4490-baa7-b1db8f3f70ad")
 		(property "Reference" "C45-1"
-			(at 33.02 99.06 90)
+			(at 44.45 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6844,7 +7149,7 @@
 			)
 		)
 		(property "Value" ".01u"
-			(at 33.02 104.14 90)
+			(at 44.45 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6854,7 +7159,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 101.6 90)
+			(at 44.45 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6865,7 +7170,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 101.6 90)
+			(at 44.45 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6876,7 +7181,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 33.02 101.6 90)
+			(at 44.45 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6887,7 +7192,7 @@
 			)
 		)
 		(property "Tolerance" "not +/-5% (marked * on manual drawing)"
-			(at 33.02 101.6 90)
+			(at 44.45 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6914,7 +7219,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 254 55.88 0)
+		(at 207.01 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6924,7 +7229,7 @@
 		(dnp no)
 		(uuid "feb538e5-3859-4769-8517-b837eda10a53")
 		(property "Reference" "R45-20"
-			(at 255.905 54.61 0)
+			(at 208.915 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6935,7 +7240,7 @@
 			)
 		)
 		(property "Value" "470k"
-			(at 255.905 57.15 0)
+			(at 208.915 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6946,7 +7251,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 55.88 0)
+			(at 207.01 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6957,7 +7262,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 55.88 0)
+			(at 207.01 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6968,7 +7273,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 254 55.88 0)
+			(at 207.01 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6979,7 +7284,7 @@
 			)
 		)
 		(property "Tolerance" "+/-5%"
-			(at 254 55.88 0)
+			(at 207.01 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
