@@ -20,7 +20,7 @@ from ngspice_raw import parse_ascii_raw
 
 
 ROOT = Path(__file__).resolve().parents[2]
-SCHEMATIC = ROOT / "80276_Final_Amp.kicad_sch"
+SCHEMATIC = ROOT / "80276_final_amp.kicad_sch"
 STUDY = ROOT / "spice/studies/80276/operation"
 WORK = ROOT / "spice/generated/80276-operation"
 KICAD = os.environ.get("KICAD_CLI") or shutil.which("kicad-cli") or r"C:\Program Files\KiCad\10.0\bin\kicad-cli.exe"

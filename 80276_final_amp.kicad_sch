@@ -3294,9 +3294,9 @@
 		)
 		(uuid "b2d70c91-ca29-47f5-a676-cbe4aa09a360")
 	)
-	(text "C76-13 and C76-14 are mounted outside the amplifier enclosure."
+	(text "* THESE COMP.\nMOUNTED ON\nOUTSIDE OF BOX"
 		(exclude_from_sim no)
-		(at 33.02 186.69 0)
+		(at 172.72 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3305,9 +3305,19 @@
 		)
 		(uuid "4a3d9bc1-935b-4cc0-8773-b152efce3ad5")
 	)
-	(text "DRIVER BIAS SET"
+	(text "*"
 		(exclude_from_sim no)
-		(at 77.47 127 0)
+		(at 140.97 161.54 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+			)
+		)
+		(uuid "5503258e-355d-4205-960d-1dde8e71a696")
+	)
+	(text "DRIVER BIAS\nSET."
+		(exclude_from_sim no)
+		(at 81.28 135.89 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3315,6 +3325,16 @@
 			(justify left)
 		)
 		(uuid "7c4819e6-f5a3-46cc-8cb5-48de2ec5d616")
+	)
+	(text "*"
+		(exclude_from_sim no)
+		(at 177.8 161.54 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+			)
+		)
+		(uuid "8fa033e7-ceec-4d6f-b1db-94662a54a83b")
 	)
 	(text "Factory schematic • Model 540 Owner Manual, PDF page 45 / printed page 3-29"
 		(exclude_from_sim no)
@@ -3338,9 +3358,9 @@
 		)
 		(uuid "c7055ae1-bb0a-481e-b8c1-6576900fe977")
 	)
-	(text "80276 FINAL AMPLIFIER"
+	(text "FINAL AMP\n80276"
 		(exclude_from_sim no)
-		(at 33.02 17.78 0)
+		(at 222.25 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3420,6 +3440,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7d9864c6-458b-4d1b-9118-ff612c7c7a49")
+	)
+	(junction
+		(at 125.73 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8209bb0a-1943-4955-82fc-4a7655db3b1c")
 	)
 	(junction
 		(at 95.25 33.02)
@@ -3706,6 +3732,16 @@
 			(type default)
 		)
 		(uuid "16f1546f-2903-4b6e-a4bc-29e3a813abeb")
+	)
+	(wire
+		(pts
+			(xy 125.73 152.4) (xy 125.73 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17e29414-bce3-4f5d-b121-6a16ad77f452")
 	)
 	(wire
 		(pts
@@ -4319,6 +4355,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 152.4) (xy 121.92 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c5a1d2-3a0c-464c-ae06-3699d3cedbcb")
+	)
+	(wire
+		(pts
 			(xy 241.3 54.61) (xy 250.19 54.61)
 		)
 		(stroke
@@ -4409,7 +4455,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 151.13) (xy 125.73 157.48)
+			(xy 125.73 151.13) (xy 125.73 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5051,9 +5097,9 @@
 		)
 		(uuid "80031437-7dca-4451-844d-fc7de87ede8e")
 	)
-	(hierarchical_label "DIODE"
+	(hierarchical_label "BIAS DIODE"
 		(shape input)
-		(at 125.73 157.48 180)
+		(at 121.92 152.4 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7342,7 +7388,7 @@
 		(dnp no)
 		(uuid "72505bde-0612-4e42-aa8e-b4b304f2941e")
 		(property "Reference" "C76-13"
-			(at 140.97 159.88 90)
+			(at 140.97 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7352,7 +7398,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 140.97 161.73 90)
+			(at 140.97 155.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7826,7 +7872,7 @@
 		(dnp no)
 		(uuid "8f16393d-6eac-4cf1-92f2-fb435d4b406e")
 		(property "Reference" "C76-14"
-			(at 177.8 159.88 90)
+			(at 177.8 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7836,7 +7882,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 177.8 161.73 90)
+			(at 177.8 155.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

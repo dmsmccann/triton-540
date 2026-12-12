@@ -89,7 +89,8 @@ BAND_STATES = (
     SimpleNamespace(key="7p0", label="7 MHz", s4_pos=2, l_rack="3.43u", trimmer="C17=68p"),
     SimpleNamespace(key="14p2", label="14 MHz", s4_pos=3, l_rack="2.84u", trimmer="C16=47.2p"),
     SimpleNamespace(key="21p2", label="21 MHz", s4_pos=4, l_rack="2.06u", trimmer="C15=16.94p"),
-    SimpleNamespace(key="29p0", label="28 MHz", s4_pos=5, l_rack="1.4253u", trimmer="C13=5.787p"),
+    # With fixed C13 = 27 pF, this C14 setting preserves the earlier series capacitance.
+    SimpleNamespace(key="29p0", label="28 MHz", s4_pos=5, l_rack="1.4253u", trimmer="C14=5.914p"),
 )
 
 

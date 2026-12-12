@@ -1,5 +1,10 @@
 # 80166 manual-alignment study
 
+The retained 29 MHz files use the earlier model's adjustable C13 and fixed
+30 pF C14. The factory chassis drawing and corrected schematic use fixed
+27 pF C13 in series with adjustable C14. The file names, figures, and manifest
+record the settings actually used in the retained runs.
+
 This directory contains the curated evidence used by the AC-alignment section
 of the project-level [`80166.md`](../../../../80166.md).
 

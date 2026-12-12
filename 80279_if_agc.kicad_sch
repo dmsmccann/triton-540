@@ -3048,6 +3048,16 @@
 		)
 		(uuid "6dc9e834-f405-487e-9a05-f77404127ac2")
 	)
+	(text "S-MTR SET"
+		(exclude_from_sim no)
+		(at 67.056 145.542 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70b06ab6-3bc4-4357-9464-9c82a56fe51c")
+	)
 	(text "T79-2"
 		(exclude_from_sim no)
 		(at 194.564 79.502 0)
@@ -6607,7 +6617,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small_US")
-		(at 280.67 185.42 90)
+		(at 280.67 185.42 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6618,7 +6628,7 @@
 		(fields_autoplaced yes)
 		(uuid "03ceb243-dac4-4c53-9b02-457480b00c7c")
 		(property "Reference" "C79-27"
-			(at 280.2382 179.07 90)
+			(at 281.1018 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6628,7 +6638,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 280.2382 181.61 90)
+			(at 281.1018 181.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6729,7 +6739,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MPS6514_DeviceData_undated.pdf"
 			(at 148.59 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -8787,7 +8797,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
 			(at 168.91 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -8995,7 +9005,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MPS6514_DeviceData_undated.pdf"
 			(at 109.22 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9202,7 +9212,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MPS3693_DiscreteSemiconductorData_1974.pdf"
 			(at 91.44 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9894,7 +9904,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
 			(at 95.25 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -10584,7 +10594,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/HP_5082-3379_DiodeAndTransistorDesignersCatalog_1984.pdf"
 			(at 180.34 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13461,7 +13471,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MPS6514_DeviceData_undated.pdf"
 			(at 86.36 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -14131,7 +14141,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/HP_5082-3379_DiodeAndTransistorDesignersCatalog_1984.pdf"
 			(at 133.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14544,7 +14554,7 @@
 		(dnp no)
 		(uuid "c4e92575-6519-4606-a5d4-63029fd309bc")
 		(property "Reference" "R79-20"
-			(at 78.232 141.478 90)
+			(at 73.406 141.224 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14554,7 +14564,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 69.088 141.478 90)
+			(at 67.31 140.208 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14783,7 +14793,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
 			(at 63.5 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -15725,7 +15735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MPS3693_DiscreteSemiconductorData_1974.pdf"
 			(at 163.83 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16098,7 +16108,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
 			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16838,7 +16848,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ".01u"
+		(property "Value" ".1u"
 			(at 171.45 152.5269 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17020,7 +17030,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/HP_5082-3379_DiodeAndTransistorDesignersCatalog_1984.pdf"
 			(at 68.58 114.3 0)
 			(hide yes)
 			(show_name no)

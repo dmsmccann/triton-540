@@ -51,8 +51,7 @@ symbol pin numbers; the symbol graphics deliberately follow Ten-Tec's compact
 
 ## RCA 40823
 
-- Used by: `80166` receiver RF amplifier (Q1) and `80279` 9 MHz IF
-  amplifier stages
+- Used by: `80166` receiver RF amplifier (Q1) and `80279` product detector (Q79-3)
 - File: `RCA_40823_SC-15_1971.pdf`
 - Manufacturer: RCA Corporation, Solid-State Division
 - Document: *RCA Transistor, Thyristor & Diode Manual*, Technical Series SC-15
@@ -86,6 +85,30 @@ symbol pin numbers; the symbol graphics deliberately follow Ten-Tec's compact
 - Archived file SHA-256:
   `D2F00DBC59EEE32FA07F4A339DD53DEB0EA124C4779C71F2E761D8EE11318594`
 
+## 80279 IF-AGC
+
+### MPS3693 (Q79-1, Q79-2)
+
+- File: [Motorola_MPS3693_DiscreteSemiconductorData_1974.pdf](Motorola_MPS3693_DiscreteSemiconductorData_1974.pdf)
+- Manufacturer: Motorola
+- Document: *MPS3693 / MPS3694 NPN Silicon Annular Transistors*
+- Original publication: *Discrete Products, Series A, Volume 3, Data Sheets for Motorola Non-Registered Type Numbers* (1974)
+- Extracted pages: Source PDF pp. 911–912, printed pp. 894–895. Includes TO-92 case 29-02, style 1 (1 = emitter, 2 = base, 3 = collector).
+- Used by: assembly 80279, Q79-1 and Q79-2
+- Archive source: <https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1974_Motorola_Discrete_Semiconductor_Series_A_Vol3_Non-Registered_Type_Numbers.pdf>
+- Archived file SHA-256: 70D8F9F96AD090D12AA733E10D7D4B804EC2A7404227CB28DF05D9A9B527372A
+
+### HP 5082-3379 (D79-1 through D79-3)
+
+- File: [HP_5082-3379_DiodeAndTransistorDesignersCatalog_1984.pdf](HP_5082-3379_DiodeAndTransistorDesignersCatalog_1984.pdf)
+- Manufacturer: Hewlett-Packard
+- Document: *PIN Diodes for RF Switching and Attenuating*
+- Original publication: *Microwave Semiconductor Diode and Transistor Designers Catalog*, 1984–85 edition
+- Extracted pages: Source PDF pp. 244–247, printed pp. 229–232. Includes HP Outline 15 glass axial package, the 5082-3379 electrical specifications, and typical curves.
+- Used by: assembly 80279, D79-1 through D79-3
+- Archive source: <https://bitsavers.trailing-edge.com/components/hp/1984_Transistor_and_Diode_Designers_Handbook.pdf>
+- Archived file SHA-256: 412FD082C5925D2D25D45A68DE90B5D4BF5F9E629F6F0043598B22AAABBEE222
+
 ## 80274 audio power amplifier
 
 These archives support the parts shown on manual PDF page 35 / printed page 3-19.
@@ -111,7 +134,8 @@ lot or package revision fitted to this radio. No substitute parts are assigned.
 - Document: *MPS6512 through MPS6519 Amplifier Transistor*
 - Original publication: Undated device page; package supplement from 1991 DL126 Rev. 3
 - Extracted pages: Device printed page 2-204; appended package/style page 8-2 (PDF page 837) from 1991 DL126 Rev. 3. Style 1 is 1=E, 2=B, 3=C; the later case 29-04 outline is supplementary, while the device page specifies case 29-02
-- Used by: assembly 80274, Q74-3; assembly 80282, Q1 through Q3;
+- Used by: assembly 80274, Q74-3; assembly 80279, Q79-4 through Q79-6;
+  assembly 80282, Q1 through Q3;
   Model 249 noise blanker, Q49-1 through Q49-5; assembly 80280,
   Q80-1, Q80-2, Q80-5, Q80-8, and Q80-9; assembly 80285, Q85-1 and Q85-2;
   assembly 80281, Q81-2 through Q81-4; assembly 80284, Q84-1 through Q84-3
@@ -149,7 +173,8 @@ lot or package revision fitted to this radio. No substitute parts are assigned.
 - Document: *1N4154 High Conductance Fast Diode, Discrete Power and Signal Technologies*
 - Original publication: Revision A, September 21, 1998 (copyright 1997)
 - Extracted pages: Source PDF page 1, including DO-35 dimensions and cathode band; trademark page omitted
-- Used by: assembly 80274, D74-1; assembly 80280, D80-1 and D80-2;
+- Used by: assembly 80274, D74-1; assembly 80279, D79-4 through D79-7;
+  assembly 80280, D80-1 and D80-2;
   assembly 80281, D81-1 through D81-3; assembly 80284, D84-1 through D84-5
 - Archive source: <https://www.sm0vpo.com/_pdf/1N/1N4154.pdf>
 - Archived file SHA-256: 0F6607CE3231C1A442E40ED800AEFC8D2FCE1A501A83BF57C706B4C019EE583B
@@ -280,14 +305,14 @@ document the parts, but not the production lots installed by Ten-Tec.
 - Archive source: <https://radio-hobby.org/uploads/datasheet/38/pt97/pt9784.pdf>
 - Archived file SHA-256: FEE001358B395845E291D79D9D0607C22965EDFE42F83F194827DF27DA1275E7
 
-### 1N748
+### 1N748 and 1N756A
 
 - File: [Motorola_1N748_SemiconductorDataLibrary_1972.pdf](Motorola_1N748_SemiconductorDataLibrary_1972.pdf)
 - Manufacturer: Motorola Semiconductor Products
-- Document: *1N746 through 1N759 and 1N4370 through 1N4372 Zener Diodes*
+- Document: *1N746 through 1N759, 1N4370 through 1N4372, and their A-suffix Zener diodes*
 - Original publication: *The Semiconductor Data Library*, first edition, Volume 1 (1972)
-- Extracted pages: PDF 26–27, printed 1-9–1-10, including Case 51 (DO-7), cathode marking, and the 1N748 ratings
-- Used by: assembly 80284, D84-6
+- Extracted pages: PDF 26–27, printed 1-9–1-10, including Case 51 (DO-7), cathode marking, the 1N748 and 1N756 ratings, and the A-suffix ±5% tolerance
+- Used by: assembly 80284, D84-6 (1N748), and the main chassis DEFEAT branch between assemblies 80166, 80308, and 80279, D2 (1N756A)
 - Archive source: <https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1972_Motorola_Semiconductor_Library_First_Edition_Vol1.pdf>
 - Archived file SHA-256: 7E3C3800F7B6A7CC35C2BF8B961847A34A1335B1AB9F22A78AA4A567C6D7993B
 

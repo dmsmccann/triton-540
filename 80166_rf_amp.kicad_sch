@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "RF_Amp_80166")
-		(date "2026-07-26")
+		(date "1976-06-17")
 		(rev "0.2")
 		(company "Andy McCann KA3KAF & Doug McCann KA3KAG")
 		(comment 3 "Independent KiCad reconstruction for amateur-radio education and restoration")
@@ -1816,6 +1816,30 @@
 		)
 	)
 	(rectangle
+		(start 184.785 75.565)
+		(end 191.135 84.455)
+		(stroke
+			(width 0.127)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "32e84ac6-7023-49ec-b41d-f0d96a00042b")
+	)
+	(rectangle
+		(start 94.615 93.345)
+		(end 101.6 101.6)
+		(stroke
+			(width 0.127)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "93f14b0c-0454-4e3b-8df3-10ab7549f0bc")
+	)
+	(rectangle
 		(start 16.51 153.67)
 		(end 128.27 195.58)
 		(stroke
@@ -1839,9 +1863,19 @@
 		)
 		(uuid "29e52c75-dd1a-4672-9ef7-5e6cf240674c")
 	)
-	(text "Gimmick"
+	(text "G2"
+		(exclude_from_sim yes)
+		(at 152.4 98.425 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "4d5320c1-a589-40ef-b280-64edb09b1170")
+	)
+	(text "GIMMICK"
 		(exclude_from_sim no)
-		(at 177.038 79.248 0)
+		(at 178.435 84.455 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1860,6 +1894,37 @@
 		)
 		(uuid "6d72dd45-7df6-4740-a800-a88a5b9ab269")
 	)
+	(text "D"
+		(exclude_from_sim yes)
+		(at 160.02 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "7ecd1d2a-5be9-4967-b29d-431c9e48e10c")
+	)
+	(text "G1"
+		(exclude_from_sim yes)
+		(at 152.4 90.17 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "90856c07-cf70-42c8-a57d-e7796077cf78")
+	)
+	(text "5-60 pF"
+		(exclude_from_sim yes)
+		(at 110.49 121.7929 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cbf0fa6d-2bdf-413b-aefd-0c27f53474f9")
+	)
 	(text ".option rshunt=1e12"
 		(exclude_from_sim no)
 		(at 20.574 175.006 0)
@@ -1871,12 +1936,42 @@
 		)
 		(uuid "d6693856-ddbd-4196-a0e8-a32914e38373")
 	)
-	(text "Estimate for L1, L2 T1\ndetermined by AI"
-		(exclude_from_sim no)
-		(at 80.264 92.456 0)
+	(text "Simulation only"
+		(exclude_from_sim yes)
+		(at 156.21 64.77 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "d6ef36eb-7250-45f7-bb50-1ab8f1c843cc")
+	)
+	(text "R.F. AMP 80166    6-17-76"
+		(exclude_from_sim yes)
+		(at 165.1 136.525 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+		)
+		(uuid "d733dd1c-ae3c-4cad-b25a-edc93531edcf")
+	)
+	(text "S"
+		(exclude_from_sim yes)
+		(at 164.465 100.33 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "f0ed6ccf-ebaf-4f84-8cb7-c8f4ff042acb")
+	)
+	(text "Model settings\nC7 = 20 pF.\nGimmick = 1 pF (estimated).\nR66-9 = 1 Gohm CAL return.\nL1, L2 and T1 are estimated."
+		(exclude_from_sim yes)
+		(at 20.574 183.515 0)
+		(effects
+			(font
+				(size 1.016 1.016)
 			)
 			(justify left)
 		)
@@ -2100,6 +2195,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 91.44) (xy 154.94 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "362e42ad-e5a9-4577-9738-fbbeed2f7aa5")
+	)
+	(wire
+		(pts
 			(xy 162.56 99.06) (xy 162.56 110.49)
 		)
 		(stroke
@@ -2150,7 +2255,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 91.44) (xy 143.51 91.44)
+			(xy 151.13 88.9) (xy 143.51 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2160,7 +2265,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 72.39) (xy 143.51 91.44)
+			(xy 143.51 72.39) (xy 143.51 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2207,6 +2312,16 @@
 			(type default)
 		)
 		(uuid "6718bbf0-8a66-4773-98f2-068b9221b396")
+	)
+	(wire
+		(pts
+			(xy 151.13 96.52) (xy 154.94 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "704000bc-2e38-4d30-91ba-263405516ea3")
 	)
 	(wire
 		(pts
@@ -2370,6 +2485,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 96.52) (xy 148.59 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a900155a-1395-45b7-9ebb-969998cbc338")
+	)
+	(wire
+		(pts
 			(xy 120.65 96.52) (xy 128.27 96.52)
 		)
 		(stroke
@@ -2510,6 +2635,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 88.9) (xy 151.13 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5109d0d-ac18-4b6c-a418-22010884e205")
+	)
+	(wire
+		(pts
 			(xy 162.56 81.28) (xy 171.45 81.28)
 		)
 		(stroke
@@ -2590,7 +2725,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 96.52) (xy 154.94 96.52)
+			(xy 146.05 96.52) (xy 148.59 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2599,7 +2734,7 @@
 		(uuid "fe199a3a-1bdc-4585-9201-b7b9f0edff4b")
 	)
 	(label "Q1_GATE1"
-		(at 146.05 96.52 0)
+		(at 128.27 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3416,6 +3551,7 @@
 		)
 		(property "Value" "1p"
 			(at 173.99 77.3429 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4501,6 +4637,7 @@
 		)
 		(property "Value" "Variable"
 			(at 194.31 76.3268 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4643,6 +4780,7 @@
 		)
 		(property "Value" "20p"
 			(at 110.49 121.7929 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5127,7 +5265,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=1 2=4 3=2 4=3"
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4"
 			(at 160.02 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5183,6 +5321,7 @@
 		)
 		(property "Value" "Variable"
 			(at 104.14 94.1068 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
