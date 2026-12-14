@@ -10577,7 +10577,7 @@
 		(fields_autoplaced yes)
 		(uuid "ecf9117c-5782-4fe7-96ad-79940eb1ca74")
 		(property "Reference" "C49-1"
-			(at 78.105 76.2062 0)
+			(at 77.47 76.2062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10587,8 +10587,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1000p"
-			(at 78.105 78.7462 0)
+		(property "Value" "100p"
+			(at 77.47 78.7462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

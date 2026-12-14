@@ -15,10 +15,10 @@ settings. Generated decks, raw data and logs go under
 
 ## Source and circuit differences
 
-KiCad 10 exported the current saved root sheet. The export contained
+The original study started from a KiCad 10 export of the then-current root sheet. The export contained
 annotation diagnostics, invalid model-library paths and incomplete wiring.
-The root ERC report lists 293 violations across the project, including
-13 entries within the 80280 sheet. It flags Q80-6, Q80-9, C80-3, C80-5
+That ERC report listed 293 violations across the project, including
+13 entries within the 80280 sheet. It flagged Q80-6, Q80-9, C80-3, C80-5
 and several IC-1 pins. The report is in the generated run directory.
 The study uses a standalone transcription of the Ten-Tec circuit in
 [control-board.cir](fixtures/control-board.cir). The following comparisons
@@ -30,7 +30,7 @@ use manual PDF page 52 / printed 3-36.
 | Q80-6 | Base shares Q80-5 collector with Q80-7. The saved Q80-6 base was floating. |
 | Q80-9 | Emitter grounded and base driven by R80-11/R80-12/R80-19. The saved emitter was floating. |
 | C80-2 | Manual drawing shows 0.1 µF. The saved 0.01 µF is run separately. |
-| R80-16 and IC-1 | Included with explicit pin connections. The export emitted placeholder instances. |
+| R80-16 and IC-1 | Included with explicit pin connections. The original export emitted placeholder instances. The placed symbols now have models. The schematic parameter R80_16_POS runs from 0 at the low end to 1 at the high end. |
 | D80-1/D80-2 and Q80-3/Q80-6 | Use project model libraries directly. The export decoded control characters in the saved model paths. |
 | C80-3 and C80-5 | Connected from compensation to feedback and +12 to ground, respectively. Both were floating in the export. |
 
@@ -61,7 +61,7 @@ use manual PDF page 52 / printed 3-36.
   a switch equivalent reproduce the manual's T-linked OT ON-OFF behavior.
   The 80281 lamp drive and VFO varactor are omitted.
 - The DC, keying, and OFFSET studies use an ideal 8 V source. The
-  [functional MC1723CL circuit](fixtures/mc1723cl-envelope.cir) reproduces
+  [functional MC1723CL model](../../../models/MC1723CL_envelope.sub) reproduces
   the reference, error amplifier, pass stage, current sensing, and
   external feedback. Motorola gives a nominal reference of 7.15 V, a
   3 V minimum specified input-to-output differential, and roughly

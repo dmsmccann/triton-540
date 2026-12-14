@@ -37,7 +37,8 @@ def write_csv(name, header, rows):
 def run(name, analysis, nodes, *, key="0", enabled=1, knob=0.5, trim=0.5,
         scale=1, cap="0.1u", relay_cap="32u", regulator=False, load="0.03", supply="13.8"):
     base = (STUDY / "fixtures/control-board.cir").read_text()
-    regulation = ((STUDY / "fixtures/mc1723cl-envelope.cir").read_text()
+    regulation = ((ROOT / "spice/models/MC1723CL_envelope.sub").read_text().rstrip() + "\n"
+                   + (STUDY / "fixtures/mc1723cl-envelope.cir").read_text()
                   if regulator else "Videal reg 0 8\nVref ref 0 7.15\n"
                   "Rpark1 pass 0 1Meg\nRpark2 comp 0 1Meg\n")
     models = "\n".join(f'.include "{(ROOT / "spice/models" / model).as_posix()}"'
