@@ -22153,7 +22153,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470u"
+		(property "Value" "470p"
 			(at 425.45 142.3669 0)
 			(show_name no)
 			(do_not_autoplace no)
