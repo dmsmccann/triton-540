@@ -6,6 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "80285 Low Level Driver")
+		(date "1976-01-21")
 		(company "Andy McCann KA3KAF & Doug McCann KA3KAG")
 		(comment 3 "Independent KiCad reconstruction for amateur-radio education and restoration")
 		(comment 4 "Original Design: Ten-Tec")
@@ -1954,9 +1955,202 @@
 			(embedded_fonts no)
 		)
 	)
+	(polyline
+		(pts
+			(xy 30.48 51.07) (xy 30.48 20.32) (xy 269.24 20.32) (xy 269.24 51.07)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dd16a772-e344-4416-a3f2-cdb0993960ae")
+	)
+	(polyline
+		(pts
+			(xy 30.48 120.38) (xy 30.48 165.1) (xy 269.24 165.1) (xy 269.24 124.19)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b0d70f5f-5981-42be-9a3e-4e23d2ae13f8")
+	)
+	(polyline
+		(pts
+			(xy 30.48 53.07) (xy 30.48 59.96)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c3a6f76b-3026-49cd-a885-d9b32eac8fe1")
+	)
+	(polyline
+		(pts
+			(xy 30.48 61.96) (xy 30.48 70.12)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "77ebcaf2-8c07-45d2-8e2b-822b7e094958")
+	)
+	(polyline
+		(pts
+			(xy 30.48 72.12) (xy 30.48 82.82)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b444480d-326b-4d61-bb14-2db589a411ae")
+	)
+	(polyline
+		(pts
+			(xy 30.48 84.82) (xy 30.48 94.25)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c9bc2a10-3935-469f-9cf3-9d4de2cdbb7a")
+	)
+	(polyline
+		(pts
+			(xy 30.48 96.25) (xy 30.48 106.95)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f8d008cd-252f-4cf7-875f-c8fd8276ea84")
+	)
+	(polyline
+		(pts
+			(xy 30.48 108.95) (xy 30.48 118.38)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7f788e97-a90f-4773-9e7f-6928a3136898")
+	)
+	(polyline
+		(pts
+			(xy 269.24 53.07) (xy 269.24 61.23)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ca5adf46-dc4c-40aa-8f7e-516b57435ac4")
+	)
+	(polyline
+		(pts
+			(xy 269.24 63.23) (xy 269.24 72.66)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7d1c0ad9-d094-4034-bdf5-7c83c782e538")
+	)
+	(polyline
+		(pts
+			(xy 269.24 74.66) (xy 269.24 85.36)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "909cfd82-c994-4d7c-848e-8dc6f51227d5")
+	)
+	(polyline
+		(pts
+			(xy 269.24 87.36) (xy 269.24 96.79)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "26996237-0f27-4ad7-9a9d-71c9385eb2af")
+	)
+	(polyline
+		(pts
+			(xy 269.24 98.79) (xy 269.24 109.49)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2cdc107b-495f-46ef-922a-c726813aa274")
+	)
+	(polyline
+		(pts
+			(xy 269.24 111.49) (xy 269.24 122.19)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "de9b140e-b82c-43c2-9436-ddc92d3953ff")
+	)
+	(text "PINS VIEWED FROM TOP OF BOARD"
+		(exclude_from_sim no)
+		(at 53.34 168.91 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "de96218b-801e-4974-84ea-7f7ca2c07488")
+	)
 	(text "Source: Ten-Tec Model 540 manual, PDF pp. 42–43 / printed pp. 3-26–3-27.\nThe chassis drawing (PDF p. 21 / printed p. 3-4) labels the driver 80286.\nL85-1, L85-2 and T85-1: inductance, tap ratio and turns ratio undocumented.\nQ85-5: PT3647 retained. Package pin numbering and manufacturer datasheet unverified.\nSPICE uses estimated windings and a Q85-5 bias approximation."
 		(exclude_from_sim no)
-		(at 30.48 167.64 0)
+		(at 30.48 177.80 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -2703,16 +2897,6 @@
 			(type default)
 		)
 		(uuid "735d7bcc-4e9e-42ca-8dde-f033fdd87702")
-	)
-	(wire
-		(pts
-			(xy 237.49 161.29) (xy 237.49 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75b67b9d-c4d0-4350-940f-7344a034981a")
 	)
 	(wire
 		(pts
@@ -5473,7 +5657,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 237.49 162.56 0)
+		(at 237.49 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5483,7 +5667,7 @@
 		(dnp no)
 		(uuid "6709b1c9-b6be-405c-a368-8dd46ecc9f06")
 		(property "Reference" "#PWR08512"
-			(at 237.49 158.623 0)
+			(at 237.49 157.353 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5494,7 +5678,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 166.497 0)
+			(at 237.49 165.227 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5505,7 +5689,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 162.56 0)
+			(at 237.49 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5516,7 +5700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 162.56 0)
+			(at 237.49 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5527,7 +5711,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 237.49 162.56 0)
+			(at 237.49 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
