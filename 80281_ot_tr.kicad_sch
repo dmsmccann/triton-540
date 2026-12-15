@@ -6,6 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Ten-Tec 80281 OT-T/R")
+		(date "2/3/1977")
 		(company "Andy McCann KA3KAF & Doug McCann KA3KAG")
 		(comment 1 "Factory drawing dated 2-3-77, Model 540 manual PDF page 50 / printed 3-34")
 		(comment 3 "Independent KiCad reconstruction for amateur-radio education and restoration")
@@ -3045,7 +3046,7 @@
 	)
 	(text "OT–TR 80281"
 		(exclude_from_sim no)
-		(at 173.99 168.91 0)
+		(at 157.734 169.418 0)
 		(effects
 			(font
 				(size 1.15 1.15)
@@ -3078,7 +3079,7 @@
 	)
 	(text "DELAY ADJ."
 		(exclude_from_sim no)
-		(at 169.545 107.95 0)
+		(at 167.132 99.06 0)
 		(effects
 			(font
 				(size 1.15 1.15)
@@ -3097,17 +3098,6 @@
 			(justify right)
 		)
 		(uuid "b82cd4eb-3ce1-4932-9fde-9edc5a549578")
-	)
-	(text "2-3-77"
-		(exclude_from_sim no)
-		(at 267.97 168.91 0)
-		(effects
-			(font
-				(size 1.15 1.15)
-			)
-			(justify right)
-		)
-		(uuid "d1b85f68-3918-47e8-adba-9146625541f6")
 	)
 	(text "PINS VIEWED FROM TOP OF BOARD"
 		(exclude_from_sim no)

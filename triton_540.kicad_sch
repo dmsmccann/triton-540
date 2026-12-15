@@ -6756,12 +6756,6 @@
 		(uuid "ac4b5b42-f4cf-4f7e-9fc8-c7819f09db50")
 	)
 	(junction
-		(at 422.91 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "afcbe5c8-e545-4fcc-834d-3a81d0a52235")
-	)
-	(junction
 		(at 283.21 198.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7666,16 +7660,6 @@
 			(type default)
 		)
 		(uuid "1ae815db-060b-4afe-b9e8-8aef2e44a282")
-	)
-	(wire
-		(pts
-			(xy 420.37 177.8) (xy 422.91 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b69ef7c-9d10-4f43-977c-b631120b2e23")
 	)
 	(wire
 		(pts
@@ -9639,7 +9623,7 @@
 	)
 	(wire
 		(pts
-			(xy 422.91 177.8) (xy 426.72 177.8)
+			(xy 420.37 177.8) (xy 426.72 177.8)
 		)
 		(stroke
 			(width 0)
@@ -11659,7 +11643,7 @@
 	)
 	(wire
 		(pts
-			(xy 422.91 187.96) (xy 422.91 193.04)
+			(xy 422.91 189.23) (xy 422.91 193.04)
 		)
 		(stroke
 			(width 0)
@@ -12379,7 +12363,7 @@
 	)
 	(wire
 		(pts
-			(xy 422.91 176.53) (xy 422.91 177.8)
+			(xy 422.91 176.53) (xy 422.91 179.07)
 		)
 		(stroke
 			(width 0)
@@ -19766,7 +19750,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 422.91 182.88 270)
+		(at 422.91 184.15 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19776,7 +19760,7 @@
 		(dnp no)
 		(uuid "6d8ba667-c565-4f76-aa8d-8ad88f5af8cc")
 		(property "Reference" "S6"
-			(at 427.228 188.214 90)
+			(at 427.228 189.484 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19786,7 +19770,7 @@
 			)
 		)
 		(property "Value" "OFFSET ON/OFF"
-			(at 428.244 184.658 90)
+			(at 428.244 185.928 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19796,7 +19780,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19807,7 +19791,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19818,7 +19802,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19829,7 +19813,7 @@
 			)
 		)
 		(property "Sim.Library" "spice/models/SW_SPST_Position.sub"
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19840,7 +19824,7 @@
 			)
 		)
 		(property "Sim.Name" "SW_SPST_POSITION"
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19851,7 +19835,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19862,7 +19846,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2"
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19873,7 +19857,7 @@
 			)
 		)
 		(property "Sim.Params" "CLOSED={S6_CLOSED}"
-			(at 422.91 182.88 0)
+			(at 422.91 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
