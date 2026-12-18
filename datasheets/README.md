@@ -154,7 +154,8 @@ lot or package revision fitted to this radio. No substitute parts are assigned.
   Model 249 noise blanker, Q49-1 through Q49-5; assembly 80280,
   Q80-1, Q80-2, Q80-5, Q80-8, and Q80-9; assembly 80285, Q85-1 and Q85-2;
   assembly 80281, Q81-2 through Q81-4; assembly 80284, Q84-1 through Q84-3;
-  assembly 80289, Q89-2 and Q89-4 (MPS6514), and Q89-5 (MPS6512)
+  assembly 80289, Q89-2 and Q89-4 (MPS6514), and Q89-5 (MPS6512);
+  assembly 80308, Q08-1 (MPS6514)
 - Archive source: <https://datasheet4u.com/pdf/1115234/MPS6514.pdf>
 - Package supplement source: <https://www.bitsavers.org/components/motorola/_dataBooks/1991_DL126r3_Motorola_Small-Signal_Transistors_FETs_and_Diodes.pdf>
 - Archived file SHA-256: E9A2791869ED3FDE04CC2622717A615A8F2C78B47AEB910D0CD93B5A73E7CB82
@@ -322,14 +323,16 @@ document the parts, but not the production lots installed by Ten-Tec.
 - Archive source: <https://radio-hobby.org/uploads/datasheet/38/pt97/pt9784.pdf>
 - Archived file SHA-256: FEE001358B395845E291D79D9D0607C22965EDFE42F83F194827DF27DA1275E7
 
-### 1N748 and 1N756A
+### 1N748, 1N752A, and 1N756A
 
 - File: [Motorola_1N748_SemiconductorDataLibrary_1972.pdf](Motorola_1N748_SemiconductorDataLibrary_1972.pdf)
 - Manufacturer: Motorola Semiconductor Products
 - Document: *1N746 through 1N759, 1N4370 through 1N4372, and their A-suffix Zener diodes*
 - Original publication: *The Semiconductor Data Library*, first edition, Volume 1 (1972)
-- Extracted pages: PDF 26–27, printed 1-9–1-10, including Case 51 (DO-7), cathode marking, the 1N748 and 1N756 ratings, and the A-suffix ±5% tolerance
-- Used by: assembly 80284, D84-6 (1N748), and the main chassis DEFEAT branch between assemblies 80166, 80308, and 80279, D2 (1N756A)
+- Extracted pages: PDF 26–27, printed 1-9–1-10, including Case 51 (DO-7), cathode marking, the 1N748, 1N752, and 1N756 ratings, and the A-suffix ±5% tolerance
+- Used by: assembly 80284, D84-6 (1N748); assembly 80308, D08-1 (1N752A,
+  5.6 V); main chassis DEFEAT branch between assemblies 80166, 80308, and
+  80279, D2 (1N756A)
 - Archive source: <https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1972_Motorola_Semiconductor_Library_First_Edition_Vol1.pdf>
 - Archived file SHA-256: 7E3C3800F7B6A7CC35C2BF8B961847A34A1335B1AB9F22A78AA4A567C6D7993B
 

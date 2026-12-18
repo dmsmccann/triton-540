@@ -1957,19 +1957,6 @@
 	)
 	(polyline
 		(pts
-			(xy 30.48 51.07) (xy 30.48 20.32) (xy 269.24 20.32) (xy 269.24 51.07)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "dd16a772-e344-4416-a3f2-cdb0993960ae")
-	)
-	(polyline
-		(pts
 			(xy 30.48 120.38) (xy 30.48 165.1) (xy 269.24 165.1) (xy 269.24 124.19)
 		)
 		(stroke
@@ -1983,7 +1970,7 @@
 	)
 	(polyline
 		(pts
-			(xy 30.48 53.07) (xy 30.48 59.96)
+			(xy 30.48 51.07) (xy 30.48 20.32) (xy 269.24 20.32) (xy 269.24 51.07)
 		)
 		(stroke
 			(width 0.254)
@@ -1992,165 +1979,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "c3a6f76b-3026-49cd-a885-d9b32eac8fe1")
-	)
-	(polyline
-		(pts
-			(xy 30.48 61.96) (xy 30.48 70.12)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "77ebcaf2-8c07-45d2-8e2b-822b7e094958")
-	)
-	(polyline
-		(pts
-			(xy 30.48 72.12) (xy 30.48 82.82)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b444480d-326b-4d61-bb14-2db589a411ae")
-	)
-	(polyline
-		(pts
-			(xy 30.48 84.82) (xy 30.48 94.25)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c9bc2a10-3935-469f-9cf3-9d4de2cdbb7a")
-	)
-	(polyline
-		(pts
-			(xy 30.48 96.25) (xy 30.48 106.95)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f8d008cd-252f-4cf7-875f-c8fd8276ea84")
-	)
-	(polyline
-		(pts
-			(xy 30.48 108.95) (xy 30.48 118.38)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "7f788e97-a90f-4773-9e7f-6928a3136898")
-	)
-	(polyline
-		(pts
-			(xy 269.24 53.07) (xy 269.24 61.23)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ca5adf46-dc4c-40aa-8f7e-516b57435ac4")
-	)
-	(polyline
-		(pts
-			(xy 269.24 63.23) (xy 269.24 72.66)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "7d1c0ad9-d094-4034-bdf5-7c83c782e538")
-	)
-	(polyline
-		(pts
-			(xy 269.24 74.66) (xy 269.24 85.36)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "909cfd82-c994-4d7c-848e-8dc6f51227d5")
-	)
-	(polyline
-		(pts
-			(xy 269.24 87.36) (xy 269.24 96.79)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "26996237-0f27-4ad7-9a9d-71c9385eb2af")
-	)
-	(polyline
-		(pts
-			(xy 269.24 98.79) (xy 269.24 109.49)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "2cdc107b-495f-46ef-922a-c726813aa274")
-	)
-	(polyline
-		(pts
-			(xy 269.24 111.49) (xy 269.24 122.19)
-		)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "de9b140e-b82c-43c2-9436-ddc92d3953ff")
-	)
-	(text "PINS VIEWED FROM TOP OF BOARD"
-		(exclude_from_sim no)
-		(at 53.34 168.91 0)
-		(effects
-			(font
-				(size 1.15 1.15)
-			)
-			(justify left)
-		)
-		(uuid "de96218b-801e-4974-84ea-7f7ca2c07488")
+		(uuid "dd16a772-e344-4416-a3f2-cdb0993960ae")
 	)
 	(text "Source: Ten-Tec Model 540 manual, PDF pp. 42–43 / printed pp. 3-26–3-27.\nThe chassis drawing (PDF p. 21 / printed p. 3-4) labels the driver 80286.\nL85-1, L85-2 and T85-1: inductance, tap ratio and turns ratio undocumented.\nQ85-5: PT3647 retained. Package pin numbering and manufacturer datasheet unverified.\nSPICE uses estimated windings and a Q85-5 bias approximation."
 		(exclude_from_sim no)
-		(at 30.48 177.80 0)
+		(at 30.48 177.8 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -2191,6 +2024,17 @@
 			(justify left)
 		)
 		(uuid "7776e7c1-79b7-4134-868a-131147d91e8a")
+	)
+	(text "PINS VIEWED FROM TOP OF BOARD"
+		(exclude_from_sim no)
+		(at 53.34 168.91 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "de96218b-801e-4974-84ea-7f7ca2c07488")
 	)
 	(junction
 		(at 95.25 25.4)
@@ -2498,6 +2342,16 @@
 		)
 		(uuid "20c47d3f-61a8-4215-a114-588c2cd5f12a")
 	)
+	(polyline
+		(pts
+			(xy 269.24 87.36) (xy 269.24 96.79)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "26996237-0f27-4ad7-9a9d-71c9385eb2af")
+	)
 	(wire
 		(pts
 			(xy 231.14 147.32) (xy 237.49 147.32)
@@ -2517,6 +2371,16 @@
 			(type default)
 		)
 		(uuid "2b69820f-d691-42f5-93a9-0b40d48966f3")
+	)
+	(polyline
+		(pts
+			(xy 269.24 98.79) (xy 269.24 109.49)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "2cdc107b-495f-46ef-922a-c726813aa274")
 	)
 	(wire
 		(pts
@@ -2898,6 +2762,16 @@
 		)
 		(uuid "735d7bcc-4e9e-42ca-8dde-f033fdd87702")
 	)
+	(polyline
+		(pts
+			(xy 30.48 61.96) (xy 30.48 70.12)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "77ebcaf2-8c07-45d2-8e2b-822b7e094958")
+	)
 	(wire
 		(pts
 			(xy 167.64 123.19) (xy 182.88 123.19)
@@ -2917,6 +2791,16 @@
 			(type default)
 		)
 		(uuid "7a2c133a-51f0-4a3e-a8c5-1495931e64f5")
+	)
+	(polyline
+		(pts
+			(xy 269.24 63.23) (xy 269.24 72.66)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "7d1c0ad9-d094-4034-bdf5-7c83c782e538")
 	)
 	(wire
 		(pts
@@ -2947,6 +2831,16 @@
 			(type default)
 		)
 		(uuid "7f2748fa-be50-40f4-8313-617816b66a10")
+	)
+	(polyline
+		(pts
+			(xy 30.48 108.95) (xy 30.48 118.38)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "7f788e97-a90f-4773-9e7f-6928a3136898")
 	)
 	(wire
 		(pts
@@ -2997,6 +2891,16 @@
 			(type default)
 		)
 		(uuid "90511bda-c216-4b9e-8cfe-4b618f4d5eec")
+	)
+	(polyline
+		(pts
+			(xy 269.24 74.66) (xy 269.24 85.36)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "909cfd82-c994-4d7c-848e-8dc6f51227d5")
 	)
 	(wire
 		(pts
@@ -3148,6 +3052,16 @@
 		)
 		(uuid "b321a581-4a51-47a7-9f2f-53c05724eb4f")
 	)
+	(polyline
+		(pts
+			(xy 30.48 72.12) (xy 30.48 82.82)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "b444480d-326b-4d61-bb14-2db589a411ae")
+	)
 	(wire
 		(pts
 			(xy 227.33 101.6) (xy 246.38 101.6)
@@ -3238,6 +3152,16 @@
 		)
 		(uuid "c2b24cfb-51c5-4ddd-a429-ba6ef1f018cc")
 	)
+	(polyline
+		(pts
+			(xy 30.48 53.07) (xy 30.48 59.96)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "c3a6f76b-3026-49cd-a885-d9b32eac8fe1")
+	)
 	(wire
 		(pts
 			(xy 219.71 90.17) (xy 219.71 96.52)
@@ -3277,6 +3201,26 @@
 			(type default)
 		)
 		(uuid "c99cbd17-ea8f-4cef-806b-a34a408b526c")
+	)
+	(polyline
+		(pts
+			(xy 30.48 84.82) (xy 30.48 94.25)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "c9bc2a10-3935-469f-9cf3-9d4de2cdbb7a")
+	)
+	(polyline
+		(pts
+			(xy 269.24 53.07) (xy 269.24 61.23)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "ca5adf46-dc4c-40aa-8f7e-516b57435ac4")
 	)
 	(wire
 		(pts
@@ -3347,6 +3291,16 @@
 			(type default)
 		)
 		(uuid "db4756f0-ed5c-4c31-b06d-404d70d68048")
+	)
+	(polyline
+		(pts
+			(xy 269.24 111.49) (xy 269.24 122.19)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "de9b140e-b82c-43c2-9436-ddc92d3953ff")
 	)
 	(wire
 		(pts
@@ -3467,6 +3421,16 @@
 			(type default)
 		)
 		(uuid "f863f328-1102-4033-aab1-ed33dfc9920d")
+	)
+	(polyline
+		(pts
+			(xy 30.48 96.25) (xy 30.48 106.95)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "f8d008cd-252f-4cf7-875f-c8fd8276ea84")
 	)
 	(wire
 		(pts

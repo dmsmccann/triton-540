@@ -6235,6 +6235,16 @@
 		)
 		(uuid "c1453f41-2894-4f39-90b9-9ba14c447409")
 	)
+	(text "Optional 10 m crystals\nY3: Model 212\nY4: Model 213"
+		(exclude_from_sim no)
+		(at 184.15 99.06 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "c4be280d-bafd-4b5c-8620-3d21692ac924")
+	)
 	(text "14"
 		(exclude_from_sim no)
 		(at 163.068 73.66 0)
@@ -6400,6 +6410,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "147856ee-ff8b-4d0d-80db-8b0218853bed")
+	)
+	(junction
+		(at 114.3 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16a3948f-c89a-49c6-9c58-20ee9bf112e0")
 	)
 	(junction
 		(at 278.13 48.26)
@@ -6606,7 +6622,7 @@
 		(uuid "6e8f4540-16d9-4eb7-8f80-48fc5c7f770d")
 	)
 	(junction
-		(at 114.3 101.6)
+		(at 114.3 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71372d76-2a1f-4486-9bd3-e0f25930806f")
@@ -7071,6 +7087,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 81.28) (xy 110.49 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0219a3c0-289a-41bc-8934-178ea803e8be")
+	)
+	(wire
+		(pts
 			(xy 223.52 124.46) (xy 194.31 124.46)
 		)
 		(stroke
@@ -7168,6 +7194,16 @@
 			(type default)
 		)
 		(uuid "0640de35-a7af-49f4-b235-b56688e0271d")
+	)
+	(wire
+		(pts
+			(xy 114.3 101.6) (xy 114.3 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "065b1d84-7340-4c47-a6e6-5bb40539f27e")
 	)
 	(wire
 		(pts
@@ -7521,7 +7557,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 101.6) (xy 114.3 121.92)
+			(xy 114.3 118.11) (xy 114.3 121.92)
 		)
 		(stroke
 			(width 0)
@@ -9848,6 +9884,16 @@
 			(type default)
 		)
 		(uuid "6c2f413c-d89f-45f9-8aca-b04e16bb9bba")
+	)
+	(wire
+		(pts
+			(xy 110.49 81.28) (xy 110.49 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ce58cc6-8a5e-4fc0-8b2a-a61182e3bd86")
 	)
 	(wire
 		(pts
@@ -12631,6 +12677,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 118.11) (xy 114.3 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e74e11a4-1c74-47d8-8d5f-16b516aeb37f")
+	)
+	(wire
+		(pts
 			(xy 280.67 199.39) (xy 280.67 207.01)
 		)
 		(stroke
@@ -12721,7 +12777,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 41.91) (xy 114.3 86.36)
+			(xy 114.3 41.91) (xy 114.3 81.28)
 		)
 		(stroke
 			(width 0)
@@ -13081,6 +13137,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 81.28) (xy 114.3 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f65dbc22-6d2b-4c4a-aab3-521f25cc8e7f")
+	)
+	(wire
+		(pts
 			(xy 161.29 78.74) (xy 161.29 80.01)
 		)
 		(stroke
@@ -13350,12 +13416,12 @@
 		(uuid "dd2f403d-9189-4d8d-b568-b981df97c5e6")
 	)
 	(label "80308 NC lug"
-		(at 175.26 95.25 0)
+		(at 114.3 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
 		(uuid "ec7b6b28-9106-44c3-a1d8-5f5686088e22")
 	)
@@ -27966,7 +28032,7 @@
 				(justify left top)
 			)
 		)
-		(pin "+12" output
+		(pin "+12" input
 			(at 124.46 121.92 90)
 			(uuid "3fd590ca-3fc4-436a-b19f-f2c4fa773162")
 			(effects
@@ -27976,7 +28042,7 @@
 				(justify right)
 			)
 		)
-		(pin "25{slash}100" output
+		(pin "25{slash}100" input
 			(at 132.08 129.54 0)
 			(uuid "d59023d0-80c7-493e-b929-cbc1f805ee27")
 			(effects
@@ -29385,12 +29451,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(text "Optional 10 m crystals\nY3: Model 212\nY4: Model 213"
-		(exclude_from_sim no)
-		(at 184.15 99.06 0)
-		(effects
-			(font (size 1.016 1.016))
-		)
-		(uuid "c4be280d-bafd-4b5c-8620-3d21692ac924")
-	)
 )

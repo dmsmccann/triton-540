@@ -2733,7 +2733,20 @@
 		)
 		(uuid "0a07a12a-ab39-43d1-89de-f6f00930b2bd")
 	)
-	(text "IC1 SN7400\nIC@ SN7476     2-3-77"
+	(polyline
+		(pts
+			(xy 157.12 117.25) (xy 158.1 115.57) (xy 159.08 117.25)
+		)
+		(stroke
+			(width 0.18)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b9190e78-6457-4634-9bfe-33028f9be5b6")
+	)
+	(text "IC1 SN7400\nIC2 SN7476     2-3-77"
 		(exclude_from_sim no)
 		(at 177.292 146.558 0)
 		(effects
@@ -2763,6 +2776,36 @@
 			)
 		)
 		(uuid "605a73f0-e393-4531-97b8-5d32350be6bb")
+	)
+	(text "To pin 14 of IC1 & pin 5 of IC2"
+		(exclude_from_sim no)
+		(at 158.1 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8f5f55a4-9463-493c-95ea-1cc7805e05f7")
+	)
+	(text "FREQ ADJ"
+		(exclude_from_sim no)
+		(at 68.58 65.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9a25c3d9-d362-4e7f-8cf2-523ceb06c19f")
+	)
+	(text "SPEED ADJ"
+		(exclude_from_sim no)
+		(at 186.69 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c50fa345-a237-47e7-ab8f-807bf56904d7")
 	)
 	(junction
 		(at 175.26 77.47)
@@ -3372,6 +3415,16 @@
 		)
 		(uuid "618f7ad2-febc-404f-b686-b18f0e26ac88")
 	)
+	(polyline
+		(pts
+			(xy 158.1 132.08) (xy 158.1 115.57)
+		)
+		(stroke
+			(width 0.18)
+			(type solid)
+		)
+		(uuid "64cbcd43-1750-4504-bc2c-4ee92932dad3")
+	)
 	(wire
 		(pts
 			(xy 80.01 76.2) (xy 80.01 85.09)
@@ -3953,7 +4006,7 @@
 		(uuid "fd51770f-230b-4c5d-b44e-76a70d28b6eb")
 	)
 	(hierarchical_label "25{slash}100"
-		(shape output)
+		(shape input)
 		(at 256.54 77.47 0)
 		(effects
 			(font
@@ -3964,7 +4017,7 @@
 		(uuid "03a111b3-6a82-4c82-ab82-7d9e38efab6c")
 	)
 	(hierarchical_label "+12"
-		(shape output)
+		(shape input)
 		(at 256.54 111.76 0)
 		(effects
 			(font
@@ -5188,7 +5241,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 191.77 62.23 90)
+		(at 191.77 62.23 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5199,7 +5252,7 @@
 		(fields_autoplaced yes)
 		(uuid "5cfd93a5-62a3-4233-8d2a-6e1e9d3ab477")
 		(property "Reference" "C08-7"
-			(at 191.2239 55.88 90)
+			(at 192.3161 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5209,7 +5262,7 @@
 			)
 		)
 		(property "Value" "33u"
-			(at 191.2239 58.42 90)
+			(at 192.3161 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5723,7 +5776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_1N748_SemiconductorDataLibrary_1972.pdf"
 			(at 124.46 111.76 90)
 			(hide yes)
 			(show_name no)

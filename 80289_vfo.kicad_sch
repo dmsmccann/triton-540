@@ -15,389 +15,6 @@
 		(comment 6 "Factory drawing VFO S/A 80289, 2-1-77")
 	)
 	(lib_symbols
-		(symbol "VFO_80289:MV2201"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MV2201"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MV2201_DiscreteSemiconductorData_1974.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Motorola MV2201 varactor, Case 182-02, style 1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=A 2=K"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-92*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MV2201_0_1"
-				(polyline
-					(pts (xy -1.27 1.27) (xy -1.27 -1.27))
-					(stroke (width 0.254) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts
-						(xy -0.76 1.27) (xy -0.76 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -0.76 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -0.76 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MV2201_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "VFO_80289:PTO_L4_Core"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 0.762 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "PTO_L4_Core"
-				(at 0.762 -1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "PTO buffer collector inductor with factory core mark"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PTO_L4_Core_0_1"
-				(polyline
-					(pts (xy 1.016 -2.032) (xy 1.016 2.032))
-					(stroke (width 0.254) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy 1.524 -2.032) (xy 1.524 2.032))
-					(stroke (width 0.254) (type default))
-					(fill (type none))
-				)
-				(arc
-					(start 0 2.032)
-					(mid 0.5058 1.524)
-					(end 0 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.016)
-					(mid 0.5058 0.508)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.5058 -0.508)
-					(end 0 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.016)
-					(mid 0.5058 -1.524)
-					(end 0 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "PTO_L4_Core_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 0.508)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 0.508)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Small_US"
 			(pin_numbers
 				(hide yes)
@@ -2532,6 +2149,410 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VFO_80289:MV2201"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MV2201"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${KIPRJMOD}/datasheets/Motorola_MV2201_DiscreteSemiconductorData_1974.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Motorola MV2201 varactor, Case 182-02, style 1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=A 2=K"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-92*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MV2201_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.76 1.27) (xy -0.76 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -0.76 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -0.76 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MV2201_1_1"
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VFO_80289:PTO_L4_Core"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at 0.762 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PTO_L4_Core"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PTO buffer collector inductor with factory core mark"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PTO_L4_Core_0_1"
+				(arc
+					(start 0 2.032)
+					(mid 0.5058 1.524)
+					(end 0 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.016)
+					(mid 0.5058 0.508)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.5058 -0.508)
+					(end 0 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.016)
+					(mid 0.5058 -1.524)
+					(end 0 -2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -2.032) (xy 1.016 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -2.032) (xy 1.524 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PTO_L4_Core_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.508)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.508)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4782,6 +4803,20 @@
 		)
 		(uuid "4d309e7c-677d-4138-9d66-f0b163ed7157")
 	)
+	(polyline
+		(pts
+			(xy 22.86 14.605) (xy 365.125 14.605) (xy 365.125 120.65) (xy 180.975 120.65) (xy 180.975 229.235)
+			(xy 22.86 229.235) (xy 22.86 14.605)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "56f3e062-6ee2-47a6-afa2-f840d3068faf")
+	)
 	(circle
 		(center 316.23 144.145)
 		(radius 1.27)
@@ -4793,6 +4828,19 @@
 			(type none)
 		)
 		(uuid "6ff8ffaa-a9eb-4b1f-ab44-dacbfc55b423")
+	)
+	(polyline
+		(pts
+			(xy 194.945 224.155) (xy 197.485 225.425) (xy 194.945 226.695)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "80245413-7e34-47e7-9b95-612ac0d78119")
 	)
 	(rectangle
 		(start 57.15 232.41)
@@ -4818,6 +4866,29 @@
 			(type none)
 		)
 		(uuid "c15733e9-5c9d-4b9a-8eb8-f35b6823ebd4")
+	)
+	(polyline
+		(pts
+			(xy 20.32 12.065) (xy 393.7 12.065) (xy 393.7 231.775) (xy 20.32 231.775) (xy 20.32 12.065)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f8130f45-4301-41b5-86e8-3a04202c28b8")
+	)
+	(text "2-1-77"
+		(exclude_from_sim no)
+		(at 44.45 238.76 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "1914cddd-d05b-4c91-975e-29b57e94db7f")
 	)
 	(text "RFC"
 		(exclude_from_sim no)
@@ -4859,6 +4930,16 @@
 		)
 		(uuid "436d49a4-11c6-4733-b9a1-fd0fad546174")
 	)
+	(text "VFO S/A 80289"
+		(exclude_from_sim no)
+		(at 39.37 234.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4b48c59e-960f-4e54-9f9e-be44afe92e83")
+	)
 	(text "10"
 		(exclude_from_sim no)
 		(at 179.324 98.298 0)
@@ -4868,6 +4949,16 @@
 			)
 		)
 		(uuid "5724772f-43ab-42bf-871e-78c859b71327")
+	)
+	(text "RFC"
+		(exclude_from_sim no)
+		(at 263.525 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5b72d0e2-c238-42a7-9231-39dca7a1ca7e")
 	)
 	(text "OSC CIRCUIT BD S/A 80277"
 		(exclude_from_sim no)
@@ -4879,6 +4970,16 @@
 		)
 		(uuid "5e3aadfd-95d0-4985-939e-f0cf872471b0")
 	)
+	(text "S1B"
+		(exclude_from_sim no)
+		(at 73.66 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "65b83dcf-90a4-4233-9889-2a03459d7016")
+	)
 	(text "C7-C12\n5-60p"
 		(exclude_from_sim no)
 		(at 226.06 104.14 0)
@@ -4889,6 +4990,47 @@
 		)
 		(uuid "75a3626f-42bd-4fc3-b20d-af4c5992b109")
 	)
+	(text "RFC"
+		(exclude_from_sim no)
+		(at 377.19 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7921ff67-c033-47c4-ba85-2566be5a46b9")
+	)
+	(text "PTO S/A 80278"
+		(exclude_from_sim no)
+		(at 178.435 225.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "806d3990-03b7-4ea3-a10b-06f74bebb2b0")
+	)
+	(text "S1D"
+		(exclude_from_sim no)
+		(at 280.67 95.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8ad591ad-5cb9-4b88-94d6-1ae589ecd953")
+	)
+	(text "S1A"
+		(exclude_from_sim no)
+		(at 62.23 204.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8e29d85e-2ac4-4c98-be69-2629ea2525d7")
+	)
 	(text "10"
 		(exclude_from_sim no)
 		(at 258.064 99.568 0)
@@ -4898,6 +5040,36 @@
 			)
 		)
 		(uuid "909e0be1-e8b8-49d3-ae1b-83951c401d8f")
+	)
+	(text "T1"
+		(exclude_from_sim no)
+		(at 224.155 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9122c115-5742-4168-8b72-1708a5832695")
+	)
+	(text "C7  C8  C9"
+		(exclude_from_sim no)
+		(at 189.23 110.49 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "96d44c18-5506-414b-b649-60fc3c0c3724")
+	)
+	(text "Selected in production\n3 pF model estimate"
+		(exclude_from_sim no)
+		(at 375.92 223.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "b685b9d5-a129-48cf-b8ba-a4c13c307cce")
 	)
 	(text "80"
 		(exclude_from_sim no)
@@ -4919,6 +5091,16 @@
 		)
 		(uuid "beb5274a-26e8-4c62-be7b-bce3c8400e47")
 	)
+	(text "RFC"
+		(exclude_from_sim no)
+		(at 298.45 167.64 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bfc43835-7ad4-4d1e-89b0-3a2b0d4965fb")
+	)
 	(text "* VFO magnetic, trimmer, and alignment-control values below are inferred simulation-aligned values, not factory specifications\n.param PTO_L1=0.8u\n.param PTO_L2=10u\n.param PTO_L3=13u\n.param VFO_R2_POS=0.760\n.param VFO_R27_POS=0.100\n.param VFO_T1_L1=5.221u\n.param VFO_T1_L2=4.567u\n.param VFO_T1_K=0.2463\n.param VFO_C7=25.73p\n.param VFO_C8=6.697p\n.param VFO_C9=31.28p\n.param VFO_C10=20.35p\n.param VFO_C11=7.050p\n.param VFO_C12=13.93p\nK89_T1 L89-101 L89-102 {VFO_T1_K}\n.options rshunt=1e12\n* System-level PTO substitute: 5.25 MHz at the documented Q89-5 emitter bias\nV_PTO_IDEAL net-_Q89-5-E_ 0 DC 1.7 SIN(1.7 300m 5.25Meg)"
 		(exclude_from_sim no)
 		(at 66.04 248.285 0)
@@ -4930,6 +5112,16 @@
 		)
 		(uuid "c7e36583-784e-4894-b692-cce458b6a037")
 	)
+	(text "C10 C11 C12"
+		(exclude_from_sim no)
+		(at 267.97 110.49 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "c7edcc79-91d8-4dc1-a6e8-e9740fc89dfd")
+	)
 	(text "80"
 		(exclude_from_sim no)
 		(at 273.812 99.568 0)
@@ -4939,6 +5131,16 @@
 			)
 		)
 		(uuid "e86de352-b18c-49ff-a492-8ff83e67d09f")
+	)
+	(text "S1C"
+		(exclude_from_sim no)
+		(at 201.93 94.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e93ba24d-b358-4cb2-98e5-7011253638d7")
 	)
 	(text "80"
 		(exclude_from_sim no)
@@ -8471,6 +8673,16 @@
 			(type default)
 		)
 		(uuid "eb6a81df-40af-48cd-830f-623adeb5af27")
+	)
+	(polyline
+		(pts
+			(xy 180.975 225.425) (xy 197.485 225.425)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec764473-7d0f-4937-b97a-cc3b5b5d007b")
 	)
 	(wire
 		(pts
@@ -21872,158 +22084,5 @@
 				)
 			)
 		)
-	)
-	(polyline
-		(pts
-			(xy 20.32 12.065) (xy 393.7 12.065) (xy 393.7 231.775) (xy 20.32 231.775) (xy 20.32 12.065)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8130f45-4301-41b5-86e8-3a04202c28b8")
-	)
-	(polyline
-		(pts
-			(xy 22.86 14.605) (xy 365.125 14.605) (xy 365.125 120.65) (xy 180.975 120.65) (xy 180.975 229.235) (xy 22.86 229.235) (xy 22.86 14.605)
-		)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(uuid "56f3e062-6ee2-47a6-afa2-f840d3068faf")
-	)
-	(text "PTO S/A 80278"
-		(exclude_from_sim no)
-		(at 178.435 225.425 0)
-		(effects
-			(font (size 1.27 1.27))
-			(justify right)
-		)
-		(uuid "806d3990-03b7-4ea3-a10b-06f74bebb2b0")
-	)
-	(polyline
-		(pts
-			(xy 180.975 225.425) (xy 197.485 225.425)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec764473-7d0f-4937-b97a-cc3b5b5d007b")
-	)
-	(polyline
-		(pts
-			(xy 194.945 224.155) (xy 197.485 225.425) (xy 194.945 226.695)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80245413-7e34-47e7-9b95-612ac0d78119")
-	)
-	(text "VFO S/A 80289"
-		(exclude_from_sim no)
-		(at 39.37 234.95 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "4b48c59e-960f-4e54-9f9e-be44afe92e83")
-	)
-	(text "2-1-77"
-		(exclude_from_sim no)
-		(at 44.45 238.76 0)
-		(effects
-			(font (size 1.016 1.016))
-		)
-		(uuid "1914cddd-d05b-4c91-975e-29b57e94db7f")
-	)
-	(text "T1"
-		(exclude_from_sim no)
-		(at 224.155 59.69 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "9122c115-5742-4168-8b72-1708a5832695")
-	)
-	(text "C7  C8  C9"
-		(exclude_from_sim no)
-		(at 189.23 110.49 0)
-		(effects
-			(font (size 1.016 1.016))
-		)
-		(uuid "96d44c18-5506-414b-b649-60fc3c0c3724")
-	)
-	(text "C10 C11 C12"
-		(exclude_from_sim no)
-		(at 267.97 110.49 0)
-		(effects
-			(font (size 1.016 1.016))
-		)
-		(uuid "c7edcc79-91d8-4dc1-a6e8-e9740fc89dfd")
-	)
-	(text "RFC"
-		(exclude_from_sim no)
-		(at 377.19 25.4 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "7921ff67-c033-47c4-ba85-2566be5a46b9")
-	)
-	(text "RFC"
-		(exclude_from_sim no)
-		(at 263.525 141.605 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "5b72d0e2-c238-42a7-9231-39dca7a1ca7e")
-	)
-	(text "RFC"
-		(exclude_from_sim no)
-		(at 298.45 167.64 90)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "bfc43835-7ad4-4d1e-89b0-3a2b0d4965fb")
-	)
-	(text "Selected in production\n3 pF model estimate"
-		(exclude_from_sim no)
-		(at 375.92 223.52 0)
-		(effects
-			(font (size 1.016 1.016))
-		)
-		(uuid "b685b9d5-a129-48cf-b8ba-a4c13c307cce")
-	)
-	(text "S1D"
-		(exclude_from_sim no)
-		(at 280.67 95.5 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "8ad591ad-5cb9-4b88-94d6-1ae589ecd953")
-	)
-	(text "S1A"
-		(exclude_from_sim no)
-		(at 62.23 204.47 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "8e29d85e-2ac4-4c98-be69-2629ea2525d7")
-	)
-	(text "S1B"
-		(exclude_from_sim no)
-		(at 73.66 139.7 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "65b83dcf-90a4-4233-9889-2a03459d7016")
-	)
-	(text "S1C"
-		(exclude_from_sim no)
-		(at 201.93 94.23 0)
-		(effects
-			(font (size 1.27 1.27))
-		)
-		(uuid "e93ba24d-b358-4cb2-98e5-7011253638d7")
 	)
 )
