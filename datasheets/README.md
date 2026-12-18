@@ -153,7 +153,8 @@ lot or package revision fitted to this radio. No substitute parts are assigned.
   assembly 80282, Q1 through Q3;
   Model 249 noise blanker, Q49-1 through Q49-5; assembly 80280,
   Q80-1, Q80-2, Q80-5, Q80-8, and Q80-9; assembly 80285, Q85-1 and Q85-2;
-  assembly 80281, Q81-2 through Q81-4; assembly 80284, Q84-1 through Q84-3
+  assembly 80281, Q81-2 through Q81-4; assembly 80284, Q84-1 through Q84-3;
+  assembly 80289, Q89-2 and Q89-4 (MPS6514), and Q89-5 (MPS6512)
 - Archive source: <https://datasheet4u.com/pdf/1115234/MPS6514.pdf>
 - Package supplement source: <https://www.bitsavers.org/components/motorola/_dataBooks/1991_DL126r3_Motorola_Small-Signal_Transistors_FETs_and_Diodes.pdf>
 - Archived file SHA-256: E9A2791869ED3FDE04CC2622717A615A8F2C78B47AEB910D0CD93B5A73E7CB82
@@ -190,7 +191,8 @@ lot or package revision fitted to this radio. No substitute parts are assigned.
 - Extracted pages: Source PDF page 1, including DO-35 dimensions and cathode band; trademark page omitted
 - Used by: assembly 80274, D74-1; assembly 80279, D79-4 through D79-7;
   assembly 80280, D80-1 and D80-2;
-  assembly 80281, D81-1 through D81-3; assembly 80284, D84-1 through D84-5
+  assembly 80281, D81-1 through D81-3; assembly 80284, D84-1 through D84-5;
+  assembly 80289, D89-1
 - Archive source: <https://www.sm0vpo.com/_pdf/1N/1N4154.pdf>
 - Archived file SHA-256: 0F6607CE3231C1A442E40ED800AEFC8D2FCE1A501A83BF57C706B4C019EE583B
 
@@ -371,6 +373,30 @@ The chassis drawing (Model 540 manual PDF page 21, printed 3-4) shows the OT ind
 - Used by: assemblies 80287 and 80289
 - Archive source: local project copy of the [onsemi datasheet](https://www.onsemi.com/download/data-sheet/pdf/mc1496-d.pdf)
 - Archived file SHA-256: BEC0FE2FB464D1AC7491BFA913AC5E451B917E6D327BC2CA857CCDFD44DEDF1C
+
+## 80289 VFO
+
+### Motorola 2N5486
+
+- File: [Motorola_2N5486_2N5484-D_1997.pdf](Motorola_2N5486_2N5484-D_1997.pdf)
+- Manufacturer: Motorola Semiconductor Products
+- Document: *JFET VHF/UHF Amplifiers, N-Channel — Depletion*
+- Original publication: Motorola document 2N5484/D, 1997
+- Pages archived: Device pages 1–8, including the lead assignment and Case 29-04 outline. TO-92 style 5 uses pin 1 for drain, 2 for source, and 3 for gate.
+- Used by: assembly 80289, Q89-1 and Q89-3
+- Archive source: [Motorola document scan](https://radiotovar.kz/pdf/49627.pdf)
+- Archived file SHA-256: 0C52AEBFA7E5466DBB3C4827A4C1E27521841AD55DF3EB45363FABB458986EE4
+
+### Motorola MV2201
+
+- File: [Motorola_MV2201_DiscreteSemiconductorData_1974.pdf](Motorola_MV2201_DiscreteSemiconductorData_1974.pdf)
+- Manufacturer: Motorola Semiconductor Products
+- Document: *MV2201, MV2203, MV2205, MV2209 — AFC Silicon Epicap Diodes*
+- Original publication: *Motorola Semiconductor Data Library*, Series A, Volume 3, 1974
+- Extracted pages: Source PDF pages 1446–1447 / printed pages 1429–1430. Case 182-02 style 1 uses pin 1 for anode and pin 2 for cathode.
+- Used by: assembly 80289, D89-2 and D89-3
+- Archive source: [Motorola data book scan](https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1974_Motorola_Discrete_Semiconductor_Series_A_Vol3_Non-Registered_Type_Numbers.pdf)
+- Archived file SHA-256: 04AFC4B7410CAD1B4779F8877C91444C0BC71403A10F2DBCD19B2E6879342763
 
 ## Central Semiconductor 2N3508
 

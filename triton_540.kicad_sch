@@ -5930,7 +5930,7 @@
 		)
 		(uuid "10d9fca7-0b22-412e-b616-54493bad5ab8")
 	)
-	(text "29.0"
+	(text "29.5"
 		(exclude_from_sim no)
 		(at 170.18 93.98 0)
 		(effects
@@ -20190,7 +20190,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "748a2665-5acd-47c4-a4a1-152dff63d53c")
 		(property "Reference" "Y4"
 			(at 175.26 87.6299 90)
@@ -21992,7 +21992,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9724a072-556e-47d2-a11e-f8d99aeb4fc6")
 		(property "Reference" "Y3"
 			(at 167.64 87.6299 90)
@@ -23858,7 +23858,7 @@
 				)
 			)
 		)
-		(property "Value" "560p"
+		(property "Value" "100p"
 			(at 186.69 84.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29385,4 +29385,12 @@
 		)
 	)
 	(embedded_fonts no)
+	(text "Optional 10 m crystals\nY3: Model 212\nY4: Model 213"
+		(exclude_from_sim no)
+		(at 184.15 99.06 0)
+		(effects
+			(font (size 1.016 1.016))
+		)
+		(uuid "c4be280d-bafd-4b5c-8620-3d21692ac924")
+	)
 )

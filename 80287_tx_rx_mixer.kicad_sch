@@ -2531,7 +2531,7 @@
 		(uuid "9cb9fbd5-276a-40a3-a887-0ab2a1706fb4")
 	)
 	(junction
-		(at 254 86.36)
+		(at 254 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f1df39d-fbe6-4f41-b739-15933c92e20f")
@@ -3268,7 +3268,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 86.36) (xy 254 86.36)
+			(xy 236.22 107.95) (xy 254 107.95)
 		)
 		(stroke
 			(width 0)
@@ -4922,7 +4922,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1000p"
+		(property "Value" "100p"
 			(at 142.24 98.9329 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5300,7 +5300,7 @@
 		(dnp no)
 		(uuid "1aba99bc-e3a0-4cff-b3ee-ef3f14d1af9b")
 		(property "Reference" "C87-6"
-			(at 246.634 107.442 0)
+			(at 246.634 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7274,7 +7274,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ".01u"
+		(property "Value" "0.1u"
 			(at 203.2 203.3269 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11185,7 +11185,7 @@
 				)
 			)
 		)
-		(property "Value" "24p"
+		(property "Value" "22p"
 			(at 157.607 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
